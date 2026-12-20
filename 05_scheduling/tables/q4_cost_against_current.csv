@@ -1,0 +1,37 @@
+policy,metric,difference,ci_low,ci_high,scenario
+"Current: equal slots, 190-minute window",cost_Balanced,0.0,0.0,0.0,Calibrated: leaning late
+"Equal slots, tuned window",cost_Balanced,-31.99,-97.01,36.09,Calibrated: leaning late
+Model A: one slot length,cost_Balanced,-96.52,-161.88,-39.1,Calibrated: leaning late
+Model B: group slots,cost_Balanced,-112.88,-171.98,-56.92,Calibrated: leaning late
+Model B: short visits first,cost_Balanced,-157.66,-216.92,-102.02,Calibrated: leaning late
+Model C: 60th percentile slots,cost_Balanced,-126.37,-184.29,-72.39,Calibrated: leaning late
+Model C: individual slots,cost_Balanced,-113.6,-175.88,-57.11,Calibrated: leaning late
+Model C: short visits first,cost_Balanced,-166.2,-231.25,-107.29,Calibrated: leaning late
+Perfect knowledge,cost_Balanced,-196.9,-261.36,-138.86,Calibrated: leaning late
+"Current: equal slots, 190-minute window",cost_Balanced,0.0,0.0,0.0,Staff-informed: early
+"Equal slots, tuned window",cost_Balanced,-290.13,-367.13,-206.77,Staff-informed: early
+Model A: one slot length,cost_Balanced,-280.95,-373.13,-187.96,Staff-informed: early
+Model B: group slots,cost_Balanced,-344.78,-424.77,-262.45,Staff-informed: early
+Model B: short visits first,cost_Balanced,-366.08,-449.18,-281.17,Staff-informed: early
+Model C: 60th percentile slots,cost_Balanced,-346.13,-424.51,-267.01,Staff-informed: early
+Model C: individual slots,cost_Balanced,-368.45,-448.51,-286.93,Staff-informed: early
+Model C: short visits first,cost_Balanced,-396.81,-483.02,-306.59,Staff-informed: early
+Perfect knowledge,cost_Balanced,-529.41,-638.64,-420.3,Staff-informed: early
+"Current: equal slots, 190-minute window",cost_Balanced,0.0,0.0,0.0,On time
+"Equal slots, tuned window",cost_Balanced,-183.42,-255.98,-107.76,On time
+Model A: one slot length,cost_Balanced,-200.19,-281.56,-123.39,On time
+Model B: group slots,cost_Balanced,-245.27,-312.82,-176.38,On time
+Model B: short visits first,cost_Balanced,-273.73,-344.24,-202.23,On time
+Model C: 60th percentile slots,cost_Balanced,-255.24,-322.81,-188.54,On time
+Model C: individual slots,cost_Balanced,-257.9,-326.61,-188.15,On time
+Model C: short visits first,cost_Balanced,-290.34,-367.85,-214.03,On time
+Perfect knowledge,cost_Balanced,-388.87,-478.93,-300.35,On time
+"Current: equal slots, 190-minute window",cost_Balanced,0.0,0.0,0.0,On time but very variable
+"Equal slots, tuned window",cost_Balanced,-20.38,-89.47,49.42,On time but very variable
+Model A: one slot length,cost_Balanced,-85.54,-156.65,-23.28,On time but very variable
+Model B: group slots,cost_Balanced,-96.33,-162.83,-36.57,On time but very variable
+Model B: short visits first,cost_Balanced,-145.32,-208.11,-87.56,On time but very variable
+Model C: 60th percentile slots,cost_Balanced,-112.19,-176.39,-55.07,On time but very variable
+Model C: individual slots,cost_Balanced,-96.08,-163.24,-36.53,On time but very variable
+Model C: short visits first,cost_Balanced,-149.18,-220.14,-87.08,On time but very variable
+Perfect knowledge,cost_Balanced,-165.93,-231.69,-106.71,On time but very variable

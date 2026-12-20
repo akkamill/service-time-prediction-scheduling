@@ -1,0 +1,7 @@
+comparison,metric,settings,clearly_better,not_clear,clearly_worse,lowest,median,highest
+First visit x cancer: tuned shape against Model A: one slot length,cost_Balanced,103,94,9,0,-29.4,-17.46,-7.67
+Model A: tuned shape against Model A: one slot length,cost_Balanced,103,103,0,0,-31.87,-24.06,-5.76
+"Model C: tuned shape (Step 8, frozen) against Model A: one slot length",cost_Balanced,103,103,0,0,-46.55,-35.68,-20.68
+"First visit x cancer: tuned shape against Model C: tuned shape (Step 8, frozen)",cost_Balanced,103,0,21,82,6.79,16.01,26.07
+"Model A: one slot length against Model C: tuned shape (Step 8, frozen)",cost_Balanced,103,0,0,103,20.68,35.68,46.55
+"Model A: tuned shape against Model C: tuned shape (Step 8, frozen)",cost_Balanced,103,0,49,54,-3.49,12.42,31.87

@@ -1,0 +1,152 @@
+                                   sessions  ratio_mean  ratio_min  ratio_max  profile_mean_min  profile_mean_max
+policy                                                                                                           
+First visit × cancer, tuned shape       194      1.0008     0.9730     1.0225            1.0001            1.0024
+Model A, tuned shape                    194      1.0002     1.0001     1.0024            1.0001            1.0024
+Model C, tuned shape                    194      1.0012     0.9683     1.0322            1.0001            1.0027
+    measure  theory  simulated_mean  ci_low  ci_high
+         Wq  20.000          20.062  19.756   20.367
+          W  30.000          30.054  29.738   30.370
+         Lq   1.333           1.338   1.317    1.360
+utilisation   0.667           0.666   0.665    0.668
+scenario                                                                 Calibrated: leaning late     Staff-informed: early                    On time   On time but very variable
+design   assumption                            policy                                                                                                                             
+paper    no early start                        Model A, tuned shape      -33.6 (-39.2 to -28.0) *      -7.5 (-15.7 to +0.6)   -18.5 (-25.6 to -11.3) *    -30.4 (-35.3 to -25.4) *
+                                               Model C (squared-error)       +5.8 (-5.5 to +17.3)  -43.7 (-56.8 to -30.3) *   -29.6 (-41.4 to -17.3) *        +9.2 (-2.1 to +20.3)
+                                               Model C, tuned shape      -44.6 (-56.8 to -31.8) *  -28.5 (-43.3 to -13.7) *   -38.7 (-52.3 to -25.1) *    -40.0 (-51.9 to -27.8) *
+         recorded durations                    Model A, tuned shape      -37.4 (-43.3 to -31.6) *       -3.0 (-8.1 to +2.4)   -22.6 (-30.2 to -15.0) *    -25.5 (-29.6 to -21.5) *
+                                               Model C (squared-error)       -4.6 (-16.1 to +6.8)  -75.3 (-91.2 to -59.0) *   -43.4 (-56.8 to -30.1) *       +10.8 (-1.2 to +22.6)
+                                               Model C, tuned shape      -57.5 (-70.3 to -44.7) *  -45.2 (-61.5 to -29.3) *   -52.5 (-66.4 to -38.0) *    -41.4 (-53.8 to -28.8) *
+         released file only                    Model A, tuned shape      -32.0 (-37.0 to -27.0) *       -2.6 (-7.0 to +1.9)   -16.9 (-23.3 to -10.4) *    -21.7 (-24.9 to -18.6) *
+                                               Model C (squared-error)       +8.9 (-2.3 to +20.0)  -50.7 (-63.7 to -37.4) *   -25.9 (-37.6 to -14.2) *    +22.8 (+10.8 to +35.0) *
+                                               Model C, tuned shape      -43.9 (-55.9 to -31.3) *  -31.5 (-44.8 to -18.7) *   -38.4 (-51.1 to -25.2) *    -30.2 (-42.5 to -17.5) *
+         main assumptions                      Model A, tuned shape      -33.2 (-38.4 to -28.0) *       -1.7 (-6.3 to +2.9)   -17.5 (-24.1 to -10.8) *    -22.9 (-26.2 to -19.6) *
+                                               Model C (squared-error)      +11.5 (-0.4 to +23.0)  -53.7 (-67.5 to -39.8) *   -26.5 (-38.5 to -14.3) *    +26.1 (+13.3 to +39.1) *
+                                               Model C, tuned shape      -43.0 (-55.3 to -30.1) *  -32.3 (-45.9 to -18.6) *   -38.6 (-51.5 to -25.0) *    -29.5 (-42.5 to -16.3) *
+         waiting counted from arrival          Model A, tuned shape      -34.1 (-39.1 to -29.0) *       -2.2 (-7.0 to +2.5)   -18.4 (-24.9 to -11.8) *    -24.4 (-28.0 to -21.0) *
+                                               Model C (squared-error)      +10.4 (-1.2 to +21.6)  -71.7 (-86.9 to -57.5) *   -29.4 (-41.3 to -17.6) *     +16.5 (+5.6 to +27.4) *
+                                               Model C, tuned shape      -44.2 (-56.2 to -31.6) *  -36.7 (-52.3 to -21.1) *   -40.2 (-53.0 to -27.0) *    -33.2 (-44.2 to -22.1) *
+         weights 1 : 0 : 5 (patient-first)     Model A, tuned shape      -30.5 (-34.6 to -26.4) *       -3.5 (-7.1 to +0.0)   -18.2 (-23.4 to -13.2) *    -19.1 (-21.7 to -16.5) *
+                                               Model C (squared-error)   -30.8 (-38.1 to -23.4) *  -73.9 (-87.8 to -60.7) *   -59.7 (-70.5 to -49.1) *    -21.0 (-28.0 to -13.7) *
+                                               Model C, tuned shape      -53.4 (-61.4 to -45.6) *  -37.3 (-51.9 to -23.3) *   -49.3 (-60.8 to -37.9) *    -39.9 (-46.7 to -33.1) *
+         weights 1 : 10 : 10 (physician-first) Model A, tuned shape      -38.7 (-45.9 to -31.3) *       +1.5 (-5.3 to +8.2)    -16.1 (-25.6 to -6.1) *    -30.6 (-35.5 to -25.8) *
+                                               Model C (squared-error)  +82.6 (+55.8 to +109.7) *   -29.5 (-50.0 to -9.0) *      +20.2 (-4.1 to +44.8)  +101.9 (+72.6 to +130.7) *
+                                               Model C, tuned shape       -32.9 (-61.4 to -3.0) *  -32.0 (-50.5 to -12.3) *    -31.1 (-55.5 to -5.3) *       -22.6 (-52.7 to +8.5)
+equal240 no early start                        Model A, tuned shape         +0.4 (-13.2 to +13.7)     +10.1 (-5.7 to +24.8)       +5.8 (-9.7 to +20.5)        +5.6 (-7.5 to +18.2)
+                                               Model C (squared-error)    -13.5 (-18.2 to -8.6) *   -11.3 (-18.4 to -4.1) *    -14.1 (-19.9 to -8.4) *     -13.2 (-17.6 to -8.7) *
+                                               Model C, tuned shape         -2.9 (-19.4 to +13.2)     +12.4 (-5.0 to +29.3)      +5.8 (-12.3 to +22.9)       +3.5 (-11.8 to +18.9)
+         recorded durations                    Model A, tuned shape          -6.4 (-20.4 to +6.7)     -11.4 (-26.8 to +3.2)       -5.8 (-22.7 to +9.8)       +10.1 (-1.4 to +21.1)
+                                               Model C (squared-error)   -14.8 (-19.6 to -10.1) *       +1.0 (-5.9 to +7.5)    -15.2 (-21.4 to -9.2) *      -9.3 (-13.7 to -4.8) *
+                                               Model C, tuned shape         -12.1 (-28.5 to +3.6)     -10.7 (-28.4 to +6.0)      -8.0 (-27.2 to +10.6)        +9.5 (-3.9 to +22.3)
+         released file only                    Model A, tuned shape       +16.7 (+4.8 to +27.8) *      +4.7 (-8.6 to +17.2)    +17.8 (+3.4 to +31.0) *    +29.6 (+19.9 to +38.6) *
+                                               Model C (squared-error)    -12.5 (-16.8 to -7.9) *       +0.5 (-4.9 to +6.3)    -13.0 (-18.3 to -7.7) *      -7.9 (-11.9 to -4.0) *
+                                               Model C, tuned shape       +15.8 (+1.5 to +29.5) *      +8.1 (-7.2 to +22.2)    +18.6 (+1.8 to +34.2) *    +32.9 (+21.4 to +43.6) *
+         main assumptions                      Model A, tuned shape          +4.1 (-8.9 to +16.5)      -5.2 (-19.1 to +7.9)       +6.2 (-8.9 to +20.6)     +18.9 (+8.5 to +28.8) *
+                                               Model C (squared-error)    -12.7 (-17.5 to -7.8) *       +2.2 (-3.8 to +8.2)    -12.1 (-17.7 to -6.2) *      -7.8 (-12.1 to -3.3) *
+                                               Model C, tuned shape         +1.2 (-14.4 to +16.3)     -1.9 (-17.7 to +12.9)      +6.2 (-11.3 to +22.7)     +20.7 (+8.0 to +32.7) *
+         waiting counted from arrival          Model A, tuned shape         +1.9 (-11.0 to +14.2)   -21.5 (-34.6 to -9.3) *      +2.5 (-12.4 to +16.7)        +9.1 (-1.1 to +19.0)
+                                               Model C (squared-error)    -12.4 (-17.2 to -7.7) *      +5.3 (-1.0 to +11.6)    -11.6 (-17.2 to -5.9) *       -5.7 (-9.8 to -1.4) *
+                                               Model C, tuned shape         -1.2 (-16.8 to +13.8)   -18.9 (-34.3 to -4.4) *      +2.2 (-14.9 to +18.6)       +10.3 (-2.1 to +22.2)
+         weights 1 : 0 : 5 (patient-first)     Model A, tuned shape      -30.9 (-41.4 to -20.7) *  -35.8 (-46.6 to -25.4) *   -29.2 (-41.2 to -17.7) *     -16.6 (-25.0 to -8.4) *
+                                               Model C (squared-error)     -8.4 (-12.3 to -4.5) *      +4.3 (-1.6 to +10.3)     -7.5 (-12.5 to -2.5) *       -4.6 (-8.0 to -0.8) *
+                                               Model C, tuned shape      -37.6 (-50.6 to -25.4) *  -36.1 (-48.7 to -24.6) *   -33.1 (-47.2 to -19.9) *     -18.9 (-29.2 to -9.5) *
+         weights 1 : 10 : 10 (physician-first) Model A, tuned shape      +73.3 (+55.8 to +90.1) *  +41.1 (+22.6 to +58.7) *   +72.9 (+51.8 to +92.8) *   +87.4 (+73.4 to +100.8) *
+                                               Model C (squared-error)   -21.1 (-28.6 to -13.6) *       -1.1 (-7.9 to +5.5)   -20.9 (-28.8 to -12.9) *     -13.9 (-20.7 to -7.1) *
+                                               Model C, tuned shape      +77.9 (+56.7 to +98.7) *  +49.8 (+28.4 to +70.5) *  +80.2 (+55.9 to +103.7) *   +97.1 (+79.6 to +113.6) *
+                                                                               booked_min  mean_wait  idle_min  overtime_min  cost_Balanced  started_early_pct
+variant            design   scenario                  policy                                                                                                  
+no early start     paper    Calibrated: leaning late  Model A                       227.2       16.8      36.1          37.1          666.5                0.0
+                            Staff-informed: early     Model A                       227.2       12.8      10.6          18.5          369.8                0.0
+                            On time                   Model A                       227.2       14.8      17.0          22.6          459.0                0.0
+                            On time but very variable Model A                       227.2       16.0      31.5          33.6          613.0                0.0
+                            Calibrated: leaning late  Model C (squared-error)       244.7       12.8      44.3          42.7          672.3                0.0
+                            Staff-informed: early     Model C (squared-error)       244.7        7.6      16.6          20.3          326.1                0.0
+                            On time                   Model C (squared-error)       244.7        9.9      23.6          25.4          429.4                0.0
+                            On time but very variable Model C (squared-error)       244.7       12.2      40.0          39.2          622.2                0.0
+                            Calibrated: leaning late  Model A, tuned shape          216.4       15.1      35.7          36.7          632.9                0.0
+                            Staff-informed: early     Model A, tuned shape          216.4       12.2      10.9          18.8          362.4                0.0
+                            On time                   Model A, tuned shape          216.4       13.5      17.3          22.8          440.5                0.0
+                            On time but very variable Model A, tuned shape          216.4       14.5      31.1          33.3          582.6                0.0
+                            Calibrated: leaning late  Model C, tuned shape          221.7       13.1      38.3          37.2          621.9                0.0
+                            Staff-informed: early     Model C, tuned shape          221.7       10.0      12.9          17.9          341.3                0.0
+                            On time                   Model C, tuned shape          221.7       11.3      19.4          22.3          420.3                0.0
+                            On time but very variable Model C, tuned shape          221.7       12.6      33.9          33.7          573.0                0.0
+                   equal240 Calibrated: leaning late  Model A                       240.0       15.6      44.8          39.9          733.5                0.0
+                            Staff-informed: early     Model A                       240.0       11.4      19.3          15.8          411.0                0.0
+                            On time                   Model A                       240.0       13.3      25.6          21.3          504.9                0.0
+                            On time but very variable Model A                       240.0       14.9      40.1          35.4          674.9                0.0
+                            Calibrated: leaning late  Model C (squared-error)       240.0       15.3      43.9          39.0          720.0                0.0
+                            Staff-informed: early     Model C (squared-error)       240.0       11.2      18.3          14.9          399.7                0.0
+                            On time                   Model C (squared-error)       240.0       13.0      24.6          20.3          490.7                0.0
+                            On time but very variable Model C (squared-error)       240.0       14.6      39.3          34.6          661.7                0.0
+                            Calibrated: leaning late  Model A, tuned shape          240.0       12.2      51.8          46.8          733.9                0.0
+                            Staff-informed: early     Model A, tuned shape          240.0        8.7      26.4          21.7          421.1                0.0
+                            On time                   Model A, tuned shape          240.0       10.2      32.8          28.0          510.7                0.0
+                            On time but very variable Model A, tuned shape          240.0       11.7      47.4          42.5          680.5                0.0
+                            Calibrated: leaning late  Model C, tuned shape          240.0       11.6      52.6          47.6          730.6                0.0
+                            Staff-informed: early     Model C, tuned shape          240.0        8.5      27.1          22.4          423.5                0.0
+                            On time                   Model C, tuned shape          240.0        9.8      33.6          28.7          510.7                0.0
+                            On time but very variable Model C, tuned shape          240.0       11.2      48.2          43.3          678.4                0.0
+recorded durations paper    Calibrated: leaning late  Model A                       227.2       17.6      32.1          47.3          711.0                6.2
+                            Staff-informed: early     Model A                       227.2       13.5       4.3          24.9          376.7               20.7
+                            On time                   Model A                       227.2       15.8      13.4          31.7          502.1                8.2
+                            On time but very variable Model A                       227.2       13.9      22.9          39.9          558.7               17.7
+                            Calibrated: leaning late  Model C (squared-error)       244.7       13.4      39.2          52.8          706.4                6.9
+                            Staff-informed: early     Model C (squared-error)       244.7        7.6       6.7          25.5          301.4               31.8
+                            On time                   Model C (squared-error)       244.7       10.5      18.4          34.6          458.6               10.8
+                            On time but very variable Model C (squared-error)       244.7       10.1      31.0          45.7          569.5               21.0
+                            Calibrated: leaning late  Model A, tuned shape          216.4       15.9      31.5          46.7          673.5                6.7
+                            Staff-informed: early     Model A, tuned shape          216.4       13.0       4.7          25.2          373.7               18.9
+                            On time                   Model A, tuned shape          216.4       14.5      13.4          31.7          479.5                8.7
+                            On time but very variable Model A, tuned shape          216.4       12.9      22.1          39.1          533.3               18.3
+                            Calibrated: leaning late  Model C, tuned shape          221.7       13.6      33.3          47.3          653.4                7.1
+                            Staff-informed: early     Model C, tuned shape          221.7       10.2       4.5          24.0          331.5               22.5
+                            On time                   Model C, tuned shape          221.7       11.9      14.5          31.3          449.5                9.6
+                            On time but very variable Model C, tuned shape          221.7       10.9      24.1          39.4          517.3               19.7
+                   equal240 Calibrated: leaning late  Model A                       240.0       16.2      39.8          50.8          773.2                6.8
+                            Staff-informed: early     Model A                       240.0       11.5      10.1          23.8          409.8               30.9
+                            On time                   Model A                       240.0       14.0      20.7          32.1          548.1               11.2
+                            On time but very variable Model A                       240.0       12.7      30.7          42.0          616.9               20.0
+                            Calibrated: leaning late  Model C (squared-error)       240.0       15.9      38.9          49.9          758.5                6.7
+                            Staff-informed: early     Model C (squared-error)       240.0       11.7       9.7          23.4          410.8               28.9
+                            On time                   Model C (squared-error)       240.0       13.7      19.6          31.0          532.9               10.7
+                            On time but very variable Model C (squared-error)       240.0       12.5      30.0          41.4          607.6               19.5
+                            Calibrated: leaning late  Model A, tuned shape          240.0       12.6      46.4          57.3          766.8                8.2
+                            Staff-informed: early     Model A, tuned shape          240.0        8.7      15.7          27.8          398.4               35.8
+                            On time                   Model A, tuned shape          240.0       10.6      27.3          38.3          542.3               14.0
+                            On time but very variable Model A, tuned shape          240.0       10.0      37.3          48.4          627.0               23.0
+                            Calibrated: leaning late  Model C, tuned shape          240.0       12.0      47.1          58.0          761.1                8.3
+                            Staff-informed: early     Model C, tuned shape          240.0        8.5      16.3          28.1          399.1               35.6
+                            On time                   Model C, tuned shape          240.0       10.2      28.0          38.9          540.1               14.4
+                            On time but very variable Model C, tuned shape          240.0        9.7      38.0          49.0          626.4               23.3
+released file only paper    Calibrated: leaning late  Model A                       219.9       15.2      34.6          30.4          587.8                6.7
+                            Staff-informed: early     Model A                       219.9       11.0       5.3          11.5          266.4               24.4
+                            On time                   Model A                       219.9       13.3      15.1          17.0          387.6                9.5
+                            On time but very variable Model A                       219.9       11.5      26.2          25.0          454.1               19.6
+                            Calibrated: leaning late  Model C (squared-error)       236.8       11.5      42.7          35.3          596.6                7.5
+                            Staff-informed: early     Model C (squared-error)       236.8        6.1       9.1          12.3          215.7               37.9
+                            On time                   Model C (squared-error)       236.8        8.8      21.4          19.2          361.7               12.7
+                            On time but very variable Model C (squared-error)       236.8        8.5      35.2          29.8          476.9               23.2
+                            Calibrated: leaning late  Model A, tuned shape          209.5       13.6      34.0          29.9          555.8                7.3
+                            Staff-informed: early     Model A, tuned shape          209.5       10.6       5.6          11.7          263.8               22.7
+                            On time                   Model A, tuned shape          209.5       12.3      15.2          17.1          370.6                9.9
+                            On time but very variable Model A, tuned shape          209.5       10.7      25.5          24.3          432.4               20.2
+                            Calibrated: leaning late  Model C, tuned shape          214.5       11.8      36.5          29.9          543.9                7.8
+                            Staff-informed: early     Model C, tuned shape          214.5        8.3       6.2          10.7          234.9               27.5
+                            On time                   Model C, tuned shape          214.5       10.1      17.0          16.2          349.1               11.3
+                            On time but very variable Model C, tuned shape          214.5        9.1      28.2          24.0          423.9               21.6
+                   equal240 Calibrated: leaning late  Model A                       240.0       12.8      47.7          35.4          663.5                7.9
+                            Staff-informed: early     Model A                       240.0        8.1      15.8           9.7          294.4               39.8
+                            On time                   Model A                       240.0       10.6      27.5          16.5          430.4               14.4
+                            On time but very variable Model A                       240.0        9.7      39.5          28.1          526.5               23.4
+                            Calibrated: leaning late  Model C (squared-error)       240.0       12.6      46.9          34.6          651.0                7.8
+                            Staff-informed: early     Model C (squared-error)       240.0        8.3      15.4           9.5          294.9               37.9
+                            On time                   Model C (squared-error)       240.0       10.4      26.7          15.6          417.4               14.0
+                            On time but very variable Model C (squared-error)       240.0        9.6      39.0          27.5          518.5               22.9
+                            Calibrated: leaning late  Model A, tuned shape          240.0       10.0      55.1          42.6          680.2                9.2
+                            Staff-informed: early     Model A, tuned shape          240.0        6.1      22.4          12.8          299.0               44.0
+                            On time                   Model A, tuned shape          240.0        8.0      35.0          22.9          448.2               17.2
+                            On time but very variable Model A, tuned shape          240.0        7.6      47.0          34.9          556.1               26.0
+                            Calibrated: leaning late  Model C, tuned shape          240.0        9.5      55.9          43.4          679.3                9.4
+                            Staff-informed: early     Model C, tuned shape          240.0        6.0      23.2          13.0          302.4               43.6
+                            On time                   Model C, tuned shape          240.0        7.7      35.9          23.6          449.0               17.5
+                            On time but very variable Model C, tuned shape          240.0        7.3      48.0          35.8          559.4               26.3

@@ -1,0 +1,2 @@
+comparison,metric,settings,clearly_better,not_clear,clearly_worse,lowest,median,highest
+Model C: tuned shape against Model A: one slot length,cost_Balanced,103,103,0,0,-46.55,-35.68,-20.68

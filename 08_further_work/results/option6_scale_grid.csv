@@ -1,0 +1,217 @@
+policy,scale,scenario,cost
+Model A: two at start,0.7,Calibrated: leaning late,834.516
+Model A: two at start,0.7,Staff-informed: early,958.091
+Model A: two at start,0.75,Calibrated: leaning late,768.281
+Model A: two at start,0.75,Staff-informed: early,868.559
+Model A: two at start,0.8,Calibrated: leaning late,707.968
+Model A: two at start,0.8,Staff-informed: early,779.294
+Model A: two at start,0.85,Calibrated: leaning late,658.198
+Model A: two at start,0.85,Staff-informed: early,691.671
+Model A: two at start,0.9,Calibrated: leaning late,620.519
+Model A: two at start,0.9,Staff-informed: early,609.462
+Model A: two at start,0.95,Calibrated: leaning late,598.309
+Model A: two at start,0.95,Staff-informed: early,538.242
+Model A: two at start,1.0,Calibrated: leaning late,591.702
+Model A: two at start,1.0,Staff-informed: early,478.337
+Model A: two at start,1.05,Calibrated: leaning late,600.678
+Model A: two at start,1.05,Staff-informed: early,434.656
+Model A: two at start,1.1,Calibrated: leaning late,623.454
+Model A: two at start,1.1,Staff-informed: early,411.411
+Model A: two at start,1.15,Calibrated: leaning late,660.356
+Model A: two at start,1.15,Staff-informed: early,406.553
+Model A: two at start,1.2,Calibrated: leaning late,709.378
+Model A: two at start,1.2,Staff-informed: early,421.386
+Model A: two at start,1.25,Calibrated: leaning late,766.672
+Model A: two at start,1.25,Staff-informed: early,455.408
+Model A: two at start,1.3,Calibrated: leaning late,830.376
+Model A: two at start,1.3,Staff-informed: early,504.47
+Model A: two at start,1.35,Calibrated: leaning late,898.876
+Model A: two at start,1.35,Staff-informed: early,563.01
+Model A: two at start,1.4,Calibrated: leaning late,971.602
+Model A: two at start,1.4,Staff-informed: early,628.187
+Model A: two at start,1.45,Calibrated: leaning late,1048.191
+Model A: two at start,1.45,Staff-informed: early,699.092
+Model A: two at start,1.5,Calibrated: leaning late,1127.798
+Model A: two at start,1.5,Staff-informed: early,774.671
+Model A: two at start,1.55,Calibrated: leaning late,1210.483
+Model A: two at start,1.55,Staff-informed: early,853.81
+Model C: two at start,0.7,Calibrated: leaning late,794.195
+Model C: two at start,0.7,Staff-informed: early,902.042
+Model C: two at start,0.75,Calibrated: leaning late,724.754
+Model C: two at start,0.75,Staff-informed: early,808.731
+Model C: two at start,0.8,Calibrated: leaning late,661.55
+Model C: two at start,0.8,Staff-informed: early,715.694
+Model C: two at start,0.85,Calibrated: leaning late,609.366
+Model C: two at start,0.85,Staff-informed: early,623.564
+Model C: two at start,0.9,Calibrated: leaning late,573.249
+Model C: two at start,0.9,Staff-informed: early,534.411
+Model C: two at start,0.95,Calibrated: leaning late,557.343
+Model C: two at start,0.95,Staff-informed: early,452.259
+Model C: two at start,1.0,Calibrated: leaning late,563.296
+Model C: two at start,1.0,Staff-informed: early,385.737
+Model C: two at start,1.05,Calibrated: leaning late,587.494
+Model C: two at start,1.05,Staff-informed: early,345.761
+Model C: two at start,1.1,Calibrated: leaning late,628.284
+Model C: two at start,1.1,Staff-informed: early,337.742
+Model C: two at start,1.15,Calibrated: leaning late,684.075
+Model C: two at start,1.15,Staff-informed: early,357.817
+Model C: two at start,1.2,Calibrated: leaning late,751.244
+Model C: two at start,1.2,Staff-informed: early,398.385
+Model C: two at start,1.25,Calibrated: leaning late,825.492
+Model C: two at start,1.25,Staff-informed: early,457.341
+Model C: two at start,1.3,Calibrated: leaning late,906.156
+Model C: two at start,1.3,Staff-informed: early,529.748
+Model C: two at start,1.35,Calibrated: leaning late,991.712
+Model C: two at start,1.35,Staff-informed: early,612.399
+Model C: two at start,1.4,Calibrated: leaning late,1080.755
+Model C: two at start,1.4,Staff-informed: early,700.71
+Model C: two at start,1.45,Calibrated: leaning late,1171.988
+Model C: two at start,1.45,Staff-informed: early,792.846
+Model C: two at start,1.5,Calibrated: leaning late,1265.516
+Model C: two at start,1.5,Staff-informed: early,887.689
+Model C: two at start,1.55,Calibrated: leaning late,1360.62
+Model C: two at start,1.55,Staff-informed: early,985.001
+Model A: dome,0.7,Calibrated: leaning late,820.165
+Model A: dome,0.7,Staff-informed: early,884.23
+Model A: dome,0.75,Calibrated: leaning late,756.76
+Model A: dome,0.75,Staff-informed: early,789.527
+Model A: dome,0.8,Calibrated: leaning late,701.095
+Model A: dome,0.8,Staff-informed: early,695.65
+Model A: dome,0.85,Calibrated: leaning late,656.426
+Model A: dome,0.85,Staff-informed: early,605.346
+Model A: dome,0.9,Calibrated: leaning late,626.466
+Model A: dome,0.9,Staff-informed: early,525.304
+Model A: dome,0.95,Calibrated: leaning late,612.106
+Model A: dome,0.95,Staff-informed: early,457.718
+Model A: dome,1.0,Calibrated: leaning late,613.333
+Model A: dome,1.0,Staff-informed: early,406.053
+Model A: dome,1.05,Calibrated: leaning late,630.119
+Model A: dome,1.05,Staff-informed: early,375.876
+Model A: dome,1.1,Calibrated: leaning late,661.352
+Model A: dome,1.1,Staff-informed: early,364.865
+Model A: dome,1.15,Calibrated: leaning late,705.195
+Model A: dome,1.15,Staff-informed: early,373.71
+Model A: dome,1.2,Calibrated: leaning late,759.344
+Model A: dome,1.2,Staff-informed: early,404.58
+Model A: dome,1.25,Calibrated: leaning late,821.132
+Model A: dome,1.25,Staff-informed: early,452.188
+Model A: dome,1.3,Calibrated: leaning late,888.136
+Model A: dome,1.3,Staff-informed: early,509.601
+Model A: dome,1.35,Calibrated: leaning late,959.855
+Model A: dome,1.35,Staff-informed: early,575.014
+Model A: dome,1.4,Calibrated: leaning late,1035.595
+Model A: dome,1.4,Staff-informed: early,645.779
+Model A: dome,1.45,Calibrated: leaning late,1114.813
+Model A: dome,1.45,Staff-informed: early,721.706
+Model A: dome,1.5,Calibrated: leaning late,1196.618
+Model A: dome,1.5,Staff-informed: early,801.37
+Model A: dome,1.55,Calibrated: leaning late,1281.172
+Model A: dome,1.55,Staff-informed: early,884.321
+Model C: dome,0.7,Calibrated: leaning late,781.575
+Model C: dome,0.7,Staff-informed: early,824.054
+Model C: dome,0.75,Calibrated: leaning late,716.496
+Model C: dome,0.75,Staff-informed: early,725.597
+Model C: dome,0.8,Calibrated: leaning late,658.813
+Model C: dome,0.8,Staff-informed: early,627.841
+Model C: dome,0.85,Calibrated: leaning late,612.944
+Model C: dome,0.85,Staff-informed: early,531.972
+Model C: dome,0.9,Calibrated: leaning late,584.612
+Model C: dome,0.9,Staff-informed: early,441.853
+Model C: dome,0.95,Calibrated: leaning late,577.935
+Model C: dome,0.95,Staff-informed: early,365.816
+Model C: dome,1.0,Calibrated: leaning late,593.031
+Model C: dome,1.0,Staff-informed: early,316.8
+Model C: dome,1.05,Calibrated: leaning late,628.067
+Model C: dome,1.05,Staff-informed: early,300.082
+Model C: dome,1.1,Calibrated: leaning late,678.584
+Model C: dome,1.1,Staff-informed: early,313.598
+Model C: dome,1.15,Calibrated: leaning late,741.132
+Model C: dome,1.15,Staff-informed: early,350.186
+Model C: dome,1.2,Calibrated: leaning late,812.959
+Model C: dome,1.2,Staff-informed: early,406.026
+Model C: dome,1.25,Calibrated: leaning late,891.949
+Model C: dome,1.25,Staff-informed: early,476.707
+Model C: dome,1.3,Calibrated: leaning late,975.817
+Model C: dome,1.3,Staff-informed: early,558.077
+Model C: dome,1.35,Calibrated: leaning late,1063.593
+Model C: dome,1.35,Staff-informed: early,645.956
+Model C: dome,1.4,Calibrated: leaning late,1154.346
+Model C: dome,1.4,Staff-informed: early,738.076
+Model C: dome,1.45,Calibrated: leaning late,1247.423
+Model C: dome,1.45,Staff-informed: early,833.202
+Model C: dome,1.5,Calibrated: leaning late,1342.293
+Model C: dome,1.5,Staff-informed: early,931.174
+Model C: dome,1.55,Calibrated: leaning late,1438.407
+Model C: dome,1.55,Staff-informed: early,1031.153
+"Model C: short first, first visits stay",0.7,Calibrated: leaning late,791.22
+"Model C: short first, first visits stay",0.7,Staff-informed: early,775.67
+"Model C: short first, first visits stay",0.75,Calibrated: leaning late,737.997
+"Model C: short first, first visits stay",0.75,Staff-informed: early,682.297
+"Model C: short first, first visits stay",0.8,Calibrated: leaning late,689.905
+"Model C: short first, first visits stay",0.8,Staff-informed: early,589.637
+"Model C: short first, first visits stay",0.85,Calibrated: leaning late,650.16
+"Model C: short first, first visits stay",0.85,Staff-informed: early,498.564
+"Model C: short first, first visits stay",0.9,Calibrated: leaning late,622.595
+"Model C: short first, first visits stay",0.9,Staff-informed: early,411.669
+"Model C: short first, first visits stay",0.95,Calibrated: leaning late,608.605
+"Model C: short first, first visits stay",0.95,Staff-informed: early,335.341
+"Model C: short first, first visits stay",1.0,Calibrated: leaning late,610.845
+"Model C: short first, first visits stay",1.0,Staff-informed: early,280.278
+"Model C: short first, first visits stay",1.05,Calibrated: leaning late,629.712
+"Model C: short first, first visits stay",1.05,Staff-informed: early,254.893
+"Model C: short first, first visits stay",1.1,Calibrated: leaning late,664.678
+"Model C: short first, first visits stay",1.1,Staff-informed: early,260.151
+"Model C: short first, first visits stay",1.15,Calibrated: leaning late,713.761
+"Model C: short first, first visits stay",1.15,Staff-informed: early,289.753
+"Model C: short first, first visits stay",1.2,Calibrated: leaning late,775.002
+"Model C: short first, first visits stay",1.2,Staff-informed: early,341.204
+"Model C: short first, first visits stay",1.25,Calibrated: leaning late,844.989
+"Model C: short first, first visits stay",1.25,Staff-informed: early,409.544
+"Model C: short first, first visits stay",1.3,Calibrated: leaning late,921.457
+"Model C: short first, first visits stay",1.3,Staff-informed: early,488.32
+"Model C: short first, first visits stay",1.35,Calibrated: leaning late,1002.957
+"Model C: short first, first visits stay",1.35,Staff-informed: early,574.488
+"Model C: short first, first visits stay",1.4,Calibrated: leaning late,1088.694
+"Model C: short first, first visits stay",1.4,Staff-informed: early,664.9
+"Model C: short first, first visits stay",1.45,Calibrated: leaning late,1177.774
+"Model C: short first, first visits stay",1.45,Staff-informed: early,758.295
+"Model C: short first, first visits stay",1.5,Calibrated: leaning late,1268.437
+"Model C: short first, first visits stay",1.5,Staff-informed: early,854.106
+"Model C: short first, first visits stay",1.55,Calibrated: leaning late,1361.223
+"Model C: short first, first visits stay",1.55,Staff-informed: early,952.18
+Model C: half short first,0.7,Calibrated: leaning late,755.512
+Model C: half short first,0.7,Staff-informed: early,747.585
+Model C: half short first,0.75,Calibrated: leaning late,703.893
+Model C: half short first,0.75,Staff-informed: early,655.513
+Model C: half short first,0.8,Calibrated: leaning late,658.417
+Model C: half short first,0.8,Staff-informed: early,564.465
+Model C: half short first,0.85,Calibrated: leaning late,623.513
+Model C: half short first,0.85,Staff-informed: early,475.963
+Model C: half short first,0.9,Calibrated: leaning late,599.838
+Model C: half short first,0.9,Staff-informed: early,392.695
+Model C: half short first,0.95,Calibrated: leaning late,590.807
+Model C: half short first,0.95,Staff-informed: early,321.561
+Model C: half short first,1.0,Calibrated: leaning late,597.832
+Model C: half short first,1.0,Staff-informed: early,270.851
+Model C: half short first,1.05,Calibrated: leaning late,621.096
+Model C: half short first,1.05,Staff-informed: early,246.44
+Model C: half short first,1.1,Calibrated: leaning late,657.724
+Model C: half short first,1.1,Staff-informed: early,251.039
+Model C: half short first,1.15,Calibrated: leaning late,706.242
+Model C: half short first,1.15,Staff-informed: early,281.171
+Model C: half short first,1.2,Calibrated: leaning late,765.758
+Model C: half short first,1.2,Staff-informed: early,331.486
+Model C: half short first,1.25,Calibrated: leaning late,834.897
+Model C: half short first,1.25,Staff-informed: early,398.389
+Model C: half short first,1.3,Calibrated: leaning late,910.775
+Model C: half short first,1.3,Staff-informed: early,476.718
+Model C: half short first,1.35,Calibrated: leaning late,991.997
+Model C: half short first,1.35,Staff-informed: early,563.134
+Model C: half short first,1.4,Calibrated: leaning late,1077.52
+Model C: half short first,1.4,Staff-informed: early,654.028
+Model C: half short first,1.45,Calibrated: leaning late,1165.953
+Model C: half short first,1.45,Staff-informed: early,747.934
+Model C: half short first,1.5,Calibrated: leaning late,1256.93
+Model C: half short first,1.5,Staff-informed: early,844.159
+Model C: half short first,1.55,Calibrated: leaning late,1349.593
+Model C: half short first,1.55,Staff-informed: early,942.261

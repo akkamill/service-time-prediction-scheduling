@@ -1,0 +1,619 @@
+setting,policy,against,metric,difference,ci_low,ci_high
+0,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-28.853,-38.446,-20.166
+0,Model A: tuned shape,Model A: one slot length,cost_Balanced,-31.871,-37.74,-26.086
+0,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-44.29,-56.903,-30.727
+0,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,15.437,4.96,25.286
+0,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,44.29,30.727,56.903
+0,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,12.418,0.339,24.565
+1,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-24.461,-33.348,-15.813
+1,Model A: tuned shape,Model A: one slot length,cost_Balanced,-28.561,-33.741,-23.542
+1,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-37.981,-51.524,-24.127
+1,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,13.52,2.481,23.977
+1,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,37.981,24.127,51.524
+1,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,9.42,-4.247,22.006
+2,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-21.88,-30.687,-13.028
+2,Model A: tuned shape,Model A: one slot length,cost_Balanced,-29.014,-33.31,-24.836
+2,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-30.459,-44.813,-16.43
+2,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,8.578,-3.277,20.298
+2,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,30.459,16.43,44.813
+2,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,1.445,-11.892,14.824
+3,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-26.816,-36.427,-17.942
+3,Model A: tuned shape,Model A: one slot length,cost_Balanced,-29.818,-35.591,-24.127
+3,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-43.605,-56.446,-30.493
+3,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,16.789,6.536,26.401
+3,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,43.605,30.493,56.446
+3,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,13.787,1.682,26.062
+4,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-24.461,-33.348,-15.813
+4,Model A: tuned shape,Model A: one slot length,cost_Balanced,-28.561,-33.741,-23.542
+4,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-37.981,-51.524,-24.127
+4,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,13.52,2.481,23.977
+4,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,37.981,24.127,51.524
+4,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,9.42,-4.247,22.006
+5,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-26.816,-36.427,-17.942
+5,Model A: tuned shape,Model A: one slot length,cost_Balanced,-29.818,-35.591,-24.127
+5,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-43.605,-56.446,-30.493
+5,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,16.789,6.536,26.401
+5,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,43.605,30.493,56.446
+5,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,13.787,1.682,26.062
+6,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-28.853,-38.446,-20.166
+6,Model A: tuned shape,Model A: one slot length,cost_Balanced,-31.871,-37.74,-26.086
+6,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-44.29,-56.903,-30.727
+6,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,15.437,4.96,25.286
+6,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,44.29,30.727,56.903
+6,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,12.418,0.339,24.565
+7,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-23.624,-33.074,-14.956
+7,Model A: tuned shape,Model A: one slot length,cost_Balanced,-26.678,-32.376,-21.127
+7,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-41.926,-54.481,-28.915
+7,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,18.302,7.798,27.868
+7,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,41.926,28.915,54.481
+7,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,15.248,3.131,27.405
+8,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-21.219,-30.035,-12.725
+8,Model A: tuned shape,Model A: one slot length,cost_Balanced,-25.474,-30.461,-20.474
+8,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-36.432,-49.978,-22.807
+8,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,15.214,4.392,25.48
+8,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,36.432,22.807,49.978
+8,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,10.958,-2.306,23.715
+9,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-26.593,-35.595,-17.794
+9,Model A: tuned shape,Model A: one slot length,cost_Balanced,-30.734,-36.024,-25.73
+9,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-38.608,-52.355,-24.402
+9,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,12.015,0.746,22.826
+9,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,38.608,24.402,52.355
+9,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,7.874,-5.357,20.637
+10,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-12.144,-20.86,-3.513
+10,Model A: tuned shape,Model A: one slot length,cost_Balanced,-18.238,-21.976,-14.347
+10,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-28.157,-41.562,-15.043
+10,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,16.013,4.983,26.731
+10,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,28.157,15.043,41.562
+10,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,9.919,-2.815,22.725
+11,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-17.456,-26.035,-9.064
+11,Model A: tuned shape,Model A: one slot length,cost_Balanced,-21.622,-26.486,-16.782
+11,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-34.637,-48.147,-21.601
+11,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,17.182,6.175,27.247
+11,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,34.637,21.601,48.147
+11,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,13.016,0.163,25.664
+12,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-17.456,-26.035,-9.064
+12,Model A: tuned shape,Model A: one slot length,cost_Balanced,-21.622,-26.486,-16.782
+12,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-34.637,-48.147,-21.601
+12,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,17.182,6.175,27.247
+12,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,34.637,21.601,48.147
+12,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,13.016,0.163,25.664
+13,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-24.461,-33.348,-15.813
+13,Model A: tuned shape,Model A: one slot length,cost_Balanced,-28.561,-33.741,-23.542
+13,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-37.981,-51.524,-24.127
+13,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,13.52,2.481,23.977
+13,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,37.981,24.127,51.524
+13,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,9.42,-4.247,22.006
+14,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-26.593,-35.595,-17.794
+14,Model A: tuned shape,Model A: one slot length,cost_Balanced,-30.734,-36.024,-25.73
+14,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-38.608,-52.355,-24.402
+14,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,12.015,0.746,22.826
+14,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,38.608,24.402,52.355
+14,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,7.874,-5.357,20.637
+15,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-19.637,-28.427,-10.713
+15,Model A: tuned shape,Model A: one slot length,cost_Balanced,-26.88,-31.15,-22.832
+15,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-29.958,-44.288,-15.783
+15,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,10.321,-1.181,21.611
+15,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,29.958,15.783,44.288
+15,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,3.078,-9.76,16.379
+16,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-19.637,-28.427,-10.713
+16,Model A: tuned shape,Model A: one slot length,cost_Balanced,-26.88,-31.15,-22.832
+16,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-29.958,-44.288,-15.783
+16,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,10.321,-1.181,21.611
+16,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,29.958,15.783,44.288
+16,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,3.078,-9.76,16.379
+17,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-21.88,-30.687,-13.028
+17,Model A: tuned shape,Model A: one slot length,cost_Balanced,-29.014,-33.31,-24.836
+17,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-30.459,-44.813,-16.43
+17,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,8.578,-3.277,20.298
+17,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,30.459,16.43,44.813
+17,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,1.445,-11.892,14.824
+18,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-29.404,-39.28,-20.054
+18,Model A: tuned shape,Model A: one slot length,cost_Balanced,-30.326,-37.058,-23.823
+18,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-46.55,-59.808,-32.531
+18,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,17.146,7.819,26.235
+18,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,46.55,32.531,59.808
+18,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,16.223,4.45,28.069
+19,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-12.144,-20.86,-3.513
+19,Model A: tuned shape,Model A: one slot length,cost_Balanced,-18.238,-21.976,-14.347
+19,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-28.157,-41.562,-15.043
+19,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,16.013,4.983,26.731
+19,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,28.157,15.043,41.562
+19,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,9.919,-2.815,22.725
+20,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-23.624,-33.074,-14.956
+20,Model A: tuned shape,Model A: one slot length,cost_Balanced,-26.678,-32.376,-21.127
+20,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-41.926,-54.481,-28.915
+20,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,18.302,7.798,27.868
+20,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,41.926,28.915,54.481
+20,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,15.248,3.131,27.405
+21,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-16.829,-25.593,-7.851
+21,Model A: tuned shape,Model A: one slot length,cost_Balanced,-24.061,-28.123,-19.929
+21,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-28.886,-42.948,-14.983
+21,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,12.057,0.869,23.192
+21,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,28.886,14.983,42.948
+21,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,4.825,-7.845,18.292
+22,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-11.078,-19.741,-2.981
+22,Model A: tuned shape,Model A: one slot length,cost_Balanced,-16.077,-19.971,-12.201
+22,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-29.568,-42.981,-16.795
+22,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,18.491,7.74,28.957
+22,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,29.568,16.795,42.981
+22,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,13.491,0.881,26.149
+23,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-29.404,-39.28,-20.054
+23,Model A: tuned shape,Model A: one slot length,cost_Balanced,-30.326,-37.058,-23.823
+23,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-46.55,-59.808,-32.531
+23,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,17.146,7.819,26.235
+23,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,46.55,32.531,59.808
+23,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,16.223,4.45,28.069
+24,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-10.527,-19.399,-1.914
+24,Model A: tuned shape,Model A: one slot length,cost_Balanced,-20.746,-24.813,-16.681
+24,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-20.679,-35.351,-6.407
+24,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,10.152,-2.692,22.261
+24,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,20.679,6.407,35.351
+24,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,-0.067,-13.689,14.296
+25,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-12.651,-21.516,-4.023
+25,Model A: tuned shape,Model A: one slot length,cost_Balanced,-22.826,-27.136,-18.764
+25,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-21.038,-36.131,-5.911
+25,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,8.387,-4.81,20.718
+25,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,21.038,5.911,36.131
+25,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,-1.788,-15.659,12.841
+26,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-27.665,-37.618,-18.256
+26,Model A: tuned shape,Model A: one slot length,cost_Balanced,-28.634,-35.183,-22.287
+26,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-46.024,-59.22,-32.378
+26,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,18.359,9.163,27.57
+26,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,46.024,32.378,59.22
+26,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,17.39,5.682,28.973
+27,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-26.593,-35.595,-17.794
+27,Model A: tuned shape,Model A: one slot length,cost_Balanced,-30.734,-36.024,-25.73
+27,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-38.608,-52.355,-24.402
+27,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,12.015,0.746,22.826
+27,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,38.608,24.402,52.355
+27,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,7.874,-5.357,20.637
+28,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-17.456,-26.035,-9.064
+28,Model A: tuned shape,Model A: one slot length,cost_Balanced,-21.622,-26.486,-16.782
+28,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-34.637,-48.147,-21.601
+28,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,17.182,6.175,27.247
+28,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,34.637,21.601,48.147
+28,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,13.016,0.163,25.664
+29,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-21.219,-30.035,-12.725
+29,Model A: tuned shape,Model A: one slot length,cost_Balanced,-25.474,-30.461,-20.474
+29,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-36.432,-49.978,-22.807
+29,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,15.214,4.392,25.48
+29,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,36.432,22.807,49.978
+29,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,10.958,-2.306,23.715
+30,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-19.532,-28.89,-10.974
+30,Model A: tuned shape,Model A: one slot length,cost_Balanced,-22.188,-27.547,-16.658
+30,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-39.088,-51.811,-26.502
+30,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,19.556,9.53,29.406
+30,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,39.088,26.502,51.811
+30,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,16.9,4.848,28.767
+31,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-16.829,-25.593,-7.851
+31,Model A: tuned shape,Model A: one slot length,cost_Balanced,-24.061,-28.123,-19.929
+31,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-28.886,-42.948,-14.983
+31,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,12.057,0.869,23.192
+31,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,28.886,14.983,42.948
+31,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,4.825,-7.845,18.292
+32,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-16.829,-25.593,-7.851
+32,Model A: tuned shape,Model A: one slot length,cost_Balanced,-24.061,-28.123,-19.929
+32,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-28.886,-42.948,-14.983
+32,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,12.057,0.869,23.192
+32,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,28.886,14.983,42.948
+32,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,4.825,-7.845,18.292
+33,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-28.853,-38.446,-20.166
+33,Model A: tuned shape,Model A: one slot length,cost_Balanced,-31.871,-37.74,-26.086
+33,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-44.29,-56.903,-30.727
+33,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,15.437,4.96,25.286
+33,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,44.29,30.727,56.903
+33,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,12.418,0.339,24.565
+34,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-10.877,-19.157,-2.978
+34,Model A: tuned shape,Model A: one slot length,cost_Balanced,-14.321,-17.827,-10.801
+34,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-31.994,-44.556,-19.862
+34,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,21.117,11.567,30.815
+34,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,31.994,19.862,44.556
+34,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,17.674,5.945,30.088
+35,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-11.291,-19.952,-3.164
+35,Model A: tuned shape,Model A: one slot length,cost_Balanced,-13.946,-18.253,-9.568
+35,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-32.941,-46.082,-21.051
+35,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,21.65,11.722,31.867
+35,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,32.941,21.051,46.082
+35,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,18.995,6.604,31.643
+36,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-10.877,-19.157,-2.978
+36,Model A: tuned shape,Model A: one slot length,cost_Balanced,-14.321,-17.827,-10.801
+36,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-31.994,-44.556,-19.862
+36,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,21.117,11.567,30.815
+36,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,31.994,19.862,44.556
+36,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,17.674,5.945,30.088
+37,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-13.628,-22.416,-4.93
+37,Model A: tuned shape,Model A: one slot length,cost_Balanced,-20.621,-24.659,-16.535
+37,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-27.924,-41.78,-14.509
+37,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,14.295,3.275,25.151
+37,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,27.924,14.509,41.78
+37,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,7.302,-5.414,20.612
+38,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-14.831,-23.642,-6.528
+38,Model A: tuned shape,Model A: one slot length,cost_Balanced,-10.093,-12.794,-7.291
+38,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-40.144,-54.991,-27.358
+38,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,25.313,14.845,36.924
+38,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,40.144,27.358,54.991
+38,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,30.052,17.712,43.622
+39,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-19.637,-28.427,-10.713
+39,Model A: tuned shape,Model A: one slot length,cost_Balanced,-26.88,-31.15,-22.832
+39,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-29.958,-44.288,-15.783
+39,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,10.321,-1.181,21.611
+39,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,29.958,15.783,44.288
+39,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,3.078,-9.76,16.379
+40,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-27.665,-37.618,-18.256
+40,Model A: tuned shape,Model A: one slot length,cost_Balanced,-28.634,-35.183,-22.287
+40,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-46.024,-59.22,-32.378
+40,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,18.359,9.163,27.57
+40,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,46.024,32.378,59.22
+40,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,17.39,5.682,28.973
+41,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-15.159,-23.924,-6.71
+41,Model A: tuned shape,Model A: one slot length,cost_Balanced,-25.443,-29.702,-21.193
+41,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-21.949,-37.122,-6.795
+41,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,6.79,-6.44,19.397
+41,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,21.949,6.795,37.122
+41,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,-3.493,-17.39,11.231
+42,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-24.461,-33.348,-15.813
+42,Model A: tuned shape,Model A: one slot length,cost_Balanced,-28.561,-33.741,-23.542
+42,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-37.981,-51.524,-24.127
+42,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,13.52,2.481,23.977
+42,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,37.981,24.127,51.524
+42,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,9.42,-4.247,22.006
+43,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-16.829,-25.593,-7.851
+43,Model A: tuned shape,Model A: one slot length,cost_Balanced,-24.061,-28.123,-19.929
+43,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-28.886,-42.948,-14.983
+43,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,12.057,0.869,23.192
+43,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,28.886,14.983,42.948
+43,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,4.825,-7.845,18.292
+44,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-11.291,-19.952,-3.164
+44,Model A: tuned shape,Model A: one slot length,cost_Balanced,-13.946,-18.253,-9.568
+44,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-32.941,-46.082,-21.051
+44,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,21.65,11.722,31.867
+44,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,32.941,21.051,46.082
+44,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,18.995,6.604,31.643
+45,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-21.88,-30.687,-13.028
+45,Model A: tuned shape,Model A: one slot length,cost_Balanced,-29.014,-33.31,-24.836
+45,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-30.459,-44.813,-16.43
+45,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,8.578,-3.277,20.298
+45,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,30.459,16.43,44.813
+45,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,1.445,-11.892,14.824
+46,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-9.306,-17.459,-1.516
+46,Model A: tuned shape,Model A: one slot length,cost_Balanced,-14.508,-17.6,-11.449
+46,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-31.461,-44.31,-19.434
+46,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,22.156,12.711,32.356
+46,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,31.461,19.434,44.31
+46,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,16.953,4.732,28.852
+47,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-8.057,-16.192,-0.121
+47,Model A: tuned shape,Model A: one slot length,cost_Balanced,-14.735,-18.072,-11.343
+47,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-27.948,-41.593,-14.972
+47,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,19.891,9.685,30.504
+47,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,27.948,14.972,41.593
+47,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,13.214,0.875,25.724
+48,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-15.033,-24.168,-6.362
+48,Model A: tuned shape,Model A: one slot length,cost_Balanced,-17.595,-22.785,-12.28
+48,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-36.073,-49.461,-23.553
+48,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,21.04,11.633,30.796
+48,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,36.073,23.553,49.461
+48,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,18.478,6.167,30.502
+49,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-15.817,-25.326,-6.616
+49,Model A: tuned shape,Model A: one slot length,cost_Balanced,-8.106,-10.783,-5.293
+49,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-39.976,-56.375,-26.387
+49,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,24.159,12.494,36.528
+49,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,39.976,26.387,56.375
+49,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,31.87,18.986,46.921
+50,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-15.033,-24.168,-6.362
+50,Model A: tuned shape,Model A: one slot length,cost_Balanced,-17.595,-22.785,-12.28
+50,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-36.073,-49.461,-23.553
+50,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,21.04,11.633,30.796
+50,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,36.073,23.553,49.461
+50,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,18.478,6.167,30.502
+51,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-8.032,-16.386,0.116
+51,Model A: tuned shape,Model A: one slot length,cost_Balanced,-16.278,-19.867,-12.772
+51,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-24.995,-38.983,-12.134
+51,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,16.964,5.661,28.15
+51,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,24.995,12.134,38.983
+51,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,8.718,-4.064,21.598
+52,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-10.993,-19.77,-2.517
+52,Model A: tuned shape,Model A: one slot length,cost_Balanced,-8.714,-12.467,-4.682
+52,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-36.75,-49.974,-24.151
+52,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,25.756,16.006,36.126
+52,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,36.75,24.151,49.974
+52,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,28.035,16.2,40.48
+53,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-15.159,-23.924,-6.71
+53,Model A: tuned shape,Model A: one slot length,cost_Balanced,-25.443,-29.702,-21.193
+53,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-21.949,-37.122,-6.795
+53,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,6.79,-6.44,19.397
+53,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,21.949,6.795,37.122
+53,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,-3.493,-17.39,11.231
+54,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-12.651,-21.516,-4.023
+54,Model A: tuned shape,Model A: one slot length,cost_Balanced,-22.826,-27.136,-18.764
+54,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-21.038,-36.131,-5.911
+54,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,8.387,-4.81,20.718
+54,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,21.038,5.911,36.131
+54,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,-1.788,-15.659,12.841
+55,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-28.853,-38.446,-20.166
+55,Model A: tuned shape,Model A: one slot length,cost_Balanced,-31.871,-37.74,-26.086
+55,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-44.29,-56.903,-30.727
+55,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,15.437,4.96,25.286
+55,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,44.29,30.727,56.903
+55,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,12.418,0.339,24.565
+56,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-7.668,-16.035,0.555
+56,Model A: tuned shape,Model A: one slot length,cost_Balanced,-17.021,-20.618,-13.214
+56,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-22.359,-36.68,-8.408
+56,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,14.691,2.842,26.108
+56,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,22.359,8.408,36.68
+56,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,5.338,-7.806,18.782
+57,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-12.144,-20.86,-3.513
+57,Model A: tuned shape,Model A: one slot length,cost_Balanced,-18.238,-21.976,-14.347
+57,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-28.157,-41.562,-15.043
+57,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,16.013,4.983,26.731
+57,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,28.157,15.043,41.562
+57,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,9.919,-2.815,22.725
+58,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-8.326,-17.155,0.125
+58,Model A: tuned shape,Model A: one slot length,cost_Balanced,-18.393,-22.12,-14.359
+58,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-20.718,-35.19,-6.754
+58,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,12.392,-0.079,24.169
+58,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,20.718,6.754,35.19
+58,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,2.325,-11.254,15.994
+59,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-21.88,-30.687,-13.028
+59,Model A: tuned shape,Model A: one slot length,cost_Balanced,-29.014,-33.31,-24.836
+59,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-30.459,-44.813,-16.43
+59,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,8.578,-3.277,20.298
+59,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,30.459,16.43,44.813
+59,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,1.445,-11.892,14.824
+60,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-10.077,-19.114,-1.735
+60,Model A: tuned shape,Model A: one slot length,cost_Balanced,-9.916,-14.238,-5.461
+60,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-35.677,-48.593,-23.232
+60,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,25.599,15.816,35.699
+60,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,35.677,23.232,48.593
+60,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,25.761,14.217,37.92
+61,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-19.532,-28.89,-10.974
+61,Model A: tuned shape,Model A: one slot length,cost_Balanced,-22.188,-27.547,-16.658
+61,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-39.088,-51.811,-26.502
+61,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,19.556,9.53,29.406
+61,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,39.088,26.502,51.811
+61,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,16.9,4.848,28.767
+62,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-7.668,-16.035,0.555
+62,Model A: tuned shape,Model A: one slot length,cost_Balanced,-17.021,-20.618,-13.214
+62,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-22.359,-36.68,-8.408
+62,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,14.691,2.842,26.108
+62,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,22.359,8.408,36.68
+62,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,5.338,-7.806,18.782
+63,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-15.033,-24.168,-6.362
+63,Model A: tuned shape,Model A: one slot length,cost_Balanced,-17.595,-22.785,-12.28
+63,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-36.073,-49.461,-23.553
+63,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,21.04,11.633,30.796
+63,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,36.073,23.553,49.461
+63,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,18.478,6.167,30.502
+64,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-28.853,-38.446,-20.166
+64,Model A: tuned shape,Model A: one slot length,cost_Balanced,-31.871,-37.74,-26.086
+64,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-44.29,-56.903,-30.727
+64,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,15.437,4.96,25.286
+64,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,44.29,30.727,56.903
+64,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,12.418,0.339,24.565
+65,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-13.628,-22.416,-4.93
+65,Model A: tuned shape,Model A: one slot length,cost_Balanced,-20.621,-24.659,-16.535
+65,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-27.924,-41.78,-14.509
+65,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,14.295,3.275,25.151
+65,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,27.924,14.509,41.78
+65,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,7.302,-5.414,20.612
+66,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-29.404,-39.28,-20.054
+66,Model A: tuned shape,Model A: one slot length,cost_Balanced,-30.326,-37.058,-23.823
+66,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-46.55,-59.808,-32.531
+66,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,17.146,7.819,26.235
+66,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,46.55,32.531,59.808
+66,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,16.223,4.45,28.069
+67,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-24.516,-34.313,-15.22
+67,Model A: tuned shape,Model A: one slot length,cost_Balanced,-25.677,-32.257,-19.106
+67,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-44.217,-57.587,-30.814
+67,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,19.7,10.57,28.908
+67,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,44.217,30.814,57.587
+67,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,18.54,6.936,30.569
+68,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-8.149,-17.35,0.69
+68,Model A: tuned shape,Model A: one slot length,cost_Balanced,-5.757,-10.434,-0.662
+68,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-33.106,-46.949,-19.85
+68,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,24.957,14.984,35.03
+68,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,33.106,19.85,46.949
+68,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,27.349,14.568,39.779
+69,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-10.657,-19.463,-2.145
+69,Model A: tuned shape,Model A: one slot length,cost_Balanced,-12.766,-17.341,-7.85
+69,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-34.414,-47.203,-21.925
+69,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,23.757,14.207,33.378
+69,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,34.414,21.925,47.203
+69,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,21.648,9.649,33.997
+70,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-26.816,-36.427,-17.942
+70,Model A: tuned shape,Model A: one slot length,cost_Balanced,-29.818,-35.591,-24.127
+70,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-43.605,-56.446,-30.493
+70,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,16.789,6.536,26.401
+70,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,43.605,30.493,56.446
+70,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,13.787,1.682,26.062
+71,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-8.326,-17.155,0.125
+71,Model A: tuned shape,Model A: one slot length,cost_Balanced,-18.393,-22.12,-14.359
+71,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-20.718,-35.19,-6.754
+71,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,12.392,-0.079,24.169
+71,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,20.718,6.754,35.19
+71,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,2.325,-11.254,15.994
+72,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-10.845,-19.141,-2.953
+72,Model A: tuned shape,Model A: one slot length,cost_Balanced,-10.781,-14.261,-6.934
+72,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-36.913,-49.407,-24.912
+72,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,26.068,16.552,36.016
+72,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,36.913,24.912,49.407
+72,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,26.132,14.398,38.741
+73,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-10.527,-19.399,-1.914
+73,Model A: tuned shape,Model A: one slot length,cost_Balanced,-20.746,-24.813,-16.681
+73,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-20.679,-35.351,-6.407
+73,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,10.152,-2.692,22.261
+73,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,20.679,6.407,35.351
+73,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,-0.067,-13.689,14.296
+74,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-13.855,-22.51,-5.442
+74,Model A: tuned shape,Model A: one slot length,cost_Balanced,-17.665,-22.094,-13.069
+74,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-33.229,-46.165,-20.214
+74,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,19.374,9.297,29.907
+74,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,33.229,20.214,46.165
+74,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,15.564,2.892,28.043
+75,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-15.159,-23.924,-6.71
+75,Model A: tuned shape,Model A: one slot length,cost_Balanced,-25.443,-29.702,-21.193
+75,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-21.949,-37.122,-6.795
+75,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,6.79,-6.44,19.397
+75,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,21.949,6.795,37.122
+75,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,-3.493,-17.39,11.231
+76,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-13.628,-22.416,-4.93
+76,Model A: tuned shape,Model A: one slot length,cost_Balanced,-20.621,-24.659,-16.535
+76,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-27.924,-41.78,-14.509
+76,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,14.295,3.275,25.151
+76,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,27.924,14.509,41.78
+76,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,7.302,-5.414,20.612
+77,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-24.461,-33.348,-15.813
+77,Model A: tuned shape,Model A: one slot length,cost_Balanced,-28.561,-33.741,-23.542
+77,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-37.981,-51.524,-24.127
+77,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,13.52,2.481,23.977
+77,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,37.981,24.127,51.524
+77,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,9.42,-4.247,22.006
+78,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-23.624,-33.074,-14.956
+78,Model A: tuned shape,Model A: one slot length,cost_Balanced,-26.678,-32.376,-21.127
+78,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-41.926,-54.481,-28.915
+78,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,18.302,7.798,27.868
+78,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,41.926,28.915,54.481
+78,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,15.248,3.131,27.405
+79,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-23.624,-33.074,-14.956
+79,Model A: tuned shape,Model A: one slot length,cost_Balanced,-26.678,-32.376,-21.127
+79,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-41.926,-54.481,-28.915
+79,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,18.302,7.798,27.868
+79,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,41.926,28.915,54.481
+79,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,15.248,3.131,27.405
+80,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-23.624,-33.074,-14.956
+80,Model A: tuned shape,Model A: one slot length,cost_Balanced,-26.678,-32.376,-21.127
+80,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-41.926,-54.481,-28.915
+80,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,18.302,7.798,27.868
+80,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,41.926,28.915,54.481
+80,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,15.248,3.131,27.405
+81,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-10.845,-19.141,-2.953
+81,Model A: tuned shape,Model A: one slot length,cost_Balanced,-10.781,-14.261,-6.934
+81,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-36.913,-49.407,-24.912
+81,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,26.068,16.552,36.016
+81,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,36.913,24.912,49.407
+81,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,26.132,14.398,38.741
+82,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-12.651,-21.516,-4.023
+82,Model A: tuned shape,Model A: one slot length,cost_Balanced,-22.826,-27.136,-18.764
+82,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-21.038,-36.131,-5.911
+82,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,8.387,-4.81,20.718
+82,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,21.038,5.911,36.131
+82,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,-1.788,-15.659,12.841
+83,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-26.816,-36.427,-17.942
+83,Model A: tuned shape,Model A: one slot length,cost_Balanced,-29.818,-35.591,-24.127
+83,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-43.605,-56.446,-30.493
+83,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,16.789,6.536,26.401
+83,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,43.605,30.493,56.446
+83,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,13.787,1.682,26.062
+84,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-8.032,-16.386,0.116
+84,Model A: tuned shape,Model A: one slot length,cost_Balanced,-16.278,-19.867,-12.772
+84,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-24.995,-38.983,-12.134
+84,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,16.964,5.661,28.15
+84,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,24.995,12.134,38.983
+84,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,8.718,-4.064,21.598
+85,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-13.73,-23.372,-4.626
+85,Model A: tuned shape,Model A: one slot length,cost_Balanced,-14.922,-20.713,-8.737
+85,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-35.882,-49.365,-22.555
+85,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,22.152,12.508,31.491
+85,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,35.882,22.555,49.365
+85,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,20.96,8.664,33.098
+86,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-12.651,-21.516,-4.023
+86,Model A: tuned shape,Model A: one slot length,cost_Balanced,-22.826,-27.136,-18.764
+86,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-21.038,-36.131,-5.911
+86,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,8.387,-4.81,20.718
+86,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,21.038,5.911,36.131
+86,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,-1.788,-15.659,12.841
+87,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-8.326,-17.155,0.125
+87,Model A: tuned shape,Model A: one slot length,cost_Balanced,-18.393,-22.12,-14.359
+87,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-20.718,-35.19,-6.754
+87,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,12.392,-0.079,24.169
+87,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,20.718,6.754,35.19
+87,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,2.325,-11.254,15.994
+88,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-23.624,-33.074,-14.956
+88,Model A: tuned shape,Model A: one slot length,cost_Balanced,-26.678,-32.376,-21.127
+88,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-41.926,-54.481,-28.915
+88,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,18.302,7.798,27.868
+88,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,41.926,28.915,54.481
+88,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,15.248,3.131,27.405
+89,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-9.306,-17.459,-1.516
+89,Model A: tuned shape,Model A: one slot length,cost_Balanced,-14.508,-17.6,-11.449
+89,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-31.461,-44.31,-19.434
+89,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,22.156,12.711,32.356
+89,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,31.461,19.434,44.31
+89,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,16.953,4.732,28.852
+90,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-7.668,-16.035,0.555
+90,Model A: tuned shape,Model A: one slot length,cost_Balanced,-17.021,-20.618,-13.214
+90,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-22.359,-36.68,-8.408
+90,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,14.691,2.842,26.108
+90,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,22.359,8.408,36.68
+90,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,5.338,-7.806,18.782
+91,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-27.665,-37.618,-18.256
+91,Model A: tuned shape,Model A: one slot length,cost_Balanced,-28.634,-35.183,-22.287
+91,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-46.024,-59.22,-32.378
+91,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,18.359,9.163,27.57
+91,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,46.024,32.378,59.22
+91,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,17.39,5.682,28.973
+92,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-26.593,-35.595,-17.794
+92,Model A: tuned shape,Model A: one slot length,cost_Balanced,-30.734,-36.024,-25.73
+92,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-38.608,-52.355,-24.402
+92,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,12.015,0.746,22.826
+92,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,38.608,24.402,52.355
+92,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,7.874,-5.357,20.637
+93,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-15.159,-23.924,-6.71
+93,Model A: tuned shape,Model A: one slot length,cost_Balanced,-25.443,-29.702,-21.193
+93,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-21.949,-37.122,-6.795
+93,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,6.79,-6.44,19.397
+93,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,21.949,6.795,37.122
+93,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,-3.493,-17.39,11.231
+94,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-24.516,-34.313,-15.22
+94,Model A: tuned shape,Model A: one slot length,cost_Balanced,-25.677,-32.257,-19.106
+94,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-44.217,-57.587,-30.814
+94,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,19.7,10.57,28.908
+94,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,44.217,30.814,57.587
+94,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,18.54,6.936,30.569
+95,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-19.637,-28.427,-10.713
+95,Model A: tuned shape,Model A: one slot length,cost_Balanced,-26.88,-31.15,-22.832
+95,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-29.958,-44.288,-15.783
+95,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,10.321,-1.181,21.611
+95,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,29.958,15.783,44.288
+95,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,3.078,-9.76,16.379
+96,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-23.624,-33.074,-14.956
+96,Model A: tuned shape,Model A: one slot length,cost_Balanced,-26.678,-32.376,-21.127
+96,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-41.926,-54.481,-28.915
+96,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,18.302,7.798,27.868
+96,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,41.926,28.915,54.481
+96,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,15.248,3.131,27.405
+97,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-26.816,-36.427,-17.942
+97,Model A: tuned shape,Model A: one slot length,cost_Balanced,-29.818,-35.591,-24.127
+97,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-43.605,-56.446,-30.493
+97,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,16.789,6.536,26.401
+97,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,43.605,30.493,56.446
+97,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,13.787,1.682,26.062
+98,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-19.532,-28.89,-10.974
+98,Model A: tuned shape,Model A: one slot length,cost_Balanced,-22.188,-27.547,-16.658
+98,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-39.088,-51.811,-26.502
+98,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,19.556,9.53,29.406
+98,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,39.088,26.502,51.811
+98,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,16.9,4.848,28.767
+99,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-24.461,-33.348,-15.813
+99,Model A: tuned shape,Model A: one slot length,cost_Balanced,-28.561,-33.741,-23.542
+99,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-37.981,-51.524,-24.127
+99,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,13.52,2.481,23.977
+99,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,37.981,24.127,51.524
+99,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,9.42,-4.247,22.006
+100,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-21.219,-30.035,-12.725
+100,Model A: tuned shape,Model A: one slot length,cost_Balanced,-25.474,-30.461,-20.474
+100,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-36.432,-49.978,-22.807
+100,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,15.214,4.392,25.48
+100,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,36.432,22.807,49.978
+100,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,10.958,-2.306,23.715
+101,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-24.516,-34.313,-15.22
+101,Model A: tuned shape,Model A: one slot length,cost_Balanced,-25.677,-32.257,-19.106
+101,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-44.217,-57.587,-30.814
+101,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,19.7,10.57,28.908
+101,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,44.217,30.814,57.587
+101,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,18.54,6.936,30.569
+102,First visit x cancer: tuned shape,Model A: one slot length,cost_Balanced,-11.423,-19.345,-3.563
+102,Model A: tuned shape,Model A: one slot length,cost_Balanced,-13.259,-16.302,-10.084
+102,"Model C: tuned shape (Step 8, frozen)",Model A: one slot length,cost_Balanced,-35.373,-47.657,-23.446
+102,First visit x cancer: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,23.95,14.547,33.725
+102,Model A: one slot length,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,35.373,23.446,47.657
+102,Model A: tuned shape,"Model C: tuned shape (Step 8, frozen)",cost_Balanced,22.114,10.839,33.797

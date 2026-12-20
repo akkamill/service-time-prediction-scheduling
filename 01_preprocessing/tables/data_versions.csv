@@ -1,0 +1,4 @@
+version,rows,train_rows,test_rows,train_mean_min,train_median_min
+V1 original,6637,3189,3448,13.45,12.23
+V2 final excluded,6302,3025,3277,13.18,12.0
+V3 measurement-aware,5509,2659,2850,12.79,11.78

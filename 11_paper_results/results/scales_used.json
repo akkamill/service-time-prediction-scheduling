@@ -1,0 +1,13 @@
+{
+  "Model A": 1.05,
+  "First visit": 1.05,
+  "First visit × cancer": 1.05,
+  "Model B (K=3)": 1.1,
+  "Model B (K=4)": 1.1,
+  "Model C (absolute-error)": 1.1,
+  "Model C (squared-error)": 1.05,
+  "Model A, tuned shape": 1.0,
+  "First visit × cancer, tuned shape": 1.0,
+  "Model C, tuned shape": 0.95,
+  "Perfect information": 1.0
+}

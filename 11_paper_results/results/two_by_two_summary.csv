@@ -1,0 +1,33 @@
+scenario,cell,booked_min,mean_wait,idle_min,overtime_min,cost_Balanced
+Calibrated: leaning late,Model A | plain scale,227.163,15.484,34.927,36.195,633.027
+Staff-informed: early,Model A | plain scale,227.163,11.138,5.52,15.314,296.314
+On time,Model A | plain scale,227.163,13.604,15.366,21.548,424.548
+On time but very variable,Model A | plain scale,227.163,11.775,26.566,30.274,493.842
+Calibrated: leaning late,Model A | shaped scale,216.346,17.859,29.311,31.286,624.834
+Staff-informed: early,Model A | shaped scale,216.346,14.604,2.794,13.438,337.011
+On time,Model A | shaped scale,216.346,16.563,10.924,18.216,440.445
+On time but very variable,Model A | shaped scale,216.346,13.863,20.404,25.241,476.442
+Calibrated: leaning late,"Model A, tuned shape | plain scale",227.204,12.157,41.201,41.741,631.826
+Staff-informed: early,"Model A, tuned shape | plain scale",227.204,8.157,10.139,18.661,283.923
+On time,"Model A, tuned shape | plain scale",227.204,10.339,21.619,26.458,422.289
+On time but very variable,"Model A, tuned shape | plain scale",227.204,9.33,32.935,35.507,507.723
+Calibrated: leaning late,"Model A, tuned shape | shaped scale",216.384,13.936,34.375,35.657,599.792
+Staff-informed: early,"Model A, tuned shape | shaped scale",216.384,10.807,5.89,15.571,294.644
+On time,"Model A, tuned shape | shaped scale",216.384,12.506,15.504,21.69,407.029
+On time but very variable,"Model A, tuned shape | shaped scale",216.384,10.925,25.806,29.493,470.973
+Calibrated: leaning late,Model C (squared-error) | plain scale,244.717,11.71,43.392,41.961,644.519
+Staff-informed: early,Model C (squared-error) | plain scale,244.717,6.106,9.544,16.142,242.573
+On time,Model C (squared-error) | plain scale,244.717,8.952,22.012,24.249,398.031
+On time but very variable,Model C (squared-error) | plain scale,244.717,8.611,35.982,36.023,519.956
+Calibrated: leaning late,Model C (squared-error) | shaped scale,221.41,16.268,29.7,29.897,602.878
+Staff-informed: early,Model C (squared-error) | shaped scale,221.41,12.656,2.221,12.421,312.754
+On time,Model C (squared-error) | shaped scale,221.41,14.548,10.458,16.289,407.243
+On time but very variable,Model C (squared-error) | shaped scale,221.41,12.459,21.21,23.842,458.847
+Calibrated: leaning late,"Model C, tuned shape | plain scale",245.015,9.06,53.666,51.431,693.495
+Staff-informed: early,"Model C, tuned shape | plain scale",245.015,4.564,19.062,22.683,293.889
+On time,"Model C, tuned shape | plain scale",245.015,6.945,33.125,33.435,462.102
+On time but very variable,"Model C, tuned shape | plain scale",245.015,6.784,45.878,44.693,578.464
+Calibrated: leaning late,"Model C, tuned shape | shaped scale",221.68,12.043,37.017,36.126,590.055
+Staff-informed: early,"Model C, tuned shape | shaped scale",221.68,8.474,6.508,14.396,263.983
+On time,"Model C, tuned shape | shaped scale",221.68,10.362,17.49,20.929,385.907
+On time but very variable,"Model C, tuned shape | shaped scale",221.68,9.301,28.636,29.582,464.329

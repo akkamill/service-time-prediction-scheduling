@@ -1,0 +1,181 @@
+policy,scale,scenario,cost
+"Equal slots, one at a time",0.7,Calibrated: leaning late,939.019
+"Equal slots, one at a time",0.7,Staff-informed: early,980.435
+"Equal slots, one at a time",0.75,Calibrated: leaning late,880.429
+"Equal slots, one at a time",0.75,Staff-informed: early,892.675
+"Equal slots, one at a time",0.8,Calibrated: leaning late,825.306
+"Equal slots, one at a time",0.8,Staff-informed: early,805.098
+"Equal slots, one at a time",0.85,Calibrated: leaning late,773.921
+"Equal slots, one at a time",0.85,Staff-informed: early,717.702
+"Equal slots, one at a time",0.9,Calibrated: leaning late,730.496
+"Equal slots, one at a time",0.9,Staff-informed: early,631.634
+"Equal slots, one at a time",0.95,Calibrated: leaning late,696.225
+"Equal slots, one at a time",0.95,Staff-informed: early,551.197
+"Equal slots, one at a time",1.0,Calibrated: leaning late,672.799
+"Equal slots, one at a time",1.0,Staff-informed: early,483.07
+"Equal slots, one at a time",1.05,Calibrated: leaning late,659.171
+"Equal slots, one at a time",1.05,Staff-informed: early,427.151
+"Equal slots, one at a time",1.1,Calibrated: leaning late,657.712
+"Equal slots, one at a time",1.1,Staff-informed: early,386.87
+"Equal slots, one at a time",1.15,Calibrated: leaning late,668.263
+"Equal slots, one at a time",1.15,Staff-informed: early,363.89
+"Equal slots, one at a time",1.2,Calibrated: leaning late,689.256
+"Equal slots, one at a time",1.2,Staff-informed: early,358.353
+"Equal slots, one at a time",1.25,Calibrated: leaning late,719.987
+"Equal slots, one at a time",1.25,Staff-informed: early,366.508
+"Equal slots, one at a time",1.3,Calibrated: leaning late,758.817
+"Equal slots, one at a time",1.3,Staff-informed: early,387.068
+"Equal slots, one at a time",1.35,Calibrated: leaning late,805.607
+"Equal slots, one at a time",1.35,Staff-informed: early,420.196
+"Equal slots, one at a time",1.4,Calibrated: leaning late,859.582
+"Equal slots, one at a time",1.4,Staff-informed: early,463.999
+"Equal slots, one at a time",1.45,Calibrated: leaning late,919.815
+"Equal slots, one at a time",1.45,Staff-informed: early,517.006
+"Equal slots, one at a time",1.5,Calibrated: leaning late,984.646
+"Equal slots, one at a time",1.5,Staff-informed: early,577.855
+"Equal slots, one at a time",1.55,Calibrated: leaning late,1053.782
+"Equal slots, one at a time",1.55,Staff-informed: early,645.868
+"Model C, one at a time",0.7,Calibrated: leaning late,821.363
+"Model C, one at a time",0.7,Staff-informed: early,790.401
+"Model C, one at a time",0.75,Calibrated: leaning late,760.498
+"Model C, one at a time",0.75,Staff-informed: early,689.947
+"Model C, one at a time",0.8,Calibrated: leaning late,706.537
+"Model C, one at a time",0.8,Staff-informed: early,591.511
+"Model C, one at a time",0.85,Calibrated: leaning late,664.507
+"Model C, one at a time",0.85,Staff-informed: early,496.778
+"Model C, one at a time",0.9,Calibrated: leaning late,636.374
+"Model C, one at a time",0.9,Staff-informed: early,410.48
+"Model C, one at a time",0.95,Calibrated: leaning late,624.96
+"Model C, one at a time",0.95,Staff-informed: early,343.825
+"Model C, one at a time",1.0,Calibrated: leaning late,632.056
+"Model C, one at a time",1.0,Staff-informed: early,300.296
+"Model C, one at a time",1.05,Calibrated: leaning late,658.048
+"Model C, one at a time",1.05,Staff-informed: early,282.144
+"Model C, one at a time",1.1,Calibrated: leaning late,699.739
+"Model C, one at a time",1.1,Staff-informed: early,293.935
+"Model C, one at a time",1.15,Calibrated: leaning late,755.708
+"Model C, one at a time",1.15,Staff-informed: early,335.087
+"Model C, one at a time",1.2,Calibrated: leaning late,822.036
+"Model C, one at a time",1.2,Staff-informed: early,397.181
+"Model C, one at a time",1.25,Calibrated: leaning late,896.724
+"Model C, one at a time",1.25,Staff-informed: early,471.46
+"Model C, one at a time",1.3,Calibrated: leaning late,978.073
+"Model C, one at a time",1.3,Staff-informed: early,553.013
+"Model C, one at a time",1.35,Calibrated: leaning late,1063.787
+"Model C, one at a time",1.35,Staff-informed: early,641.003
+"Model C, one at a time",1.4,Calibrated: leaning late,1153.125
+"Model C, one at a time",1.4,Staff-informed: early,733.924
+"Model C, one at a time",1.45,Calibrated: leaning late,1245.032
+"Model C, one at a time",1.45,Staff-informed: early,830.424
+"Model C, one at a time",1.5,Calibrated: leaning late,1339.516
+"Model C, one at a time",1.5,Staff-informed: early,929.553
+"Model C, one at a time",1.55,Calibrated: leaning late,1435.64
+"Model C, one at a time",1.55,Staff-informed: early,1030.569
+"Model C 60th percentile, one at a time",0.7,Calibrated: leaning late,813.044
+"Model C 60th percentile, one at a time",0.7,Staff-informed: early,782.199
+"Model C 60th percentile, one at a time",0.75,Calibrated: leaning late,752.135
+"Model C 60th percentile, one at a time",0.75,Staff-informed: early,681.45
+"Model C 60th percentile, one at a time",0.8,Calibrated: leaning late,699.337
+"Model C 60th percentile, one at a time",0.8,Staff-informed: early,583.15
+"Model C 60th percentile, one at a time",0.85,Calibrated: leaning late,659.351
+"Model C 60th percentile, one at a time",0.85,Staff-informed: early,489.213
+"Model C 60th percentile, one at a time",0.9,Calibrated: leaning late,634.866
+"Model C 60th percentile, one at a time",0.9,Staff-informed: early,404.914
+"Model C 60th percentile, one at a time",0.95,Calibrated: leaning late,627.131
+"Model C 60th percentile, one at a time",0.95,Staff-informed: early,341.432
+"Model C 60th percentile, one at a time",1.0,Calibrated: leaning late,638.054
+"Model C 60th percentile, one at a time",1.0,Staff-informed: early,303.457
+"Model C 60th percentile, one at a time",1.05,Calibrated: leaning late,666.778
+"Model C 60th percentile, one at a time",1.05,Staff-informed: early,293.847
+"Model C 60th percentile, one at a time",1.1,Calibrated: leaning late,710.728
+"Model C 60th percentile, one at a time",1.1,Staff-informed: early,313.048
+"Model C 60th percentile, one at a time",1.15,Calibrated: leaning late,768.766
+"Model C 60th percentile, one at a time",1.15,Staff-informed: early,357.795
+"Model C 60th percentile, one at a time",1.2,Calibrated: leaning late,836.582
+"Model C 60th percentile, one at a time",1.2,Staff-informed: early,420.305
+"Model C 60th percentile, one at a time",1.25,Calibrated: leaning late,911.683
+"Model C 60th percentile, one at a time",1.25,Staff-informed: early,493.593
+"Model C 60th percentile, one at a time",1.3,Calibrated: leaning late,992.442
+"Model C 60th percentile, one at a time",1.3,Staff-informed: early,574.368
+"Model C 60th percentile, one at a time",1.35,Calibrated: leaning late,1078.422
+"Model C 60th percentile, one at a time",1.35,Staff-informed: early,661.084
+"Model C 60th percentile, one at a time",1.4,Calibrated: leaning late,1167.85
+"Model C 60th percentile, one at a time",1.4,Staff-informed: early,753.161
+"Model C 60th percentile, one at a time",1.45,Calibrated: leaning late,1260.179
+"Model C 60th percentile, one at a time",1.45,Staff-informed: early,848.822
+"Model C 60th percentile, one at a time",1.5,Calibrated: leaning late,1354.753
+"Model C 60th percentile, one at a time",1.5,Staff-informed: early,946.996
+"Model C 60th percentile, one at a time",1.55,Calibrated: leaning late,1451.49
+"Model C 60th percentile, one at a time",1.55,Staff-informed: early,1047.376
+"Model C dome, one at a time",0.7,Calibrated: leaning late,772.389
+"Model C dome, one at a time",0.7,Staff-informed: early,804.201
+"Model C dome, one at a time",0.75,Calibrated: leaning late,708.322
+"Model C dome, one at a time",0.75,Staff-informed: early,704.042
+"Model C dome, one at a time",0.8,Calibrated: leaning late,652.558
+"Model C dome, one at a time",0.8,Staff-informed: early,604.939
+"Model C dome, one at a time",0.85,Calibrated: leaning late,611.511
+"Model C dome, one at a time",0.85,Staff-informed: early,509.226
+"Model C dome, one at a time",0.9,Calibrated: leaning late,587.525
+"Model C dome, one at a time",0.9,Staff-informed: early,423.256
+"Model C dome, one at a time",0.95,Calibrated: leaning late,583.287
+"Model C dome, one at a time",0.95,Staff-informed: early,359.39
+"Model C dome, one at a time",1.0,Calibrated: leaning late,599.072
+"Model C dome, one at a time",1.0,Staff-informed: early,316.992
+"Model C dome, one at a time",1.05,Calibrated: leaning late,632.634
+"Model C dome, one at a time",1.05,Staff-informed: early,300.669
+"Model C dome, one at a time",1.1,Calibrated: leaning late,681.624
+"Model C dome, one at a time",1.1,Staff-informed: early,312.787
+"Model C dome, one at a time",1.15,Calibrated: leaning late,742.496
+"Model C dome, one at a time",1.15,Staff-informed: early,350.946
+"Model C dome, one at a time",1.2,Calibrated: leaning late,813.221
+"Model C dome, one at a time",1.2,Staff-informed: early,408.307
+"Model C dome, one at a time",1.25,Calibrated: leaning late,890.388
+"Model C dome, one at a time",1.25,Staff-informed: early,477.924
+"Model C dome, one at a time",1.3,Calibrated: leaning late,973.199
+"Model C dome, one at a time",1.3,Staff-informed: early,556.716
+"Model C dome, one at a time",1.35,Calibrated: leaning late,1060.048
+"Model C dome, one at a time",1.35,Staff-informed: early,642.971
+"Model C dome, one at a time",1.4,Calibrated: leaning late,1149.87
+"Model C dome, one at a time",1.4,Staff-informed: early,733.654
+"Model C dome, one at a time",1.45,Calibrated: leaning late,1242.03
+"Model C dome, one at a time",1.45,Staff-informed: early,828.476
+"Model C dome, one at a time",1.5,Calibrated: leaning late,1335.887
+"Model C dome, one at a time",1.5,Staff-informed: early,926.145
+"Model C dome, one at a time",1.55,Calibrated: leaning late,1431.633
+"Model C dome, one at a time",1.55,Staff-informed: early,1025.464
+"Model C tuned shape, one at a time",0.7,Calibrated: leaning late,736.016
+"Model C tuned shape, one at a time",0.7,Staff-informed: early,725.473
+"Model C tuned shape, one at a time",0.75,Calibrated: leaning late,677.636
+"Model C tuned shape, one at a time",0.75,Staff-informed: early,622.112
+"Model C tuned shape, one at a time",0.8,Calibrated: leaning late,631.923
+"Model C tuned shape, one at a time",0.8,Staff-informed: early,521.843
+"Model C tuned shape, one at a time",0.85,Calibrated: leaning late,602.047
+"Model C tuned shape, one at a time",0.85,Staff-informed: early,428.979
+"Model C tuned shape, one at a time",0.9,Calibrated: leaning late,590.368
+"Model C tuned shape, one at a time",0.9,Staff-informed: early,353.653
+"Model C tuned shape, one at a time",0.95,Calibrated: leaning late,597.111
+"Model C tuned shape, one at a time",0.95,Staff-informed: early,303.228
+"Model C tuned shape, one at a time",1.0,Calibrated: leaning late,622.56
+"Model C tuned shape, one at a time",1.0,Staff-informed: early,279.629
+"Model C tuned shape, one at a time",1.05,Calibrated: leaning late,663.842
+"Model C tuned shape, one at a time",1.05,Staff-informed: early,286.649
+"Model C tuned shape, one at a time",1.1,Calibrated: leaning late,719.152
+"Model C tuned shape, one at a time",1.1,Staff-informed: early,318.639
+"Model C tuned shape, one at a time",1.15,Calibrated: leaning late,784.877
+"Model C tuned shape, one at a time",1.15,Staff-informed: early,369.369
+"Model C tuned shape, one at a time",1.2,Calibrated: leaning late,857.853
+"Model C tuned shape, one at a time",1.2,Staff-informed: early,434.325
+"Model C tuned shape, one at a time",1.25,Calibrated: leaning late,936.695
+"Model C tuned shape, one at a time",1.25,Staff-informed: early,509.618
+"Model C tuned shape, one at a time",1.3,Calibrated: leaning late,1020.409
+"Model C tuned shape, one at a time",1.3,Staff-informed: early,592.631
+"Model C tuned shape, one at a time",1.35,Calibrated: leaning late,1107.527
+"Model C tuned shape, one at a time",1.35,Staff-informed: early,680.811
+"Model C tuned shape, one at a time",1.4,Calibrated: leaning late,1197.321
+"Model C tuned shape, one at a time",1.4,Staff-informed: early,772.954
+"Model C tuned shape, one at a time",1.45,Calibrated: leaning late,1289.58
+"Model C tuned shape, one at a time",1.45,Staff-informed: early,867.962
+"Model C tuned shape, one at a time",1.5,Calibrated: leaning late,1383.945
+"Model C tuned shape, one at a time",1.5,Staff-informed: early,965.284
+"Model C tuned shape, one at a time",1.55,Calibrated: leaning late,1479.519
+"Model C tuned shape, one at a time",1.55,Staff-informed: early,1064.583

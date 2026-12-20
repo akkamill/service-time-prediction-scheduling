@@ -1,0 +1,15 @@
+better,against,mae_lower_by,ci_low,ci_high
+XGBoost,A: one median,0.56,0.394,0.738
+XGBoost,"B duration clusters, K=4",0.092,0.014,0.177
+XGBoost,"B feature clusters, K=3",0.465,0.321,0.619
+XGBoost,Reference: first visit x cancer,0.339,0.196,0.496
+"B duration clusters, K=4",A: one median,0.468,0.323,0.613
+"B feature clusters, K=3",A: one median,0.096,0.031,0.159
+Reference: first visit x cancer,A: one median,0.221,0.128,0.318
+"B duration clusters, K=4","B feature clusters, K=3",0.373,0.251,0.5
+"B duration clusters, K=4",Reference: first visit x cancer,0.247,0.131,0.361
+Ridge,XGBoost,-0.068,-0.168,0.034
+Random forest,XGBoost,0.052,-0.022,0.135
+Hybrid: Ridge + XGBoost residuals,XGBoost,-0.013,-0.08,0.051
+Hybrid: K-means distances + XGBoost,XGBoost,-0.002,-0.035,0.031
+Hybrid: weighted blend,XGBoost,-0.056,-0.131,0.021

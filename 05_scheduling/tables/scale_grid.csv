@@ -1,0 +1,291 @@
+policy,scale,scenario,mean_wait,idle_min,overtime_min,booked_min,cost
+"Current: equal slots, 190-minute window",1.0,Calibrated: leaning late,27.917,22.867,20.552,190.0,756.272
+"Current: equal slots, 190-minute window",1.0,Staff-informed: early,28.639,3.055,11.506,190.0,636.93
+"Equal slots, tuned window",0.7,Calibrated: leaning late,46.792,11.522,16.09,133.0,1030.389
+"Equal slots, tuned window",0.7,Staff-informed: early,53.684,0.477,11.485,133.0,1088.113
+"Equal slots, tuned window",0.75,Calibrated: leaning late,43.435,12.932,16.655,142.5,977.983
+"Equal slots, tuned window",0.75,Staff-informed: early,49.357,0.658,11.485,142.5,1009.773
+"Equal slots, tuned window",0.8,Calibrated: leaning late,40.147,14.461,17.258,152.0,927.592
+"Equal slots, tuned window",0.8,Staff-informed: early,45.079,0.903,11.488,152.0,932.347
+"Equal slots, tuned window",0.85,Calibrated: leaning late,36.924,16.155,17.915,161.5,879.208
+"Equal slots, tuned window",0.85,Staff-informed: early,40.864,1.233,11.491,161.5,856.099
+"Equal slots, tuned window",0.9,Calibrated: leaning late,33.812,18.071,18.656,171.0,834.275
+"Equal slots, tuned window",0.9,Staff-informed: early,36.715,1.699,11.494,171.0,781.35
+"Equal slots, tuned window",0.95,Calibrated: leaning late,30.799,20.269,19.502,180.5,792.666
+"Equal slots, tuned window",0.95,Staff-informed: early,32.631,2.302,11.499,180.5,708.136
+"Equal slots, tuned window",1.0,Calibrated: leaning late,27.917,22.867,20.552,190.0,756.272
+"Equal slots, tuned window",1.0,Staff-informed: early,28.639,3.055,11.506,190.0,636.93
+"Equal slots, tuned window",1.05,Calibrated: leaning late,25.181,25.885,21.971,199.5,726.432
+"Equal slots, tuned window",1.05,Staff-informed: early,24.799,4.023,11.516,199.5,569.148
+"Equal slots, tuned window",1.1,Calibrated: leaning late,22.586,29.352,24.017,209.0,704.402
+"Equal slots, tuned window",1.1,Staff-informed: early,21.217,5.321,11.534,209.0,507.259
+"Equal slots, tuned window",1.15,Calibrated: leaning late,20.174,33.327,26.918,218.5,692.355
+"Equal slots, tuned window",1.15,Staff-informed: early,17.899,7.185,11.586,218.5,452.869
+"Equal slots, tuned window",1.2,Calibrated: leaning late,17.949,37.887,30.82,228.0,691.599
+"Equal slots, tuned window",1.2,Staff-informed: early,14.837,9.598,11.716,228.0,406.013
+"Equal slots, tuned window",1.25,Calibrated: leaning late,15.942,43.056,35.65,237.5,702.509
+"Equal slots, tuned window",1.25,Staff-informed: early,12.085,12.739,12.053,237.5,369.258
+"Equal slots, tuned window",1.3,Calibrated: leaning late,14.141,48.831,41.253,247.0,724.284
+"Equal slots, tuned window",1.3,Staff-informed: early,9.704,16.772,13.033,247.0,346.804
+"Equal slots, tuned window",1.35,Calibrated: leaning late,12.542,55.15,47.48,256.5,755.691
+"Equal slots, tuned window",1.35,Staff-informed: early,7.73,21.736,15.686,256.5,344.935
+"Equal slots, tuned window",1.4,Calibrated: leaning late,11.15,61.94,54.234,266.0,796.159
+"Equal slots, tuned window",1.4,Staff-informed: early,6.172,27.625,20.461,266.0,366.371
+"Equal slots, tuned window",1.45,Calibrated: leaning late,9.924,69.1,61.384,275.5,843.749
+"Equal slots, tuned window",1.45,Staff-informed: early,4.955,34.342,26.783,275.5,406.588
+"Equal slots, tuned window",1.5,Calibrated: leaning late,8.862,76.593,68.873,285.0,897.816
+"Equal slots, tuned window",1.5,Staff-informed: early,3.968,41.673,33.985,285.0,459.009
+"Equal slots, tuned window",1.55,Calibrated: leaning late,7.949,84.343,76.623,294.5,957.42
+"Equal slots, tuned window",1.55,Staff-informed: early,3.177,49.312,41.596,294.5,518.962
+Model A: one slot length,0.7,Calibrated: leaning late,40.023,12.107,17.915,148.68,877.07
+Model A: one slot length,0.7,Staff-informed: early,45.652,0.017,11.488,148.68,884.701
+Model A: one slot length,0.75,Calibrated: leaning late,36.27,13.699,18.86,159.3,818.068
+Model A: one slot length,0.75,Staff-informed: early,40.66,0.029,11.492,159.3,790.313
+Model A: one slot length,0.8,Calibrated: leaning late,32.623,15.622,20.074,169.92,764.441
+Model A: one slot length,0.8,Staff-informed: early,35.7,0.069,11.501,169.92,696.684
+Model A: one slot length,0.85,Calibrated: leaning late,29.142,18.072,21.734,180.54,719.085
+Model A: one slot length,0.85,Staff-informed: early,30.834,0.231,11.556,180.54,605.754
+Model A: one slot length,0.9,Calibrated: leaning late,25.887,21.106,23.938,191.16,684.048
+Model A: one slot length,0.9,Staff-informed: early,26.166,0.771,11.849,191.16,522.094
+Model A: one slot length,0.95,Calibrated: leaning late,22.887,24.865,26.835,201.78,661.301
+Model A: one slot length,0.95,Staff-informed: early,21.807,1.978,12.579,201.78,450.683
+Model A: one slot length,1.0,Calibrated: leaning late,20.207,29.474,30.638,212.4,653.698
+Model A: one slot length,1.0,Staff-informed: early,17.861,3.895,13.722,212.4,393.469
+Model A: one slot length,1.05,Calibrated: leaning late,17.8,34.862,35.311,223.02,659.749
+Model A: one slot length,1.05,Staff-informed: early,14.456,6.793,15.661,223.02,355.982
+Model A: one slot length,1.1,Calibrated: leaning late,15.646,40.96,40.749,233.64,678.301
+Model A: one slot length,1.1,Staff-informed: early,11.591,10.872,18.662,233.64,340.318
+Model A: one slot length,1.15,Calibrated: leaning late,13.771,47.753,46.87,244.26,709.168
+Model A: one slot length,1.15,Staff-informed: early,9.197,15.873,22.553,244.26,342.771
+Model A: one slot length,1.2,Calibrated: leaning late,12.172,55.239,53.669,254.88,752.202
+Model A: one slot length,1.2,Staff-informed: early,7.287,21.904,27.557,254.88,365.067
+Model A: one slot length,1.25,Calibrated: leaning late,10.817,63.249,61.009,265.5,805.162
+Model A: one slot length,1.25,Staff-informed: early,5.81,28.997,33.694,265.5,406.436
+Model A: one slot length,1.3,Calibrated: leaning late,9.685,71.63,68.734,276.12,866.035
+Model A: one slot length,1.3,Staff-informed: early,4.656,36.82,40.63,276.12,461.358
+Model A: one slot length,1.35,Calibrated: leaning late,8.703,80.292,76.736,286.74,932.474
+Model A: one slot length,1.35,Staff-informed: early,3.742,45.127,47.968,286.74,524.805
+Model A: one slot length,1.4,Calibrated: leaning late,7.856,89.151,84.958,297.36,1003.362
+Model A: one slot length,1.4,Staff-informed: early,3.013,53.804,55.557,297.36,594.513
+Model A: one slot length,1.45,Calibrated: leaning late,7.096,98.16,93.392,307.98,1077.604
+Model A: one slot length,1.45,Staff-informed: early,2.436,62.696,63.414,307.98,669.123
+Model A: one slot length,1.5,Calibrated: leaning late,6.447,107.3,102.044,318.6,1155.647
+Model A: one slot length,1.5,Staff-informed: early,1.979,71.773,71.544,318.6,748.079
+Model A: one slot length,1.55,Calibrated: leaning late,5.891,116.561,110.885,329.22,1236.76
+Model A: one slot length,1.55,Staff-informed: early,1.618,81.024,79.889,329.22,830.523
+Model B: group slots,0.7,Calibrated: leaning late,40.11,12.307,17.752,148.499,893.148
+Model B: group slots,0.7,Staff-informed: early,45.511,0.02,11.488,148.499,900.587
+Model B: group slots,0.75,Calibrated: leaning late,36.291,13.755,18.564,159.106,832.569
+Model B: group slots,0.75,Staff-informed: early,40.524,0.032,11.491,159.106,807.49
+Model B: group slots,0.8,Calibrated: leaning late,32.602,15.434,19.501,169.713,775.994
+Model B: group slots,0.8,Staff-informed: early,35.576,0.063,11.495,169.713,714.979
+Model B: group slots,0.85,Calibrated: leaning late,29.016,17.492,20.69,180.32,724.51
+Model B: group slots,0.85,Staff-informed: early,30.679,0.129,11.502,180.32,623.521
+Model B: group slots,0.9,Calibrated: leaning late,25.642,20.067,22.312,190.927,681.723
+Model B: group slots,0.9,Staff-informed: early,25.874,0.321,11.522,190.927,534.438
+Model B: group slots,0.95,Calibrated: leaning late,22.454,23.4,24.598,201.534,649.679
+Model B: group slots,0.95,Staff-informed: early,21.246,0.797,11.598,201.534,450.323
+Model B: group slots,1.0,Calibrated: leaning late,19.587,27.603,27.782,212.141,632.584
+Model B: group slots,1.0,Staff-informed: early,16.896,1.784,11.908,212.141,375.216
+Model B: group slots,1.05,Calibrated: leaning late,16.976,32.658,31.895,222.748,629.603
+Model B: group slots,1.05,Staff-informed: early,13.136,3.866,12.932,222.748,320.593
+Model B: group slots,1.1,Calibrated: leaning late,14.729,38.679,37.0,233.355,643.392
+Model B: group slots,1.1,Staff-informed: early,10.068,7.45,14.995,233.355,292.147
+Model B: group slots,1.15,Calibrated: leaning late,12.782,45.545,43.023,243.962,671.697
+Model B: group slots,1.15,Staff-informed: early,7.626,12.417,18.267,243.962,288.503
+Model B: group slots,1.2,Calibrated: leaning late,11.173,53.018,49.736,254.569,713.002
+Model B: group slots,1.2,Staff-informed: early,5.722,18.654,22.845,254.569,307.88
+Model B: group slots,1.25,Calibrated: leaning late,9.792,61.052,57.057,265.176,764.502
+Model B: group slots,1.25,Staff-informed: early,4.249,25.792,28.428,265.176,344.828
+Model B: group slots,1.3,Calibrated: leaning late,8.661,69.5,64.841,275.783,825.104
+Model B: group slots,1.3,Staff-informed: early,3.138,33.685,34.981,275.783,397.379
+Model B: group slots,1.35,Calibrated: leaning late,7.69,78.289,73.074,286.391,892.681
+Model B: group slots,1.35,Staff-informed: early,2.344,42.215,42.273,286.391,462.724
+Model B: group slots,1.4,Calibrated: leaning late,6.907,87.304,81.634,296.998,966.559
+Model B: group slots,1.4,Staff-informed: early,1.826,51.173,50.119,296.998,537.975
+Model B: group slots,1.45,Calibrated: leaning late,6.238,96.483,90.461,307.605,1044.675
+Model B: group slots,1.45,Staff-informed: early,1.467,60.437,58.316,307.605,619.182
+Model B: group slots,1.5,Calibrated: leaning late,5.643,105.78,99.483,318.212,1125.79
+Model B: group slots,1.5,Staff-informed: early,1.216,69.897,66.736,318.212,704.258
+Model B: group slots,1.55,Calibrated: leaning late,5.149,115.179,108.67,328.819,1210.105
+Model B: group slots,1.55,Staff-informed: early,1.035,79.497,75.387,328.819,792.412
+Model C: individual slots,0.7,Calibrated: leaning late,36.765,13.614,18.382,157.99,843.865
+Model C: individual slots,0.7,Staff-informed: early,41.087,0.034,11.49,157.99,823.508
+Model C: individual slots,0.75,Calibrated: leaning late,32.819,15.342,19.331,169.275,782.969
+Model C: individual slots,0.75,Staff-informed: early,35.817,0.068,11.494,169.275,725.381
+Model C: individual slots,0.8,Calibrated: leaning late,28.978,17.434,20.505,180.56,726.815
+Model C: individual slots,0.8,Staff-informed: early,30.598,0.145,11.502,180.56,628.26
+Model C: individual slots,0.85,Calibrated: leaning late,25.36,20.133,22.124,191.845,680.06
+Model C: individual slots,0.85,Staff-informed: early,25.46,0.314,11.517,191.845,533.073
+Model C: individual slots,0.9,Calibrated: leaning late,21.98,23.573,24.455,203.13,645.214
+Model C: individual slots,0.9,Staff-informed: early,20.474,0.724,11.571,203.13,442.031
+Model C: individual slots,0.95,Calibrated: leaning late,18.881,28.025,27.763,214.416,625.626
+Model C: individual slots,0.95,Staff-informed: early,15.817,1.654,11.798,214.416,360.448
+Model C: individual slots,1.0,Calibrated: leaning late,16.149,33.583,32.172,225.701,624.187
+Model C: individual slots,1.0,Staff-informed: early,11.765,3.802,12.68,225.701,299.709
+Model C: individual slots,1.05,Calibrated: leaning late,13.837,40.308,37.826,236.986,642.67
+Model C: individual slots,1.05,Staff-informed: early,8.534,7.698,14.643,236.986,268.479
+Model C: individual slots,1.1,Calibrated: leaning late,11.89,47.912,44.53,248.271,677.738
+Model C: individual slots,1.1,Staff-informed: early,6.11,13.494,18.296,248.271,270.544
+Model C: individual slots,1.15,Calibrated: leaning late,10.263,56.205,52.046,259.556,726.458
+Model C: individual slots,1.15,Staff-informed: early,4.311,20.776,23.703,259.556,300.659
+Model C: individual slots,1.2,Calibrated: leaning late,8.942,65.062,60.236,270.841,787.354
+Model C: individual slots,1.2,Staff-informed: early,3.038,29.045,30.276,270.841,351.489
+Model C: individual slots,1.25,Calibrated: leaning late,7.864,74.389,69.019,282.126,858.173
+Model C: individual slots,1.25,Staff-informed: early,2.206,38.14,37.772,282.126,419.243
+Model C: individual slots,1.3,Calibrated: leaning late,6.969,83.972,78.172,293.411,935.581
+Model C: individual slots,1.3,Staff-informed: early,1.687,47.728,46.03,293.411,499.128
+Model C: individual slots,1.35,Calibrated: leaning late,6.213,93.761,87.634,304.696,1018.191
+Model C: individual slots,1.35,Staff-informed: early,1.355,57.693,54.872,304.696,587.141
+Model C: individual slots,1.4,Calibrated: leaning late,5.603,103.689,97.289,315.981,1105.1
+Model C: individual slots,1.4,Staff-informed: early,1.113,67.877,64.09,315.981,679.724
+Model C: individual slots,1.45,Calibrated: leaning late,5.083,113.723,107.105,327.266,1195.045
+Model C: individual slots,1.45,Staff-informed: early,0.936,78.148,73.583,327.266,775.347
+Model C: individual slots,1.5,Calibrated: leaning late,4.634,123.84,117.046,338.551,1287.331
+Model C: individual slots,1.5,Staff-informed: early,0.806,88.481,83.283,338.551,873.216
+Model C: individual slots,1.55,Calibrated: leaning late,4.256,134.025,127.086,349.836,1381.7
+Model C: individual slots,1.55,Staff-informed: early,0.704,98.857,93.199,349.836,972.868
+Model C: 60th percentile slots,0.7,Calibrated: leaning late,35.781,13.963,18.525,161.072,825.292
+Model C: 60th percentile slots,0.7,Staff-informed: early,39.871,0.043,11.492,161.072,797.794
+Model C: 60th percentile slots,0.75,Calibrated: leaning late,31.764,15.807,19.532,172.577,763.776
+Model C: 60th percentile slots,0.75,Staff-informed: early,34.532,0.087,11.495,172.577,698.128
+Model C: 60th percentile slots,0.8,Calibrated: leaning late,27.938,18.158,20.878,184.082,709.919
+Model C: 60th percentile slots,0.8,Staff-informed: early,29.266,0.199,11.503,184.082,600.066
+Model C: 60th percentile slots,0.85,Calibrated: leaning late,24.324,21.142,22.748,195.587,665.94
+Model C: 60th percentile slots,0.85,Staff-informed: early,24.107,0.496,11.544,195.587,505.098
+Model C: 60th percentile slots,0.9,Calibrated: leaning late,20.983,25.036,25.474,207.093,636.048
+Model C: 60th percentile slots,0.9,Staff-informed: early,19.151,1.135,11.67,207.093,415.993
+Model C: 60th percentile slots,0.95,Calibrated: leaning late,17.986,29.964,29.277,218.598,623.436
+Model C: 60th percentile slots,0.95,Staff-informed: early,14.591,2.502,12.11,218.598,339.625
+Model C: 60th percentile slots,1.0,Calibrated: leaning late,15.355,36.075,34.286,230.103,629.904
+Model C: 60th percentile slots,1.0,Staff-informed: early,10.824,5.404,13.488,230.103,290.803
+Model C: 60th percentile slots,1.05,Calibrated: leaning late,13.141,43.268,40.496,241.608,655.686
+Model C: 60th percentile slots,1.05,Staff-informed: early,7.909,10.17,16.255,241.608,274.392
+Model C: 60th percentile slots,1.1,Calibrated: leaning late,11.292,51.287,47.657,253.113,697.339
+Model C: 60th percentile slots,1.1,Staff-informed: early,5.714,16.714,20.686,253.113,288.845
+Model C: 60th percentile slots,1.15,Calibrated: leaning late,9.792,60.017,55.617,264.618,753.163
+Model C: 60th percentile slots,1.15,Staff-informed: early,4.094,24.506,26.628,264.618,328.077
+Model C: 60th percentile slots,1.2,Calibrated: leaning late,8.568,69.302,64.234,276.124,820.435
+Model C: 60th percentile slots,1.2,Staff-informed: early,2.955,33.273,33.804,276.124,387.522
+Model C: 60th percentile slots,1.25,Calibrated: leaning late,7.557,78.937,73.349,287.629,895.87
+Model C: 60th percentile slots,1.25,Staff-informed: early,2.17,42.737,41.909,287.629,461.62
+Model C: 60th percentile slots,1.3,Calibrated: leaning late,6.709,88.784,82.8,299.134,977.156
+Model C: 60th percentile slots,1.3,Staff-informed: early,1.673,52.649,50.593,299.134,545.82
+Model C: 60th percentile slots,1.35,Calibrated: leaning late,5.996,98.809,92.523,310.639,1063.174
+Model C: 60th percentile slots,1.35,Staff-informed: early,1.333,62.88,59.654,310.639,636.18
+Model C: 60th percentile slots,1.4,Calibrated: leaning late,5.408,108.977,102.449,322.144,1153.23
+Model C: 60th percentile slots,1.4,Staff-informed: early,1.102,73.28,69.041,322.144,731.047
+Model C: 60th percentile slots,1.45,Calibrated: leaning late,4.913,119.249,112.527,333.649,1246.153
+Model C: 60th percentile slots,1.45,Staff-informed: early,0.928,83.776,78.753,333.649,829.037
+Model C: 60th percentile slots,1.5,Calibrated: leaning late,4.496,129.587,122.708,345.154,1341.345
+Model C: 60th percentile slots,1.5,Staff-informed: early,0.799,94.325,88.749,345.154,929.517
+Model C: 60th percentile slots,1.55,Calibrated: leaning late,4.126,139.995,132.981,356.66,1438.25
+Model C: 60th percentile slots,1.55,Staff-informed: early,0.703,104.915,98.982,356.66,1031.914
+Model B: short visits first,0.7,Calibrated: leaning late,33.417,11.743,17.185,148.499,761.728
+Model B: short visits first,0.7,Staff-informed: early,39.268,0.009,11.486,148.499,786.25
+Model B: short visits first,0.75,Calibrated: leaning late,30.105,13.464,18.114,159.106,712.353
+Model B: short visits first,0.75,Staff-informed: early,34.622,0.022,11.488,159.106,699.848
+Model B: short visits first,0.8,Calibrated: leaning late,26.928,15.542,19.287,169.713,668.611
+Model B: short visits first,0.8,Staff-informed: early,30.01,0.055,11.492,169.713,614.017
+Model B: short visits first,0.85,Calibrated: leaning late,23.953,18.065,20.842,180.32,632.884
+Model B: short visits first,0.85,Staff-informed: early,25.457,0.119,11.497,180.32,529.234
+Model B: short visits first,0.9,Calibrated: leaning late,21.167,21.124,22.862,190.927,605.783
+Model B: short visits first,0.9,Staff-informed: early,21.035,0.318,11.527,190.927,447.582
+Model B: short visits first,0.95,Calibrated: leaning late,18.641,24.874,25.528,201.534,590.254
+Model B: short visits first,0.95,Staff-informed: early,16.874,0.884,11.703,201.534,373.299
+Model B: short visits first,1.0,Calibrated: leaning late,16.398,29.326,28.985,212.141,587.831
+Model B: short visits first,1.0,Staff-informed: early,13.116,2.101,12.155,212.141,311.172
+Model B: short visits first,1.05,Calibrated: leaning late,14.416,34.576,33.294,222.748,598.615
+Model B: short visits first,1.05,Staff-informed: early,10.002,4.48,13.322,222.748,270.851
+Model B: short visits first,1.1,Calibrated: leaning late,12.674,40.561,38.421,233.355,621.903
+Model B: short visits first,1.1,Staff-informed: early,7.576,8.315,15.548,233.355,256.383
+Model B: short visits first,1.15,Calibrated: leaning late,11.181,47.184,44.309,243.962,656.873
+Model B: short visits first,1.15,Staff-informed: early,5.697,13.312,18.878,243.962,263.484
+Model B: short visits first,1.2,Calibrated: leaning late,9.91,54.362,50.834,254.569,702.058
+Model B: short visits first,1.2,Staff-informed: early,4.235,19.329,23.204,254.569,288.313
+Model B: short visits first,1.25,Calibrated: leaning late,8.825,62.01,57.863,265.176,755.672
+Model B: short visits first,1.25,Staff-informed: early,3.14,26.241,28.52,265.176,329.439
+Model B: short visits first,1.3,Calibrated: leaning late,7.919,70.092,65.376,275.783,817.34
+Model B: short visits first,1.3,Staff-informed: early,2.364,33.897,34.775,275.783,385.005
+Model B: short visits first,1.35,Calibrated: leaning late,7.133,78.483,73.283,286.391,884.812
+Model B: short visits first,1.35,Staff-informed: early,1.82,42.156,41.87,286.391,452.096
+Model B: short visits first,1.4,Calibrated: leaning late,6.479,87.129,81.504,296.998,957.5
+Model B: short visits first,1.4,Staff-informed: early,1.464,50.823,49.498,296.998,527.316
+Model B: short visits first,1.45,Calibrated: leaning late,5.911,95.977,90.012,307.605,1034.196
+Model B: short visits first,1.45,Staff-informed: early,1.209,59.822,57.49,307.605,607.811
+Model B: short visits first,1.5,Calibrated: leaning late,5.41,104.979,98.744,318.212,1114.12
+Model B: short visits first,1.5,Staff-informed: early,1.037,69.014,65.727,318.212,691.94
+Model B: short visits first,1.55,Calibrated: leaning late,4.977,114.118,107.666,328.819,1196.843
+Model B: short visits first,1.55,Staff-informed: early,0.907,78.356,74.23,328.819,778.873
+Model C: short visits first,0.7,Calibrated: leaning late,28.296,14.164,18.641,157.99,690.303
+Model C: short visits first,0.7,Staff-informed: early,32.241,0.02,11.498,157.99,659.894
+Model C: short visits first,0.75,Calibrated: leaning late,25.071,16.338,19.843,169.275,646.291
+Model C: short visits first,0.75,Staff-informed: early,27.473,0.056,11.506,169.275,571.44
+Model C: short visits first,0.8,Calibrated: leaning late,22.063,19.014,21.438,180.56,610.747
+Model C: short visits first,0.8,Staff-informed: early,22.776,0.149,11.521,180.56,484.382
+Model C: short visits first,0.85,Calibrated: leaning late,19.269,22.312,23.608,191.845,585.242
+Model C: short visits first,0.85,Staff-informed: early,18.253,0.403,11.55,191.845,401.154
+Model C: short visits first,0.9,Calibrated: leaning late,16.727,26.404,26.536,203.13,572.419
+Model C: short visits first,0.9,Staff-informed: early,14.087,1.078,11.675,203.13,326.905
+Model C: short visits first,0.95,Calibrated: leaning late,14.487,31.33,30.368,214.416,573.861
+Model C: short visits first,0.95,Staff-informed: early,10.503,2.754,12.222,214.416,270.707
+Model C: short visits first,1.0,Calibrated: leaning late,12.542,37.132,35.122,225.701,590.072
+Model C: short visits first,1.0,Staff-informed: early,7.656,5.896,13.671,225.701,240.117
+Model C: short visits first,1.05,Calibrated: leaning late,10.908,43.83,40.879,236.986,621.761
+Model C: short visits first,1.05,Staff-informed: early,5.507,10.543,16.496,236.986,237.154
+Model C: short visits first,1.1,Calibrated: leaning late,9.564,51.288,47.51,248.271,667.053
+Model C: short visits first,1.1,Staff-informed: early,3.925,16.548,20.73,248.271,258.673
+Model C: short visits first,1.15,Calibrated: leaning late,8.418,59.313,54.839,259.556,722.543
+Model C: short visits first,1.15,Staff-informed: early,2.87,23.733,26.179,259.556,302.145
+Model C: short visits first,1.2,Calibrated: leaning late,7.485,67.803,62.761,270.841,787.388
+Model C: short visits first,1.2,Staff-informed: early,2.175,31.906,32.631,270.841,362.268
+Model C: short visits first,1.25,Calibrated: leaning late,6.708,76.691,71.155,282.126,859.571
+Model C: short visits first,1.25,Staff-informed: early,1.697,40.671,39.838,282.126,433.202
+Model C: short visits first,1.3,Calibrated: leaning late,6.071,85.844,79.899,293.411,937.467
+Model C: short visits first,1.3,Staff-informed: early,1.366,49.82,47.719,293.411,512.263
+Model C: short visits first,1.35,Calibrated: leaning late,5.526,95.187,88.914,304.696,1019.428
+Model C: short visits first,1.35,Staff-informed: early,1.141,59.26,56.22,304.696,597.959
+Model C: short visits first,1.4,Calibrated: leaning late,5.044,104.694,98.18,315.981,1104.597
+Model C: short visits first,1.4,Staff-informed: early,0.976,68.899,65.042,315.981,687.296
+Model C: short visits first,1.45,Calibrated: leaning late,4.621,114.328,107.622,327.266,1192.464
+Model C: short visits first,1.45,Staff-informed: early,0.859,78.685,74.095,327.266,779.376
+Model C: short visits first,1.5,Calibrated: leaning late,4.274,124.075,117.212,338.551,1282.892
+Model C: short visits first,1.5,Staff-informed: early,0.76,88.59,83.361,338.551,873.436
+Model C: short visits first,1.55,Calibrated: leaning late,3.96,133.899,126.912,349.836,1374.907
+Model C: short visits first,1.55,Staff-informed: early,0.684,98.568,92.852,349.836,969.43
+Perfect knowledge,0.7,Calibrated: leaning late,32.52,14.241,19.495,161.196,773.247
+Perfect knowledge,0.7,Staff-informed: early,36.003,0.03,11.501,161.196,726.511
+Perfect knowledge,0.75,Calibrated: leaning late,28.334,15.996,20.563,172.71,708.445
+Perfect knowledge,0.75,Staff-informed: early,30.31,0.036,11.505,172.71,620.588
+Perfect knowledge,0.8,Calibrated: leaning late,24.311,18.077,21.861,184.224,649.525
+Perfect knowledge,0.8,Staff-informed: early,24.622,0.044,11.512,184.224,514.788
+Perfect knowledge,0.85,Calibrated: leaning late,20.535,20.652,23.538,195.738,599.592
+Perfect knowledge,0.85,Staff-informed: early,18.94,0.058,11.518,195.738,409.097
+Perfect knowledge,0.9,Calibrated: leaning late,17.091,24.117,25.965,207.252,564.217
+Perfect knowledge,0.9,Staff-informed: early,13.283,0.085,11.529,207.252,303.95
+Perfect knowledge,0.95,Calibrated: leaning late,14.106,28.882,29.553,218.766,549.915
+Perfect knowledge,0.95,Staff-informed: early,7.685,0.155,11.561,218.766,200.152
+Perfect knowledge,1.0,Calibrated: leaning late,11.614,35.04,34.564,230.28,559.371
+Perfect knowledge,1.0,Staff-informed: early,2.476,0.698,11.88,230.28,107.523
+Perfect knowledge,1.05,Calibrated: leaning late,9.681,42.62,41.145,241.794,594.453
+Perfect knowledge,1.05,Staff-informed: early,0.988,4.679,14.45,241.794,113.33
+Perfect knowledge,1.1,Calibrated: leaning late,8.188,51.228,48.932,253.308,649.084
+Perfect knowledge,1.1,Staff-informed: early,0.864,13.094,20.007,253.308,180.994
+Perfect knowledge,1.15,Calibrated: leaning late,7.055,60.496,57.566,264.822,717.84
+Perfect knowledge,1.15,Staff-informed: early,0.793,22.726,26.948,264.822,262.567
+Perfect knowledge,1.2,Calibrated: leaning late,6.189,70.18,66.735,276.336,796.416
+Perfect knowledge,1.2,Staff-informed: early,0.73,32.727,34.758,276.336,350.475
+Perfect knowledge,1.25,Calibrated: leaning late,5.498,80.115,76.19,287.85,880.759
+Perfect knowledge,1.25,Staff-informed: early,0.685,42.943,43.268,287.85,443.343
+Perfect knowledge,1.3,Calibrated: leaning late,4.939,90.223,85.85,299.364,969.401
+Perfect knowledge,1.3,Staff-informed: early,0.649,53.283,52.389,299.364,539.958
+Perfect knowledge,1.35,Calibrated: leaning late,4.472,100.422,95.662,310.878,1060.93
+Perfect knowledge,1.35,Staff-informed: early,0.626,63.72,61.985,310.878,639.667
+Perfect knowledge,1.4,Calibrated: leaning late,4.074,110.699,105.611,322.392,1154.837
+Perfect knowledge,1.4,Staff-informed: early,0.6,74.235,71.865,322.392,741.192
+Perfect knowledge,1.45,Calibrated: leaning late,3.742,121.043,115.675,333.906,1250.882
+Perfect knowledge,1.45,Staff-informed: early,0.568,84.808,81.902,333.906,843.658
+Perfect knowledge,1.5,Calibrated: leaning late,3.448,131.44,125.833,345.42,1348.417
+Perfect knowledge,1.5,Staff-informed: early,0.546,95.426,92.018,345.42,946.97
+Perfect knowledge,1.55,Calibrated: leaning late,3.185,141.886,136.065,356.934,1447.083
+Perfect knowledge,1.55,Staff-informed: early,0.518,106.069,102.19,356.934,1050.611

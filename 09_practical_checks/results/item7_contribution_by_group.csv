@@ -1,0 +1,8 @@
+group,inputs,mean_minutes,mae_worse_by
+Patient history,4,1.279,0.41
+Session size,1,0.638,0.133
+Visit number and episode,3,0.539,0.109
+Cancer,2,0.376,0.121
+Address,4,0.169,0.029
+Timing,6,0.125,0.001
+Gender,1,0.026,-0.0

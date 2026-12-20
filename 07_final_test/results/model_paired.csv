@@ -1,0 +1,8 @@
+better,against,mae_lower_by,ci_low,ci_high
+Model C: XGBoost,Model A: one median,0.455,0.382,0.527
+Model C: XGBoost,"Model B: duration clusters, K=4",0.112,0.068,0.154
+Model C: XGBoost,"Patient-feature clusters, K=3",0.419,0.343,0.488
+Model C: XGBoost,First visit x cancer rule,0.302,0.241,0.359
+"Model B: duration clusters, K=4",Model A: one median,0.343,0.267,0.419
+"Patient-feature clusters, K=3",Model A: one median,0.036,0.003,0.072
+"Model B: duration clusters, K=4","Patient-feature clusters, K=3",0.307,0.223,0.387

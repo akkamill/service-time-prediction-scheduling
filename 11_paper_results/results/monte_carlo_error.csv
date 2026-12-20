@@ -1,0 +1,133 @@
+design,scenario,policy,mc_se_cost
+paper,Calibrated: leaning late,Model A,2.026
+paper,Staff-informed: early,Model A,1.023
+paper,On time,Model A,1.285
+paper,On time but very variable,Model A,2.399
+paper,Calibrated: leaning late,First visit,1.98
+paper,Staff-informed: early,First visit,1.002
+paper,On time,First visit,1.203
+paper,On time but very variable,First visit,2.346
+paper,Calibrated: leaning late,First visit × cancer,1.91
+paper,Staff-informed: early,First visit × cancer,0.966
+paper,On time,First visit × cancer,1.223
+paper,On time but very variable,First visit × cancer,2.381
+paper,Calibrated: leaning late,Model B (K=3),1.827
+paper,Staff-informed: early,Model B (K=3),1.05
+paper,On time,Model B (K=3),1.234
+paper,On time but very variable,Model B (K=3),2.504
+paper,Calibrated: leaning late,Model B (K=4),1.794
+paper,Staff-informed: early,Model B (K=4),1.042
+paper,On time,Model B (K=4),1.262
+paper,On time but very variable,Model B (K=4),2.577
+paper,Calibrated: leaning late,Model C (absolute-error),1.752
+paper,Staff-informed: early,Model C (absolute-error),1.054
+paper,On time,Model C (absolute-error),1.215
+paper,On time but very variable,Model C (absolute-error),2.573
+paper,Calibrated: leaning late,Model C (squared-error),1.722
+paper,Staff-informed: early,Model C (squared-error),1.021
+paper,On time,Model C (squared-error),1.181
+paper,On time but very variable,Model C (squared-error),2.51
+paper,Calibrated: leaning late,"Model A, tuned shape",1.851
+paper,Staff-informed: early,"Model A, tuned shape",1.042
+paper,On time,"Model A, tuned shape",1.115
+paper,On time but very variable,"Model A, tuned shape",2.06
+paper,Calibrated: leaning late,"First visit × cancer, tuned shape",1.698
+paper,Staff-informed: early,"First visit × cancer, tuned shape",0.948
+paper,On time,"First visit × cancer, tuned shape",1.042
+paper,On time but very variable,"First visit × cancer, tuned shape",1.991
+paper,Calibrated: leaning late,"Model C, tuned shape",1.498
+paper,Staff-informed: early,"Model C, tuned shape",1.074
+paper,On time,"Model C, tuned shape",1.103
+paper,On time but very variable,"Model C, tuned shape",2.013
+paper,Calibrated: leaning late,Perfect information,1.994
+paper,Staff-informed: early,Perfect information,0.442
+paper,On time,Perfect information,1.116
+paper,On time but very variable,Perfect information,2.432
+equal240,Calibrated: leaning late,Model A,1.991
+equal240,Staff-informed: early,Model A,1.287
+equal240,On time,Model A,1.577
+equal240,On time but very variable,Model A,2.897
+equal240,Calibrated: leaning late,First visit,1.927
+equal240,Staff-informed: early,First visit,1.252
+equal240,On time,First visit,1.499
+equal240,On time but very variable,First visit,2.835
+equal240,Calibrated: leaning late,First visit × cancer,1.977
+equal240,Staff-informed: early,First visit × cancer,1.221
+equal240,On time,First visit × cancer,1.465
+equal240,On time but very variable,First visit × cancer,2.819
+equal240,Calibrated: leaning late,Model B (K=3),1.906
+equal240,Staff-informed: early,Model B (K=3),1.214
+equal240,On time,Model B (K=3),1.408
+equal240,On time but very variable,Model B (K=3),2.837
+equal240,Calibrated: leaning late,Model B (K=4),1.972
+equal240,Staff-informed: early,Model B (K=4),1.24
+equal240,On time,Model B (K=4),1.457
+equal240,On time but very variable,Model B (K=4),2.873
+equal240,Calibrated: leaning late,Model C (absolute-error),1.91
+equal240,Staff-informed: early,Model C (absolute-error),1.218
+equal240,On time,Model C (absolute-error),1.427
+equal240,On time but very variable,Model C (absolute-error),2.848
+equal240,Calibrated: leaning late,Model C (squared-error),1.874
+equal240,Staff-informed: early,Model C (squared-error),1.203
+equal240,On time,Model C (squared-error),1.402
+equal240,On time but very variable,Model C (squared-error),2.82
+equal240,Calibrated: leaning late,"Model A, tuned shape",1.824
+equal240,Staff-informed: early,"Model A, tuned shape",1.171
+equal240,On time,"Model A, tuned shape",1.322
+equal240,On time but very variable,"Model A, tuned shape",2.469
+equal240,Calibrated: leaning late,"First visit × cancer, tuned shape",1.813
+equal240,Staff-informed: early,"First visit × cancer, tuned shape",1.137
+equal240,On time,"First visit × cancer, tuned shape",1.352
+equal240,On time but very variable,"First visit × cancer, tuned shape",2.481
+equal240,Calibrated: leaning late,"Model C, tuned shape",1.754
+equal240,Staff-informed: early,"Model C, tuned shape",1.112
+equal240,On time,"Model C, tuned shape",1.298
+equal240,On time but very variable,"Model C, tuned shape",2.369
+equal240,Calibrated: leaning late,Perfect information,2.209
+equal240,Staff-informed: early,Perfect information,1.062
+equal240,On time,Perfect information,1.368
+equal240,On time but very variable,Perfect information,2.78
+equalA,Calibrated: leaning late,Model A,2.026
+equalA,Staff-informed: early,Model A,1.023
+equalA,On time,Model A,1.285
+equalA,On time but very variable,Model A,2.399
+equalA,Calibrated: leaning late,First visit,1.995
+equalA,Staff-informed: early,First visit,1.023
+equalA,On time,First visit,1.241
+equalA,On time but very variable,First visit,2.326
+equalA,Calibrated: leaning late,First visit × cancer,1.934
+equalA,Staff-informed: early,First visit × cancer,0.992
+equalA,On time,First visit × cancer,1.225
+equalA,On time but very variable,First visit × cancer,2.336
+equalA,Calibrated: leaning late,Model B (K=3),1.872
+equalA,Staff-informed: early,Model B (K=3),0.993
+equalA,On time,Model B (K=3),1.133
+equalA,On time but very variable,Model B (K=3),2.374
+equalA,Calibrated: leaning late,Model B (K=4),1.917
+equalA,Staff-informed: early,Model B (K=4),0.958
+equalA,On time,Model B (K=4),1.184
+equalA,On time but very variable,Model B (K=4),2.363
+equalA,Calibrated: leaning late,Model C (absolute-error),1.964
+equalA,Staff-informed: early,Model C (absolute-error),0.995
+equalA,On time,Model C (absolute-error),1.145
+equalA,On time but very variable,Model C (absolute-error),2.383
+equalA,Calibrated: leaning late,Model C (squared-error),1.926
+equalA,Staff-informed: early,Model C (squared-error),1.0
+equalA,On time,Model C (squared-error),1.136
+equalA,On time but very variable,Model C (squared-error),2.385
+equalA,Calibrated: leaning late,"Model A, tuned shape",1.68
+equalA,Staff-informed: early,"Model A, tuned shape",0.935
+equalA,On time,"Model A, tuned shape",1.062
+equalA,On time but very variable,"Model A, tuned shape",2.015
+equalA,Calibrated: leaning late,"First visit × cancer, tuned shape",1.66
+equalA,Staff-informed: early,"First visit × cancer, tuned shape",0.9
+equalA,On time,"First visit × cancer, tuned shape",0.985
+equalA,On time but very variable,"First visit × cancer, tuned shape",2.055
+equalA,Calibrated: leaning late,"Model C, tuned shape",1.494
+equalA,Staff-informed: early,"Model C, tuned shape",0.915
+equalA,On time,"Model C, tuned shape",0.978
+equalA,On time but very variable,"Model C, tuned shape",1.878
+equalA,Calibrated: leaning late,Perfect information,2.005
+equalA,Staff-informed: early,Perfect information,0.905
+equalA,On time,Perfect information,1.096
+equalA,On time but very variable,Perfect information,2.298

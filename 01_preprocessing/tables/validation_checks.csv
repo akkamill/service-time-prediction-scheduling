@@ -1,0 +1,24 @@
+check,passed,detail
+"Raw_1 has 6,853 visits",True,6853
+Raw_2 has one row per patient,True,1199
+file is in time order inside each session,True,
+merge kept every visit,True,
+sorting did not change the file order,True,
+"rebuilt ServTime equals the authors' value on all rows, including blanks",True,"6825 values, 28 blank"
+merged address equals the authors' value on all rows,True,
+kept rows are exactly the authors' Data.csv,True,6637
+kept rows have the authors' ServTime,True,
+sessions run through 24 calendar months,True,24
+no row lost,True,
+every record has one end class,True,
+ServTime never exceeds the gap to the next start,True,
+ServTime never exceeds the time to payment,True,
+"visible idle time follows payment-ended records, and only those",True,
+no payment before the consultation start,True,
+each session has exactly one true last visit,True,
+split has 187 training and 194 test sessions,True,
+no clinic day crosses the split,True,
+rolling blocks cover the training sessions only,True,
+data versions are nested (V3 inside V2 inside V1),True,
+190 candidate morning-afternoon pairs,True,
+session table row counts match the visit table,True,

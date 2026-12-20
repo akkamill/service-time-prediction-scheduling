@@ -1,0 +1,53 @@
+scenario,policy,mean_wait,idle_min,overtime_min,cost_Balanced,first_wait,long_wait
+Calibrated: leaning late,"Current: equal slots, 190-minute window",26.55,22.26,21.45,743.38,28.13,27.06
+Staff-informed: early,"Current: equal slots, 190-minute window",26.84,2.24,11.96,611.68,28.28,27.21
+On time,"Current: equal slots, 190-minute window",27.2,7.49,13.42,647.44,28.69,27.63
+On time but very variable,"Current: equal slots, 190-minute window",22.64,12.31,14.99,588.53,23.88,22.87
+Calibrated: leaning late,"Equal slots, tuned window",13.14,47.95,43.02,717.0,13.55,13.14
+Staff-informed: early,"Equal slots, tuned window",8.32,15.89,14.17,326.53,8.34,8.03
+On time,"Equal slots, tuned window",10.86,27.76,23.25,477.23,11.02,10.73
+On time but very variable,"Equal slots, tuned window",9.99,39.88,35.38,576.72,10.15,9.82
+Calibrated: leaning late,Model A: one slot length,15.48,34.93,36.19,633.03,15.84,15.6
+Staff-informed: early,Model A: one slot length,11.14,5.52,15.31,296.31,10.95,10.88
+On time,Model A: one slot length,13.6,15.37,21.55,424.55,13.68,13.55
+On time but very variable,Model A: one slot length,11.78,26.57,30.27,493.84,11.89,11.7
+Calibrated: leaning late,Model C: individual slots,11.71,43.39,41.96,644.52,12.13,11.92
+Staff-informed: early,Model C: individual slots,6.11,9.54,16.14,242.57,6.18,6.11
+On time,Model C: individual slots,8.95,22.01,24.25,398.03,9.13,8.99
+On time but very variable,Model C: individual slots,8.61,35.98,36.02,519.96,8.78,8.63
+Calibrated: leaning late,Model C: 60th percentile slots,13.02,38.82,38.08,624.39,13.5,13.24
+Staff-informed: early,Model C: 60th percentile slots,7.76,6.57,14.92,249.58,7.91,7.78
+On time,Model C: 60th percentile slots,10.49,17.97,21.69,391.05,10.73,10.56
+On time but very variable,Model C: 60th percentile slots,9.68,31.13,32.21,494.88,9.91,9.73
+Calibrated: leaning late,Model C: dome,11.82,37.89,36.97,595.04,12.21,11.95
+Staff-informed: early,Model C: dome,9.28,6.59,14.4,280.02,9.43,9.34
+On time,Model C: dome,10.43,17.32,20.73,385.91,10.59,10.46
+On time but very variable,Model C: dome,9.17,30.61,31.41,481.06,9.31,9.18
+Calibrated: leaning late,Model C: tuned shape,12.04,37.02,36.13,590.06,12.64,12.24
+Staff-informed: early,Model C: tuned shape,8.47,6.51,14.4,263.98,8.74,8.52
+On time,Model C: tuned shape,10.36,17.49,20.93,385.91,10.74,10.37
+On time but very variable,Model C: tuned shape,9.3,28.64,29.58,464.33,9.66,9.33
+Calibrated: leaning late,"Current, one at a time",24.57,20.69,24.39,675.53,25.6,24.88
+Staff-informed: early,"Current, one at a time",24.6,0.77,12.5,512.21,25.39,24.8
+On time,"Current, one at a time",25.01,5.67,15.04,559.09,25.88,25.25
+On time but very variable,"Current, one at a time",20.36,10.64,18.2,515.7,21.05,20.43
+Calibrated: leaning late,"Equal slots, one at a time",17.06,32.0,33.5,635.62,17.49,17.18
+Staff-informed: early,"Equal slots, one at a time",13.49,4.68,15.26,337.6,13.41,13.25
+On time,"Equal slots, one at a time",15.59,13.37,20.4,447.45,15.74,15.51
+On time but very variable,"Equal slots, one at a time",13.18,23.19,27.56,490.81,13.36,13.1
+Calibrated: leaning late,"Model C, one at a time",13.76,38.59,39.19,637.37,14.19,13.99
+Staff-informed: early,"Model C, one at a time",9.1,7.68,16.86,282.29,9.22,9.25
+On time,"Model C, one at a time",11.55,18.38,23.78,416.6,11.77,11.65
+On time but very variable,"Model C, one at a time",10.39,30.65,33.5,507.34,10.6,10.45
+Calibrated: leaning late,"Model C 60th percentile, one at a time",12.85,41.34,41.68,646.11,13.21,13.01
+Staff-informed: early,"Model C 60th percentile, one at a time",7.75,9.26,18.1,271.0,7.75,7.78
+On time,"Model C 60th percentile, one at a time",10.41,20.71,25.63,416.0,10.52,10.43
+On time but very variable,"Model C 60th percentile, one at a time",9.6,33.6,36.01,519.78,9.75,9.62
+Calibrated: leaning late,"Model C dome, one at a time",12.39,38.52,39.3,613.56,12.76,12.49
+Staff-informed: early,"Model C dome, one at a time",9.94,8.14,16.75,298.82,9.94,10.03
+On time,"Model C dome, one at a time",11.13,18.56,23.86,410.98,11.23,11.13
+On time but very variable,"Model C dome, one at a time",9.68,31.07,33.78,498.5,9.8,9.66
+Calibrated: leaning late,"Model C tuned shape, one at a time",12.81,37.32,37.52,612.82,13.49,12.97
+Staff-informed: early,"Model C tuned shape, one at a time",9.43,7.44,15.72,286.5,9.67,9.46
+On time,"Model C tuned shape, one at a time",11.28,18.12,22.87,413.35,11.71,11.3
+On time but very variable,"Model C tuned shape, one at a time",10.02,28.73,30.84,483.56,10.39,10.02

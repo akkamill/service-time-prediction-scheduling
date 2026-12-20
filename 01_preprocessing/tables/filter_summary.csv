@@ -1,0 +1,6 @@
+reason,rows,train_rows,test_rows
+kept,6637,3189,3448
+under_3_min,167,77,90
+no_end_time,28,15,13
+over_60_min,20,10,10
+no_visit_no,1,0,1

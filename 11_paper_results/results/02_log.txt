@@ -1,0 +1,186 @@
+                          paper_scale  chosen_late_and_early  chosen_all_four
+Model A                          1.05                   1.05             1.05
+First visit                      1.05                   1.05             1.05
+First visit × cancer             1.05                   1.05             1.05
+Model B (K=3)                    1.10                   1.10             1.10
+Model B (K=4)                    1.10                   1.10             1.05
+Model C (absolute-error)          NaN                   1.10             1.05
+Model C (squared-error)          1.05                   1.05             1.00
+
+=== paper
+                                             cost_Balanced                                                        
+scenario                          Calibrated: leaning late Staff-informed: early On time On time but very variable
+policy                                                                                                            
+Model A                                              633.0                 296.3   424.5                     493.8
+First visit                                          626.2                 292.1   416.0                     490.7
+First visit × cancer                                 631.3                 288.9   417.1                     498.1
+Model B (K=3)                                        644.4                 255.2   407.9                     518.1
+Model B (K=4)                                        643.8                 253.3   406.6                     517.7
+Model C (absolute-error)                             646.9                 243.1   400.2                     522.8
+Model C (squared-error)                              644.5                 242.6   398.0                     520.0
+Model A, tuned shape                                 599.8                 294.6   407.0                     471.0
+First visit × cancer, tuned shape                    602.0                 287.7   404.7                     477.9
+Model C, tuned shape                                 590.1                 264.0   385.9                     464.3
+Perfect information                                  566.0                 110.6   282.8                     442.8
+                                                 mean_wait                                                                         idle_min                                                                     overtime_min                                                        
+scenario                          Calibrated: leaning late Staff-informed: early On time On time but very variable Calibrated: leaning late Staff-informed: early On time On time but very variable Calibrated: leaning late Staff-informed: early On time On time but very variable
+policy                                                                                                                                                                                                                                                                              
+Model A                                               15.5                  11.1    13.6                      11.8                     34.9                   5.5    15.4                      26.6                     36.2                  15.3    21.5                      30.3
+First visit                                           15.0                  10.8    13.1                      11.4                     35.1                   5.6    15.4                      26.9                     36.4                  15.4    21.6                      30.6
+First visit × cancer                                  14.5                  10.1    12.4                      11.0                     36.7                   6.6    16.7                      28.5                     37.8                  16.3    22.8                      32.1
+Model B (K=3)                                         12.4                   7.0     9.9                       9.2                     42.1                   9.1    21.1                      34.4                     41.6                  17.1    24.9                      35.8
+Model B (K=4)                                         12.3                   6.9     9.7                       9.1                     42.1                   9.0    21.1                      34.5                     41.4                  16.3    24.4                      35.5
+Model C (absolute-error)                              11.7                   6.0     8.9                       8.6                     43.8                   9.9    22.4                      36.4                     42.3                  16.5    24.6                      36.4
+Model C (squared-error)                               11.7                   6.1     9.0                       8.6                     43.4                   9.5    22.0                      36.0                     42.0                  16.1    24.2                      36.0
+Model A, tuned shape                                  13.9                  10.8    12.5                      10.9                     34.4                   5.9    15.5                      25.8                     35.7                  15.6    21.7                      29.5
+First visit × cancer, tuned shape                     13.0                   9.9    11.5                      10.2                     36.3                   6.9    17.0                      27.9                     37.4                  16.4    23.1                      31.4
+Model C, tuned shape                                  12.0                   8.5    10.4                       9.3                     37.0                   6.5    17.5                      28.6                     36.1                  14.4    20.9                      29.6
+Perfect information                                   11.6                   2.5     7.1                       8.3                     34.9                   0.7    11.9                      27.7                     35.2                  12.3    18.4                      30.1
+
+=== equal240
+                                             cost_Balanced                                                        
+scenario                          Calibrated: leaning late Staff-informed: early On time On time but very variable
+policy                                                                                                            
+Model A                                              699.4                 336.2   470.4                     555.1
+First visit                                          691.4                 340.6   465.6                     550.7
+First visit × cancer                                 690.6                 343.2   465.4                     550.2
+Model B (K=3)                                        690.9                 337.9   462.7                     550.3
+Model B (K=4)                                        687.8                 339.4   461.3                     548.4
+Model C (absolute-error)                             687.2                 337.8   458.6                     547.6
+Model C (squared-error)                              686.7                 338.4   458.3                     547.3
+Model A, tuned shape                                 703.5                 331.1   476.6                     574.0
+First visit × cancer, tuned shape                    695.9                 333.7   472.1                     569.7
+Model C, tuned shape                                 700.6                 334.4   476.6                     575.8
+Perfect information                                  668.4                 268.7   396.7                     532.1
+                                                 mean_wait                                                                         idle_min                                                                     overtime_min                                                        
+scenario                          Calibrated: leaning late Staff-informed: early On time On time but very variable Calibrated: leaning late Staff-informed: early On time On time but very variable Calibrated: leaning late Staff-informed: early On time On time but very variable
+policy                                                                                                                                                                                                                                                                              
+Model A                                               14.4                   9.9    12.3                      11.1                     43.7                  12.7    23.9                      35.4                     38.8                  13.0    20.0                      31.2
+First visit                                           14.3                  10.2    12.4                      11.1                     42.9                  12.3    23.2                      34.8                     38.1                  12.8    19.4                      30.6
+First visit × cancer                                  14.3                  10.3    12.4                      11.1                     42.8                  12.4    23.1                      34.7                     38.0                  12.8    19.2                      30.6
+Model B (K=3)                                         14.2                  10.0    12.2                      11.0                     43.1                  12.4    23.3                      35.0                     38.3                  12.8    19.4                      30.9
+Model B (K=4)                                         14.2                  10.1    12.2                      11.0                     42.9                  12.4    23.1                      34.8                     38.0                  12.8    19.3                      30.7
+Model C (absolute-error)                              14.2                  10.1    12.1                      11.0                     42.8                  12.3    23.0                      34.8                     38.0                  12.8    19.1                      30.6
+Model C (squared-error)                               14.1                  10.1    12.1                      11.0                     42.8                  12.3    23.0                      34.8                     38.0                  12.8    19.1                      30.6
+Model A, tuned shape                                  11.2                   7.4     9.4                       8.7                     50.6                  18.8    30.9                      42.5                     45.7                  16.1    26.2                      37.8
+First visit × cancer, tuned shape                     11.1                   7.8     9.5                       8.7                     50.0                  18.4    30.3                      41.9                     45.0                  15.7    25.5                      37.2
+Model C, tuned shape                                  10.7                   7.3     9.0                       8.3                     51.4                  19.5    31.7                      43.3                     46.4                  16.5    26.9                      38.6
+Perfect information                                   12.6                   6.8     9.1                       9.6                     44.0                  11.9    22.8                      36.1                     39.1                  12.2    18.5                      31.7
+
+=== equalA
+                                             cost_Balanced                                                        
+scenario                          Calibrated: leaning late Staff-informed: early On time On time but very variable
+policy                                                                                                            
+Model A                                              633.0                 296.3   424.5                     493.8
+First visit                                          625.6                 299.9   419.3                     489.1
+First visit × cancer                                 623.7                 300.4   417.2                     488.1
+Model B (K=3)                                        623.7                 294.3   414.7                     488.2
+Model B (K=4)                                        622.6                 299.2   416.4                     488.5
+Model C (absolute-error)                             620.9                 296.3   412.3                     486.3
+Model C (squared-error)                              620.5                 297.2   412.5                     486.2
+Model A, tuned shape                                 631.7                 284.0   422.2                     507.6
+First visit × cancer, tuned shape                    624.0                 283.6   415.4                     503.1
+Model C, tuned shape                                 628.1                 288.0   421.2                     508.4
+Perfect information                                  600.7                 229.2   353.0                     470.2
+                                                 mean_wait                                                                         idle_min                                                                     overtime_min                                                        
+scenario                          Calibrated: leaning late Staff-informed: early On time On time but very variable Calibrated: leaning late Staff-informed: early On time On time but very variable Calibrated: leaning late Staff-informed: early On time On time but very variable
+policy                                                                                                                                                                                                                                                                              
+Model A                                               15.5                  11.1    13.6                      11.8                     34.9                   5.5    15.4                      26.6                     36.2                  15.3    21.5                      30.3
+First visit                                           15.4                  11.5    13.6                      11.8                     34.3                   5.3    14.7                      26.0                     35.6                  15.1    21.0                      29.8
+First visit × cancer                                  15.4                  11.5    13.6                      11.8                     34.2                   5.2    14.6                      26.0                     35.5                  15.0    20.9                      29.7
+Model B (K=3)                                         15.3                  11.2    13.4                      11.7                     34.4                   5.2    14.8                      26.2                     35.7                  15.0    21.0                      29.9
+Model B (K=4)                                         15.3                  11.4    13.5                      11.7                     34.3                   5.3    14.7                      26.1                     35.6                  15.1    21.0                      29.9
+Model C (absolute-error)                              15.2                  11.3    13.4                      11.7                     34.2                   5.2    14.5                      26.0                     35.5                  15.0    20.9                      29.8
+Model C (squared-error)                               15.2                  11.4    13.4                      11.7                     34.1                   5.2    14.5                      26.0                     35.5                  15.0    20.9                      29.8
+Model A, tuned shape                                  12.2                   8.2    10.3                       9.3                     41.2                  10.1    21.6                      32.9                     41.7                  18.7    26.4                      35.5
+First visit × cancer, tuned shape                     12.1                   8.4    10.3                       9.3                     40.6                   9.7    20.9                      32.4                     41.2                  18.2    25.8                      35.0
+Model C, tuned shape                                  11.6                   8.1     9.9                       9.0                     41.9                  10.8    22.3                      33.6                     42.3                  19.0    27.0                      36.1
+Perfect information                                   13.8                   8.0    10.4                      10.3                     34.9                   4.7    14.0                      26.9                     36.2                  14.8    20.6                      30.5
+scenario                                               Calibrated: leaning late      Staff-informed: early                    On time On time but very variable
+design               policy                                                                                                                                    
+paper                First visit                           -6.8 (-11.1 to -2.5)       -4.2 (-10.3 to +2.3)       -8.5 (-13.7 to -3.4)       -3.1 (-7.6 to +1.5)
+                     First visit × cancer                   -1.7 (-7.7 to +4.7)       -7.4 (-16.5 to +1.9)       -7.5 (-14.8 to -0.2)      +4.3 (-1.9 to +10.8)
+                     First visit × cancer, tuned shape   -31.0 (-39.0 to -22.5)       -8.6 (-18.5 to +1.3)      -19.9 (-29.8 to -9.8)     -15.9 (-23.6 to -8.4)
+                     Model A, tuned shape                -33.2 (-38.4 to -28.0)        -1.7 (-6.3 to +2.9)     -17.5 (-24.1 to -10.8)    -22.9 (-26.2 to -19.6)
+                     Model B (K=3)                        +11.4 (+2.5 to +20.3)     -41.1 (-53.0 to -28.9)      -16.7 (-26.6 to -7.0)    +24.3 (+14.7 to +33.9)
+                     Model B (K=4)                        +10.7 (-0.3 to +22.6)     -43.0 (-57.7 to -28.4)      -17.9 (-30.4 to -5.2)    +23.9 (+11.8 to +36.2)
+                     Model C (absolute-error)             +13.9 (+2.7 to +25.0)     -53.2 (-66.8 to -39.6)     -24.3 (-36.3 to -12.6)    +29.0 (+17.0 to +41.0)
+                     Model C (squared-error)              +11.5 (-0.4 to +23.0)     -53.7 (-67.5 to -39.8)     -26.5 (-38.5 to -14.3)    +26.1 (+13.3 to +39.1)
+                     Model C, tuned shape                -43.0 (-55.3 to -30.1)     -32.3 (-45.9 to -18.6)     -38.6 (-51.5 to -25.0)    -29.5 (-42.5 to -16.3)
+                     Perfect information                 -67.1 (-77.9 to -56.4)  -185.7 (-204.4 to -168.1)  -141.7 (-155.0 to -128.7)    -51.0 (-63.2 to -39.5)
+equal240             First visit                           -8.0 (-10.8 to -5.3)        +4.3 (+1.0 to +7.9)        -4.8 (-7.8 to -1.6)       -4.4 (-6.6 to -2.0)
+                     First visit × cancer                  -8.8 (-12.9 to -4.7)       +6.9 (+1.8 to +12.0)        -5.0 (-9.7 to -0.1)       -4.9 (-8.3 to -1.2)
+                     First visit × cancer, tuned shape     -3.5 (-17.4 to +9.7)      -2.5 (-15.7 to +10.2)      +1.8 (-13.3 to +15.8)     +14.6 (+3.5 to +24.9)
+                     Model A, tuned shape                  +4.1 (-8.9 to +16.5)       -5.2 (-19.1 to +7.9)       +6.2 (-8.9 to +20.6)     +18.9 (+8.5 to +28.8)
+                     Model B (K=3)                         -8.5 (-13.2 to -4.1)        +1.7 (-4.1 to +7.1)       -7.7 (-13.0 to -2.6)       -4.8 (-8.8 to -0.9)
+                     Model B (K=4)                        -11.6 (-16.5 to -6.9)        +3.1 (-2.9 to +8.9)       -9.1 (-15.1 to -3.5)      -6.7 (-11.0 to -2.3)
+                     Model C (absolute-error)             -12.2 (-16.5 to -7.8)        +1.6 (-3.9 to +7.1)      -11.7 (-16.8 to -6.4)      -7.5 (-11.5 to -3.4)
+                     Model C (squared-error)              -12.7 (-17.5 to -7.8)        +2.2 (-3.8 to +8.2)      -12.1 (-17.7 to -6.2)      -7.8 (-12.1 to -3.3)
+                     Model C, tuned shape                 +1.2 (-14.4 to +16.3)      -1.9 (-17.7 to +12.9)      +6.2 (-11.3 to +22.7)     +20.7 (+8.0 to +32.7)
+                     Perfect information                 -31.1 (-38.5 to -23.8)     -67.5 (-79.2 to -56.7)     -73.7 (-83.0 to -64.4)    -23.0 (-29.2 to -17.1)
+equalA               First visit                            -7.4 (-9.7 to -5.2)        +3.6 (+0.6 to +6.7)        -5.3 (-8.1 to -2.6)       -4.8 (-6.6 to -3.1)
+                     First visit × cancer                  -9.3 (-12.6 to -6.1)        +4.1 (-0.6 to +8.5)       -7.4 (-11.5 to -3.5)       -5.8 (-8.3 to -3.2)
+                     First visit × cancer, tuned shape     -9.0 (-17.5 to -1.0)      -12.7 (-23.5 to -2.0)       -9.1 (-20.3 to +1.1)      +9.2 (+2.5 to +15.5)
+                     Model A, tuned shape                   -1.3 (-9.3 to +6.5)      -12.4 (-23.8 to -0.9)       -2.3 (-12.9 to +8.4)     +13.8 (+7.4 to +20.0)
+                     Model B (K=3)                         -9.3 (-13.0 to -5.8)        -2.0 (-6.6 to +2.6)       -9.9 (-13.8 to -5.7)       -5.7 (-8.6 to -2.7)
+                     Model B (K=4)                        -10.4 (-14.2 to -6.6)        +2.9 (-2.8 to +8.3)       -8.1 (-13.1 to -3.6)       -5.4 (-8.2 to -2.4)
+                     Model C (absolute-error)             -12.2 (-15.7 to -8.7)        -0.1 (-4.6 to +4.5)      -12.3 (-16.4 to -8.1)      -7.6 (-10.2 to -4.8)
+                     Model C (squared-error)              -12.5 (-16.2 to -8.8)        +0.9 (-4.3 to +5.9)      -12.0 (-16.5 to -7.6)      -7.6 (-10.5 to -4.7)
+                     Model C, tuned shape                  -4.9 (-14.9 to +4.8)       -8.3 (-20.9 to +4.3)       -3.3 (-16.2 to +8.7)     +14.6 (+6.4 to +22.4)
+                     Perfect information                 -32.3 (-38.5 to -26.2)     -67.1 (-77.9 to -57.0)     -71.5 (-79.9 to -63.8)    -23.7 (-28.0 to -19.4)
+paper, first 10 runs First visit                           -6.8 (-11.6 to -2.0)        -2.7 (-8.9 to +3.7)       -6.5 (-12.0 to -1.1)       -4.6 (-9.3 to +0.5)
+                     First visit × cancer                   -1.0 (-7.6 to +5.8)       -4.6 (-14.1 to +4.8)       -4.8 (-12.3 to +3.3)      +4.2 (-2.9 to +11.4)
+                     First visit × cancer, tuned shape   -28.9 (-38.2 to -20.0)       -5.2 (-15.2 to +5.1)      -15.8 (-26.4 to -5.5)     -13.6 (-22.1 to -5.0)
+                     Model A, tuned shape                -31.9 (-37.9 to -25.9)        -0.5 (-5.6 to +4.6)      -15.8 (-22.9 to -8.6)    -20.6 (-24.8 to -16.6)
+                     Model B (K=3)                         +9.6 (-0.1 to +18.9)     -38.4 (-50.8 to -26.0)      -15.1 (-25.7 to -4.9)    +24.5 (+14.4 to +34.5)
+                     Model B (K=4)                         +9.2 (-2.7 to +21.6)     -40.8 (-56.0 to -25.8)      -16.9 (-29.7 to -3.6)    +24.0 (+11.6 to +36.9)
+                     Model C (absolute-error)             +11.1 (-0.3 to +22.7)     -50.5 (-64.7 to -36.4)     -22.7 (-35.1 to -10.2)    +29.3 (+17.2 to +41.8)
+                     Model C (squared-error)               +8.2 (-3.9 to +20.6)     -51.1 (-65.3 to -36.6)     -24.7 (-37.5 to -11.9)    +26.7 (+13.7 to +39.7)
+                     Model C, tuned shape                -44.3 (-57.3 to -30.7)     -30.0 (-44.5 to -15.6)     -36.6 (-50.4 to -22.2)    -27.9 (-42.0 to -13.7)
+                     Perfect information                 -72.2 (-84.7 to -60.1)  -183.4 (-201.9 to -165.8)  -141.8 (-155.6 to -128.5)    -52.3 (-65.1 to -40.7)
+paper, first 20 runs First visit                           -6.9 (-11.5 to -2.5)        -3.6 (-9.6 to +2.7)       -8.0 (-13.2 to -2.7)       -3.8 (-8.5 to +1.0)
+                     First visit × cancer                   -1.3 (-7.3 to +5.1)       -6.3 (-15.7 to +3.0)       -6.8 (-14.1 to +0.9)      +4.0 (-2.4 to +10.6)
+                     First visit × cancer, tuned shape   -30.3 (-38.7 to -21.7)       -7.5 (-17.3 to +2.5)      -19.3 (-29.5 to -9.2)     -15.3 (-23.1 to -7.4)
+                     Model A, tuned shape                -32.2 (-37.7 to -26.6)        -1.3 (-6.1 to +3.4)     -17.5 (-24.2 to -10.6)    -22.0 (-25.7 to -18.6)
+                     Model B (K=3)                         +9.4 (+0.4 to +18.2)     -40.5 (-52.5 to -28.4)      -17.1 (-27.2 to -7.1)    +22.6 (+12.7 to +32.3)
+                     Model B (K=4)                         +9.1 (-2.1 to +20.6)     -42.3 (-57.0 to -27.7)      -17.7 (-30.2 to -4.8)    +22.8 (+10.8 to +35.0)
+                     Model C (absolute-error)             +11.5 (+0.5 to +22.5)     -52.6 (-66.6 to -38.7)     -24.2 (-36.4 to -12.1)    +27.4 (+15.6 to +39.5)
+                     Model C (squared-error)               +9.0 (-2.6 to +20.5)     -53.1 (-67.2 to -39.1)     -26.3 (-38.5 to -14.1)    +24.7 (+12.0 to +37.0)
+                     Model C, tuned shape                -43.8 (-56.1 to -31.4)     -31.9 (-46.1 to -18.1)     -38.9 (-52.2 to -25.5)    -30.2 (-43.2 to -16.9)
+                     Perfect information                 -69.1 (-80.5 to -58.6)  -184.3 (-203.1 to -166.7)  -141.7 (-155.1 to -128.8)    -52.2 (-64.3 to -41.0)
+  design                            policy        metric  settings  clearly_better  no_clear_difference  clearly_worse  median_difference      lowest    highest
+   paper                       First visit cost_Balanced       103              58                   45              0          -5.024449   -8.036865  -1.188688
+   paper              First visit × cancer cost_Balanced       103               0                   87             16           0.208901   -6.350623   8.099844
+   paper First visit × cancer, tuned shape cost_Balanced       103              94                    9              0         -17.455540  -29.404081  -7.668076
+   paper              Model A, tuned shape cost_Balanced       103             103                    0              0         -24.060917  -31.871266  -5.756957
+   paper                     Model B (K=3) cost_Balanced       103               8                   41             54          13.057829  -46.589223  39.329836
+   paper                     Model B (K=4) cost_Balanced       103               8                   46             49          11.665158  -48.115548  42.251543
+   paper          Model C (absolute-error) cost_Balanced       103               9                   41             53          14.070616  -59.522427  50.020050
+   paper           Model C (squared-error) cost_Balanced       103              10                   44             49          11.495343  -58.896358  46.915129
+   paper              Model C, tuned shape cost_Balanced       103             103                    0              0         -35.676754  -46.549592 -20.678971
+   paper               Perfect information cost_Balanced       103             103                    0              0         -68.611266 -163.733828 -21.853718
+equal240                       First visit cost_Balanced       103              77                   22              4          -5.615844   -8.077903   6.505152
+equal240              First visit × cancer cost_Balanced       103              73                   24              6          -6.782765   -9.610666   9.581050
+equal240 First visit × cancer, tuned shape cost_Balanced       103               2                   65             36           6.341610  -20.064183  25.062971
+equal240              Model A, tuned shape cost_Balanced       103               2                   50             51          10.745575  -26.351798  28.983977
+equal240                     Model B (K=3) cost_Balanced       103              73                   30              0          -6.949934   -9.105557   4.888709
+equal240                     Model B (K=4) cost_Balanced       103              83                   20              0          -8.753668  -12.162617   6.096616
+equal240          Model C (absolute-error) cost_Balanced       103              84                   18              1          -9.283452  -13.439730   5.623242
+equal240           Model C (squared-error) cost_Balanced       103              84                   17              2          -9.470694  -14.001564   6.386925
+equal240              Model C, tuned shape cost_Balanced       103               2                   54             47          12.386066  -23.018829  31.799393
+equal240               Perfect information cost_Balanced       103             103                    0              0         -28.433972  -61.172367  -7.667636
+  equalA                       First visit cost_Balanced       103              89                   12              2          -6.995390   -8.346164   5.817187
+  equalA              First visit × cancer cost_Balanced       103              84                   17              2          -7.770858  -10.264283   6.833196
+  equalA First visit × cancer, tuned shape cost_Balanced       103               9                   65             29           0.752114  -27.144970  19.446826
+  equalA              Model A, tuned shape cost_Balanced       103               3                   55             45           6.699728  -29.511976  24.314351
+  equalA                     Model B (K=3) cost_Balanced       103              92                   11              0          -8.138777  -10.868471   1.333960
+  equalA                     Model B (K=4) cost_Balanced       103              84                   18              1          -7.931404  -11.035609   6.258569
+  equalA          Model C (absolute-error) cost_Balanced       103              90                   13              0         -10.180211  -14.025275   4.190295
+  equalA           Model C (squared-error) cost_Balanced       103              89                   14              0         -10.262285  -14.459446   4.898788
+  equalA              Model C, tuned shape cost_Balanced       103               2                   63             38           4.987325  -27.712385  25.107633
+  equalA               Perfect information cost_Balanced       103             103                    0              0         -29.488323  -60.089485 -10.577767
+          count  mean   std   min   25%   50%   75%   max
+design                                                   
+equal240   44.0  1.82  0.61  1.06  1.30  1.67  2.25  2.90
+equalA     44.0  1.55  0.55  0.90  1.02  1.39  2.01  2.40
+paper      44.0  1.58  0.57  0.44  1.07  1.39  2.00  2.58

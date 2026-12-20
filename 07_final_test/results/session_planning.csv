@@ -1,0 +1,5 @@
+prediction,bias_per_visit,session_total_bias,session_total_MAE
+Mean model,0.011,0.168,12.977
+60th percentile model,0.247,3.646,14.815
+Median model,-0.54,-7.98,14.72
+One median for everybody,-0.839,-12.388,20.956

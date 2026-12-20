@@ -1,0 +1,73 @@
+policy,metric,difference,ci_low,ci_high,scenario,against
+First visit x cancer: tuned shape,cost_Balanced,-31.0,-39.03,-22.48,Calibrated: leaning late,Model A: one slot length
+Model A: tuned shape,cost_Balanced,-33.23,-38.38,-28.04,Calibrated: leaning late,Model A: one slot length
+"Model C: tuned shape (Step 8, frozen)",cost_Balanced,-42.97,-55.27,-30.06,Calibrated: leaning late,Model A: one slot length
+First visit x cancer: tuned shape,cost_Balanced,11.97,2.16,21.45,Calibrated: leaning late,"Model C: tuned shape (Step 8, frozen)"
+Model A: one slot length,cost_Balanced,42.97,30.06,55.27,Calibrated: leaning late,"Model C: tuned shape (Step 8, frozen)"
+Model A: tuned shape,cost_Balanced,9.74,-2.33,21.38,Calibrated: leaning late,"Model C: tuned shape (Step 8, frozen)"
+First visit x cancer: tuned shape,mean_wait,-2.44,-2.83,-2.03,Calibrated: leaning late,Model A: one slot length
+Model A: tuned shape,mean_wait,-1.55,-1.71,-1.39,Calibrated: leaning late,Model A: one slot length
+"Model C: tuned shape (Step 8, frozen)",mean_wait,-3.44,-4.13,-2.8,Calibrated: leaning late,Model A: one slot length
+First visit x cancer: tuned shape,mean_wait,1.0,0.55,1.49,Calibrated: leaning late,"Model C: tuned shape (Step 8, frozen)"
+Model A: one slot length,mean_wait,3.44,2.8,4.13,Calibrated: leaning late,"Model C: tuned shape (Step 8, frozen)"
+Model A: tuned shape,mean_wait,1.89,1.34,2.48,Calibrated: leaning late,"Model C: tuned shape (Step 8, frozen)"
+First visit x cancer: tuned shape,cost_from_arrival,-32.22,-40.1,-23.85,Calibrated: leaning late,Model A: one slot length
+Model A: tuned shape,cost_from_arrival,-34.08,-39.13,-28.96,Calibrated: leaning late,Model A: one slot length
+"Model C: tuned shape (Step 8, frozen)",cost_from_arrival,-44.17,-56.19,-31.64,Calibrated: leaning late,Model A: one slot length
+First visit x cancer: tuned shape,cost_from_arrival,11.94,2.46,21.14,Calibrated: leaning late,"Model C: tuned shape (Step 8, frozen)"
+Model A: one slot length,cost_from_arrival,44.17,31.64,56.19,Calibrated: leaning late,"Model C: tuned shape (Step 8, frozen)"
+Model A: tuned shape,cost_from_arrival,10.09,-1.62,21.36,Calibrated: leaning late,"Model C: tuned shape (Step 8, frozen)"
+First visit x cancer: tuned shape,cost_Balanced,-8.63,-18.53,1.3,Staff-informed: early,Model A: one slot length
+Model A: tuned shape,cost_Balanced,-1.67,-6.26,2.93,Staff-informed: early,Model A: one slot length
+"Model C: tuned shape (Step 8, frozen)",cost_Balanced,-32.33,-45.87,-18.61,Staff-informed: early,Model A: one slot length
+First visit x cancer: tuned shape,cost_Balanced,23.71,12.83,34.34,Staff-informed: early,"Model C: tuned shape (Step 8, frozen)"
+Model A: one slot length,cost_Balanced,32.33,18.61,45.87,Staff-informed: early,"Model C: tuned shape (Step 8, frozen)"
+Model A: tuned shape,cost_Balanced,30.66,17.92,43.13,Staff-informed: early,"Model C: tuned shape (Step 8, frozen)"
+First visit x cancer: tuned shape,mean_wait,-1.27,-1.85,-0.74,Staff-informed: early,Model A: one slot length
+Model A: tuned shape,mean_wait,-0.33,-0.47,-0.19,Staff-informed: early,Model A: one slot length
+"Model C: tuned shape (Step 8, frozen)",mean_wait,-2.66,-3.63,-1.76,Staff-informed: early,Model A: one slot length
+First visit x cancer: tuned shape,mean_wait,1.39,0.69,2.15,Staff-informed: early,"Model C: tuned shape (Step 8, frozen)"
+Model A: one slot length,mean_wait,2.66,1.76,3.63,Staff-informed: early,"Model C: tuned shape (Step 8, frozen)"
+Model A: tuned shape,mean_wait,2.33,1.5,3.23,Staff-informed: early,"Model C: tuned shape (Step 8, frozen)"
+First visit x cancer: tuned shape,cost_from_arrival,-13.82,-24.62,-3.59,Staff-informed: early,Model A: one slot length
+Model A: tuned shape,cost_from_arrival,-2.16,-6.98,2.47,Staff-informed: early,Model A: one slot length
+"Model C: tuned shape (Step 8, frozen)",cost_from_arrival,-36.67,-52.3,-21.14,Staff-informed: early,Model A: one slot length
+First visit x cancer: tuned shape,cost_from_arrival,22.85,11.08,35.32,Staff-informed: early,"Model C: tuned shape (Step 8, frozen)"
+Model A: one slot length,cost_from_arrival,36.67,21.14,52.3,Staff-informed: early,"Model C: tuned shape (Step 8, frozen)"
+Model A: tuned shape,cost_from_arrival,34.51,21.0,48.61,Staff-informed: early,"Model C: tuned shape (Step 8, frozen)"
+First visit x cancer: tuned shape,cost_Balanced,-19.85,-29.77,-9.77,On time,Model A: one slot length
+Model A: tuned shape,cost_Balanced,-17.52,-24.1,-10.82,On time,Model A: one slot length
+"Model C: tuned shape (Step 8, frozen)",cost_Balanced,-38.64,-51.55,-25.01,On time,Model A: one slot length
+First visit x cancer: tuned shape,cost_Balanced,18.79,9.56,27.71,On time,"Model C: tuned shape (Step 8, frozen)"
+Model A: one slot length,cost_Balanced,38.64,25.01,51.55,On time,"Model C: tuned shape (Step 8, frozen)"
+Model A: tuned shape,cost_Balanced,21.12,8.79,32.72,On time,"Model C: tuned shape (Step 8, frozen)"
+First visit x cancer: tuned shape,mean_wait,-2.06,-2.54,-1.59,On time,Model A: one slot length
+Model A: tuned shape,mean_wait,-1.1,-1.3,-0.9,On time,Model A: one slot length
+"Model C: tuned shape (Step 8, frozen)",mean_wait,-3.24,-4.08,-2.46,On time,Model A: one slot length
+First visit x cancer: tuned shape,mean_wait,1.18,0.63,1.78,On time,"Model C: tuned shape (Step 8, frozen)"
+Model A: one slot length,mean_wait,3.24,2.46,4.08,On time,"Model C: tuned shape (Step 8, frozen)"
+Model A: tuned shape,mean_wait,2.14,1.47,2.88,On time,"Model C: tuned shape (Step 8, frozen)"
+First visit x cancer: tuned shape,cost_from_arrival,-21.53,-31.25,-11.71,On time,Model A: one slot length
+Model A: tuned shape,cost_from_arrival,-18.4,-24.91,-11.77,On time,Model A: one slot length
+"Model C: tuned shape (Step 8, frozen)",cost_from_arrival,-40.24,-52.96,-26.95,On time,Model A: one slot length
+First visit x cancer: tuned shape,cost_from_arrival,18.71,9.84,27.16,On time,"Model C: tuned shape (Step 8, frozen)"
+Model A: one slot length,cost_from_arrival,40.24,26.95,52.96,On time,"Model C: tuned shape (Step 8, frozen)"
+Model A: tuned shape,cost_from_arrival,21.83,10.1,32.88,On time,"Model C: tuned shape (Step 8, frozen)"
+First visit x cancer: tuned shape,cost_Balanced,-15.93,-23.59,-8.43,On time but very variable,Model A: one slot length
+Model A: tuned shape,cost_Balanced,-22.87,-26.19,-19.59,On time but very variable,Model A: one slot length
+"Model C: tuned shape (Step 8, frozen)",cost_Balanced,-29.51,-42.53,-16.3,On time but very variable,Model A: one slot length
+First visit x cancer: tuned shape,cost_Balanced,13.58,2.47,24.28,On time but very variable,"Model C: tuned shape (Step 8, frozen)"
+Model A: one slot length,cost_Balanced,29.51,16.3,42.53,On time but very variable,"Model C: tuned shape (Step 8, frozen)"
+Model A: tuned shape,cost_Balanced,6.64,-6.2,19.26,On time but very variable,"Model C: tuned shape (Step 8, frozen)"
+First visit x cancer: tuned shape,mean_wait,-1.59,-1.93,-1.24,On time but very variable,Model A: one slot length
+Model A: tuned shape,mean_wait,-0.85,-0.96,-0.74,On time but very variable,Model A: one slot length
+"Model C: tuned shape (Step 8, frozen)",mean_wait,-2.47,-3.07,-1.92,On time but very variable,Model A: one slot length
+First visit x cancer: tuned shape,mean_wait,0.89,0.49,1.33,On time but very variable,"Model C: tuned shape (Step 8, frozen)"
+Model A: one slot length,mean_wait,2.47,1.92,3.07,On time but very variable,"Model C: tuned shape (Step 8, frozen)"
+Model A: tuned shape,mean_wait,1.62,1.12,2.18,On time but very variable,"Model C: tuned shape (Step 8, frozen)"
+First visit x cancer: tuned shape,cost_from_arrival,-19.8,-26.33,-13.27,On time but very variable,Model A: one slot length
+Model A: tuned shape,cost_from_arrival,-24.38,-27.97,-20.98,On time but very variable,Model A: one slot length
+"Model C: tuned shape (Step 8, frozen)",cost_from_arrival,-33.24,-44.22,-22.08,On time but very variable,Model A: one slot length
+First visit x cancer: tuned shape,cost_from_arrival,13.43,4.35,22.36,On time but very variable,"Model C: tuned shape (Step 8, frozen)"
+Model A: one slot length,cost_from_arrival,33.24,22.08,44.22,On time but very variable,"Model C: tuned shape (Step 8, frozen)"
+Model A: tuned shape,cost_from_arrival,8.86,-1.82,19.2,On time but very variable,"Model C: tuned shape (Step 8, frozen)"

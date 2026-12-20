@@ -1,0 +1,10 @@
+better,against,mae_lower_by,ci_low,ci_high
+First visit only (2 groups),Model A: one median,0.104,0.058,0.149
+First visit x cancer (4 groups),Model A: one median,0.153,0.091,0.216
+First visit x cancer (4 groups),First visit only (2 groups),0.05,0.003,0.095
+"Model B: duration clusters, K=3",Model A: one median,0.326,0.257,0.395
+"Model B: duration clusters, K=3",First visit x cancer (4 groups),0.173,0.111,0.23
+"Model B: duration clusters, K=4","Model B: duration clusters, K=3",0.018,-0.04,0.074
+Model C: XGBoost,First visit x cancer (4 groups),0.302,0.241,0.359
+Model C: XGBoost,"Model B: duration clusters, K=3",0.13,0.085,0.171
+First visit x cancer (4 groups),"Patient-feature clusters (K-means, K=3)",0.117,0.045,0.185

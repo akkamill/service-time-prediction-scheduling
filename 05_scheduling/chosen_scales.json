@@ -1,0 +1,11 @@
+{
+  "Current: equal slots, 190-minute window": 1.0,
+  "Equal slots, tuned window": 1.3,
+  "Model A: one slot length": 1.05,
+  "Model B: group slots": 1.1,
+  "Model C: individual slots": 1.05,
+  "Model C: 60th percentile slots": 1.0,
+  "Model B: short visits first": 1.05,
+  "Model C: short visits first": 1.0,
+  "Perfect knowledge": 1.0
+}

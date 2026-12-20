@@ -1,0 +1,73 @@
+policy,metric,difference,ci_low,ci_high,scenario,against
+"Current, one at a time",cost_Balanced,42.5,28.07,57.84,Calibrated: leaning late,Model A: one slot length
+"Current: equal slots, 190-minute window",cost_Balanced,110.36,83.76,139.33,Calibrated: leaning late,Model A: one slot length
+"Equal slots, one at a time",cost_Balanced,2.59,-6.08,11.95,Calibrated: leaning late,Model A: one slot length
+"Equal slots, tuned window",cost_Balanced,83.98,64.31,104.58,Calibrated: leaning late,Model A: one slot length
+"Model C 60th percentile, one at a time",cost_Balanced,13.08,3.85,22.24,Calibrated: leaning late,Model A: one slot length
+"Model C dome, one at a time",cost_Balanced,-19.47,-32.65,-6.3,Calibrated: leaning late,Model A: one slot length
+"Model C tuned shape, one at a time",cost_Balanced,-20.2,-32.82,-7.48,Calibrated: leaning late,Model A: one slot length
+"Model C, one at a time",cost_Balanced,4.34,-5.74,14.49,Calibrated: leaning late,Model A: one slot length
+Model C: 60th percentile slots,cost_Balanced,-8.64,-16.37,-0.88,Calibrated: leaning late,Model A: one slot length
+Model C: dome,cost_Balanced,-37.99,-50.57,-25.71,Calibrated: leaning late,Model A: one slot length
+Model C: individual slots,cost_Balanced,11.49,-0.35,23.03,Calibrated: leaning late,Model A: one slot length
+Model C: tuned shape,cost_Balanced,-42.97,-55.27,-30.06,Calibrated: leaning late,Model A: one slot length
+"Current, one at a time",cost_Balanced,-67.86,-94.12,-41.99,Calibrated: leaning late,"Current: equal slots, 190-minute window"
+"Equal slots, one at a time",cost_Balanced,-81.39,-103.78,-59.52,Calibrated: leaning late,"Equal slots, tuned window"
+"Model C, one at a time",cost_Balanced,-7.15,-15.94,2.27,Calibrated: leaning late,Model C: individual slots
+"Model C 60th percentile, one at a time",cost_Balanced,21.72,14.68,29.12,Calibrated: leaning late,Model C: 60th percentile slots
+"Model C dome, one at a time",cost_Balanced,18.52,9.97,27.71,Calibrated: leaning late,Model C: dome
+"Model C tuned shape, one at a time",cost_Balanced,22.77,14.19,31.81,Calibrated: leaning late,Model C: tuned shape
+"Current, one at a time",cost_Balanced,215.89,192.9,239.2,Staff-informed: early,Model A: one slot length
+"Current: equal slots, 190-minute window",cost_Balanced,315.36,268.66,362.49,Staff-informed: early,Model A: one slot length
+"Equal slots, one at a time",cost_Balanced,41.29,27.27,55.71,Staff-informed: early,Model A: one slot length
+"Equal slots, tuned window",cost_Balanced,30.22,4.5,56.58,Staff-informed: early,Model A: one slot length
+"Model C 60th percentile, one at a time",cost_Balanced,-25.31,-37.39,-12.96,Staff-informed: early,Model A: one slot length
+"Model C dome, one at a time",cost_Balanced,2.5,-10.97,16.28,Staff-informed: early,Model A: one slot length
+"Model C tuned shape, one at a time",cost_Balanced,-9.82,-23.41,4.0,Staff-informed: early,Model A: one slot length
+"Model C, one at a time",cost_Balanced,-14.02,-27.46,-0.44,Staff-informed: early,Model A: one slot length
+Model C: 60th percentile slots,cost_Balanced,-46.73,-57.68,-36.04,Staff-informed: early,Model A: one slot length
+Model C: dome,cost_Balanced,-16.29,-30.04,-2.43,Staff-informed: early,Model A: one slot length
+Model C: individual slots,cost_Balanced,-53.74,-67.54,-39.76,Staff-informed: early,Model A: one slot length
+Model C: tuned shape,cost_Balanced,-32.33,-45.87,-18.61,Staff-informed: early,Model A: one slot length
+"Current, one at a time",cost_Balanced,-99.47,-146.21,-56.43,Staff-informed: early,"Current: equal slots, 190-minute window"
+"Equal slots, one at a time",cost_Balanced,11.07,-18.61,41.12,Staff-informed: early,"Equal slots, tuned window"
+"Model C, one at a time",cost_Balanced,39.72,27.89,52.01,Staff-informed: early,Model C: individual slots
+"Model C 60th percentile, one at a time",cost_Balanced,21.42,12.28,30.71,Staff-informed: early,Model C: 60th percentile slots
+"Model C dome, one at a time",cost_Balanced,18.79,7.4,31.01,Staff-informed: early,Model C: dome
+"Model C tuned shape, one at a time",cost_Balanced,22.51,11.58,33.35,Staff-informed: early,Model C: tuned shape
+"Current, one at a time",cost_Balanced,134.54,115.16,154.88,On time,Model A: one slot length
+"Current: equal slots, 190-minute window",cost_Balanced,222.89,185.9,261.95,On time,Model A: one slot length
+"Equal slots, one at a time",cost_Balanced,22.91,12.07,34.28,On time,Model A: one slot length
+"Equal slots, tuned window",cost_Balanced,52.68,32.24,73.27,On time,Model A: one slot length
+"Model C 60th percentile, one at a time",cost_Balanced,-8.55,-18.79,2.05,On time,Model A: one slot length
+"Model C dome, one at a time",cost_Balanced,-13.57,-27.01,-0.54,On time,Model A: one slot length
+"Model C tuned shape, one at a time",cost_Balanced,-11.2,-25.26,1.85,On time,Model A: one slot length
+"Model C, one at a time",cost_Balanced,-7.95,-18.81,2.96,On time,Model A: one slot length
+Model C: 60th percentile slots,cost_Balanced,-33.5,-42.17,-24.93,On time,Model A: one slot length
+Model C: dome,cost_Balanced,-38.64,-51.61,-26.8,On time,Model A: one slot length
+Model C: individual slots,cost_Balanced,-26.52,-38.54,-14.27,On time,Model A: one slot length
+Model C: tuned shape,cost_Balanced,-38.64,-51.55,-25.01,On time,Model A: one slot length
+"Current, one at a time",cost_Balanced,-88.35,-126.0,-52.9,On time,"Current: equal slots, 190-minute window"
+"Equal slots, one at a time",cost_Balanced,-29.78,-52.94,-6.52,On time,"Equal slots, tuned window"
+"Model C, one at a time",cost_Balanced,18.57,8.64,29.05,On time,Model C: individual slots
+"Model C 60th percentile, one at a time",cost_Balanced,24.95,17.36,32.64,On time,Model C: 60th percentile slots
+"Model C dome, one at a time",cost_Balanced,25.07,15.8,35.29,On time,Model C: dome
+"Model C tuned shape, one at a time",cost_Balanced,27.44,17.77,37.24,On time,Model C: tuned shape
+"Current, one at a time",cost_Balanced,21.86,5.77,38.78,On time but very variable,Model A: one slot length
+"Current: equal slots, 190-minute window",cost_Balanced,94.69,66.53,124.61,On time but very variable,Model A: one slot length
+"Equal slots, one at a time",cost_Balanced,-3.03,-12.65,7.49,On time but very variable,Model A: one slot length
+"Equal slots, tuned window",cost_Balanced,82.88,62.0,105.04,On time but very variable,Model A: one slot length
+"Model C 60th percentile, one at a time",cost_Balanced,25.94,15.92,35.72,On time but very variable,Model A: one slot length
+"Model C dome, one at a time",cost_Balanced,4.65,-8.37,18.11,On time but very variable,Model A: one slot length
+"Model C tuned shape, one at a time",cost_Balanced,-10.28,-22.62,2.34,On time but very variable,Model A: one slot length
+"Model C, one at a time",cost_Balanced,13.5,2.78,24.99,On time but very variable,Model A: one slot length
+Model C: 60th percentile slots,cost_Balanced,1.03,-7.49,9.7,On time but very variable,Model A: one slot length
+Model C: dome,cost_Balanced,-12.78,-25.77,0.05,On time but very variable,Model A: one slot length
+Model C: individual slots,cost_Balanced,26.11,13.25,39.07,On time but very variable,Model A: one slot length
+Model C: tuned shape,cost_Balanced,-29.51,-42.53,-16.3,On time but very variable,Model A: one slot length
+"Current, one at a time",cost_Balanced,-72.83,-101.3,-45.07,On time but very variable,"Current: equal slots, 190-minute window"
+"Equal slots, one at a time",cost_Balanced,-85.91,-109.02,-62.53,On time but very variable,"Equal slots, tuned window"
+"Model C, one at a time",cost_Balanced,-12.61,-22.24,-2.13,On time but very variable,Model C: individual slots
+"Model C 60th percentile, one at a time",cost_Balanced,24.9,16.94,33.26,On time but very variable,Model C: 60th percentile slots
+"Model C dome, one at a time",cost_Balanced,17.44,8.44,27.05,On time but very variable,Model C: dome
+"Model C tuned shape, one at a time",cost_Balanced,19.23,11.39,27.5,On time but very variable,Model C: tuned shape

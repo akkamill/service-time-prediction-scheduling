@@ -1,0 +1,6 @@
+record_type,rows,main_rule,sensitivity
+V3 visits,5509,use the recorded duration,same
+Final patient of a session,381,draw from V3 visits with the same first-visit and cancer status; add no payment time,"recorded duration where one exists, floor 3 min"
+"Non-final, ended at payment",443,draw as above,recorded duration
+"Non-final, payment time missing",286,draw as above,recorded duration
+"Other non-final visits: under 3 min, right after one, or over 60 min",234,draw as above,"recorded duration if at least 3 min, otherwise draw"

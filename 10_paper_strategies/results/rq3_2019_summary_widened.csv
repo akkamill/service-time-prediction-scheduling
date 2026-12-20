@@ -1,0 +1,17 @@
+scenario,policy,booked_min,mean_wait,mean_wait_from_arrival,idle_min,overtime_min,cost_Balanced,cost_from_arrival,first_wait
+Calibrated: leaning late,Model A: one slot length,227.16,15.48,17.4,34.93,36.19,633.03,668.27,15.84
+Staff-informed: early,Model A: one slot length,227.16,11.14,24.6,5.52,15.31,296.31,539.86,10.95
+On time,Model A: one slot length,227.16,13.6,17.02,15.37,21.55,424.55,486.7,13.68
+On time but very variable,Model A: one slot length,227.16,11.78,20.49,26.57,30.27,493.84,652.41,11.89
+Calibrated: leaning late,"Model C: tuned shape (Step 8, frozen)",221.68,12.04,13.88,37.02,36.13,590.06,624.1,12.64
+Staff-informed: early,"Model C: tuned shape (Step 8, frozen)",221.68,8.47,21.44,6.51,14.4,263.98,503.19,8.74
+On time,"Model C: tuned shape (Step 8, frozen)",221.68,10.36,13.65,17.49,20.93,385.91,446.46,10.74
+On time but very variable,"Model C: tuned shape (Step 8, frozen)",221.68,9.3,17.68,28.64,29.58,464.33,619.18,9.66
+Calibrated: leaning late,Model A: tuned shape,216.38,13.94,15.82,34.38,35.66,599.79,634.19,14.42
+Staff-informed: early,Model A: tuned shape,216.38,10.81,24.23,5.89,15.57,294.64,537.7,10.67
+On time,Model A: tuned shape,216.38,12.51,15.87,15.5,21.69,407.03,468.29,12.69
+On time but very variable,Model A: tuned shape,216.38,10.92,19.57,25.81,29.49,470.97,628.04,11.12
+Calibrated: leaning late,First visit x cancer: tuned shape,220.64,13.04,14.9,36.27,37.45,602.02,636.04,13.67
+Staff-informed: early,First visit x cancer: tuned shape,220.64,9.86,23.05,6.93,16.4,287.69,526.04,10.16
+On time,First visit x cancer: tuned shape,220.64,11.54,14.87,17.05,23.05,404.7,465.17,11.99
+On time but very variable,First visit x cancer: tuned shape,220.64,10.19,18.71,27.91,31.4,477.91,632.61,10.59

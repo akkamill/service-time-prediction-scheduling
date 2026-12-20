@@ -1,0 +1,21 @@
+item,count
+visits with no payment time,314
+visits with no visit number,1
+visits with unknown address,2463
+patients with unknown address,1270
+patients in total,2469
+same patient twice in one session (visits),2
+pairs of visits with equal start times,1
+patient steps with a falling visit number,290
+patients with a falling visit number,219
+patient steps with a repeated visit number,364
+patient steps jumping by more than 1,176
+patients entering the data above visit 1,383
+patients with more than one episode,302
+kept visits whose next patient was filtered,199
+released-file rows with an unexplained end,179
+released-file last rows that are not truly last,46
+true last rows inside the released file,335
+payments over 3 hours after start,65
+morning visits starting at or after 13:00,4
+patients whose cancer flag changes,40

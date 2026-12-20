@@ -1,0 +1,6 @@
+pattern,family,value,mu,sd,distance_q1_q3,distance_q4,idle_gaps_q4,visible_idle_q4,no_gap_q4,span_q4,mean_wait,wait_from_arrival,p90_wait,over_30_pct,average_queue,max_queue,idle_min,overtime_min,end_min,utilisation_pct
+Best fixed window,fixed window,190.0,15.0,20.0,1.352,1.085,0.818,7.247,0.452,232.54,25.149,27.167,49.473,34.991,1.935,4.979,25.437,18.908,252.303,87.037
+Best workload window,workload window,"(160.0, 2.0)",10.0,25.0,1.379,1.188,0.833,7.754,0.444,233.435,21.201,25.567,43.48,29.278,1.793,4.673,22.578,17.53,249.444,87.529
+Staff-informed fixed window,fixed window,240.0,-15.0,10.0,2.104,1.337,0.797,6.155,0.626,231.389,9.339,20.822,16.924,9.512,1.493,3.554,17.241,11.321,244.106,89.758
+Best published template,published template,None,-5.0,15.0,2.153,1.837,0.816,5.395,0.478,230.946,12.156,19.181,23.351,12.189,1.35,3.602,16.553,15.46,243.419,88.239
+Best fixed slot,fixed slot,10.0,15.0,30.0,2.916,2.344,0.788,7.131,0.452,232.619,23.602,28.039,51.119,32.722,1.896,4.916,19.248,20.571,246.114,86.565

@@ -1,0 +1,41 @@
+scenario,policy,booked_min,mean_wait,mean_wait_from_arrival,idle_min,overtime_min,cost_Balanced,cost_from_arrival,first_wait,started_early_pct
+Calibrated: leaning late,Model A: one slot length,227.16,15.48,17.4,34.93,36.19,633.03,668.27,15.84,6.54
+Staff-informed: early,Model A: one slot length,227.16,11.14,24.6,5.52,15.31,296.31,539.86,10.95,24.43
+On time,Model A: one slot length,227.16,13.6,17.02,15.37,21.55,424.55,486.7,13.68,9.35
+On time but very variable,Model A: one slot length,227.16,11.78,20.49,26.57,30.27,493.84,652.41,11.89,19.34
+Calibrated: leaning late,"Model B, K=4: group slots",241.98,12.26,14.11,42.08,41.36,643.76,678.03,12.64,7.3
+Staff-informed: early,"Model B, K=4: group slots",241.98,6.87,19.34,9.02,16.32,253.33,481.88,6.91,35.55
+On time,"Model B, K=4: group slots",241.98,9.71,12.96,21.11,24.37,406.6,466.33,9.87,12.18
+On time but very variable,"Model B, K=4: group slots",241.98,9.08,17.26,34.53,35.47,517.7,668.18,9.26,22.49
+Calibrated: leaning late,"Model B, K=3: group slots",241.28,12.42,14.27,42.06,41.62,644.42,678.58,12.8,7.23
+Staff-informed: early,"Model B, K=3: group slots",241.28,6.99,19.41,9.12,17.07,255.25,481.26,6.95,35.97
+On time,"Model B, K=3: group slots",241.28,9.86,13.1,21.13,24.91,407.89,467.19,9.98,12.2
+On time but very variable,"Model B, K=3: group slots",241.28,9.2,17.38,34.44,35.8,518.14,667.82,9.33,22.44
+Calibrated: leaning late,First visit only: group slots,228.88,15.02,16.93,35.09,36.41,626.21,661.37,15.6,6.54
+Staff-informed: early,First visit only: group slots,228.88,10.84,24.37,5.6,15.44,292.13,536.91,11.13,23.43
+On time,First visit only: group slots,228.88,13.12,16.53,15.38,21.62,416.04,478.14,13.5,9.26
+On time but very variable,First visit only: group slots,228.88,11.42,20.15,26.88,30.63,490.71,649.5,11.77,19.37
+Calibrated: leaning late,First visit x cancer: group slots,231.49,14.46,16.37,36.66,37.84,631.34,666.32,15.04,6.66
+Staff-informed: early,First visit x cancer: group slots,231.49,10.14,23.48,6.56,16.26,288.94,530.05,10.44,24.81
+On time,First visit x cancer: group slots,231.49,12.45,15.83,16.72,22.85,417.05,478.59,12.84,9.76
+On time but very variable,First visit x cancer: group slots,231.49,10.97,19.59,28.53,32.08,498.14,654.9,11.34,19.87
+Calibrated: leaning late,Model C: individual slots,244.72,11.71,13.55,43.39,41.96,644.52,678.65,12.13,7.41
+Staff-informed: early,Model C: individual slots,244.72,6.11,18.35,9.54,16.14,242.57,468.14,6.18,38.26
+On time,Model C: individual slots,244.72,8.95,12.17,22.01,24.25,398.03,457.25,9.13,12.7
+On time but very variable,Model C: individual slots,244.72,8.61,16.68,35.98,36.02,519.96,668.96,8.78,23.02
+Calibrated: leaning late,Model C: tuned shape (same search),221.68,12.04,13.88,37.02,36.13,590.06,624.1,12.64,7.74
+Staff-informed: early,Model C: tuned shape (same search),221.68,8.47,21.44,6.51,14.4,263.98,503.19,8.74,27.57
+On time,Model C: tuned shape (same search),221.68,10.36,13.65,17.49,20.93,385.91,446.46,10.74,11.35
+On time but very variable,Model C: tuned shape (same search),221.68,9.3,17.68,28.64,29.58,464.33,619.18,9.66,21.53
+Calibrated: leaning late,First visit x cancer: tuned shape,220.64,13.09,14.95,36.13,37.32,601.57,635.65,13.72,7.4
+Staff-informed: early,First visit x cancer: tuned shape,220.64,9.91,23.12,6.82,16.32,287.56,526.36,10.22,24.84
+On time,First visit x cancer: tuned shape,220.64,11.59,14.92,16.89,22.93,404.09,464.64,12.04,10.47
+On time but very variable,First visit x cancer: tuned shape,220.64,10.23,18.76,27.77,31.28,477.35,632.29,10.63,20.63
+Calibrated: leaning late,Model A: tuned shape,216.38,13.99,15.88,34.24,35.54,599.62,634.07,14.48,7.13
+Staff-informed: early,Model A: tuned shape,216.38,10.86,24.31,5.8,15.5,294.78,538.23,10.72,22.6
+On time,Model A: tuned shape,216.38,12.56,15.93,15.37,21.58,406.68,468.04,12.74,9.77
+On time but very variable,Model A: tuned shape,216.38,10.97,19.63,25.68,29.39,470.59,627.88,11.16,19.9
+Calibrated: leaning late,"Model C: tuned shape (Step 8, frozen)",221.68,12.04,13.88,37.02,36.13,590.06,624.1,12.64,7.74
+Staff-informed: early,"Model C: tuned shape (Step 8, frozen)",221.68,8.47,21.44,6.51,14.4,263.98,503.19,8.74,27.57
+On time,"Model C: tuned shape (Step 8, frozen)",221.68,10.36,13.65,17.49,20.93,385.91,446.46,10.74,11.35
+On time but very variable,"Model C: tuned shape (Step 8, frozen)",221.68,9.3,17.68,28.64,29.58,464.33,619.18,9.66,21.53

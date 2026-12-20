@@ -1,0 +1,3 @@
+period,sessions,visits,kept_visits,patients
+train 2018,187,3291,3189,1331
+test 2019,194,3562,3448,1459

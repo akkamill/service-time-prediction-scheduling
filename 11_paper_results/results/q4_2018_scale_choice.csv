@@ -1,0 +1,8 @@
+,paper_scale,chosen_late_and_early,chosen_all_four
+Model A,1.05,1.05,1.05
+First visit,1.05,1.05,1.05
+First visit × cancer,1.05,1.05,1.05
+Model B (K=3),1.1,1.1,1.1
+Model B (K=4),1.1,1.1,1.05
+Model C (absolute-error),,1.1,1.05
+Model C (squared-error),1.05,1.05,1.0

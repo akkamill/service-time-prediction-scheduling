@@ -1,0 +1,8 @@
+term,minutes,ci_low,ci_high
+"Final, ended at payment",5.13,3.93,6.32
+"Non-final, ended at payment",3.58,2.62,4.55
+Payment time missing,1.45,0.32,2.58
+First visit,3.03,2.6,3.46
+Cancer recorded,3.2,2.44,3.96
+Each extra patient in the session,-0.3,-0.35,-0.26
+Afternoon session,0.44,0.08,0.81

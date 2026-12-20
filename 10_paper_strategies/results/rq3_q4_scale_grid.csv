@@ -1,0 +1,181 @@
+policy,scale,scenario,cost,mean_wait,booked_min
+Model A: one slot length,0.7,Calibrated: leaning late,877.07,40.023,148.68
+Model A: one slot length,0.7,Staff-informed: early,884.701,45.652,148.68
+Model A: one slot length,0.75,Calibrated: leaning late,818.068,36.27,159.3
+Model A: one slot length,0.75,Staff-informed: early,790.313,40.66,159.3
+Model A: one slot length,0.8,Calibrated: leaning late,764.441,32.623,169.92
+Model A: one slot length,0.8,Staff-informed: early,696.684,35.7,169.92
+Model A: one slot length,0.85,Calibrated: leaning late,719.085,29.142,180.54
+Model A: one slot length,0.85,Staff-informed: early,605.754,30.834,180.54
+Model A: one slot length,0.9,Calibrated: leaning late,684.048,25.887,191.16
+Model A: one slot length,0.9,Staff-informed: early,522.094,26.166,191.16
+Model A: one slot length,0.95,Calibrated: leaning late,661.301,22.887,201.78
+Model A: one slot length,0.95,Staff-informed: early,450.683,21.807,201.78
+Model A: one slot length,1.0,Calibrated: leaning late,653.698,20.207,212.4
+Model A: one slot length,1.0,Staff-informed: early,393.469,17.861,212.4
+Model A: one slot length,1.05,Calibrated: leaning late,659.749,17.8,223.02
+Model A: one slot length,1.05,Staff-informed: early,355.982,14.456,223.02
+Model A: one slot length,1.1,Calibrated: leaning late,678.301,15.646,233.64
+Model A: one slot length,1.1,Staff-informed: early,340.318,11.591,233.64
+Model A: one slot length,1.15,Calibrated: leaning late,709.168,13.771,244.26
+Model A: one slot length,1.15,Staff-informed: early,342.771,9.197,244.26
+Model A: one slot length,1.2,Calibrated: leaning late,752.202,12.172,254.88
+Model A: one slot length,1.2,Staff-informed: early,365.067,7.287,254.88
+Model A: one slot length,1.25,Calibrated: leaning late,805.162,10.817,265.5
+Model A: one slot length,1.25,Staff-informed: early,406.436,5.81,265.5
+Model A: one slot length,1.3,Calibrated: leaning late,866.035,9.685,276.12
+Model A: one slot length,1.3,Staff-informed: early,461.358,4.656,276.12
+Model A: one slot length,1.35,Calibrated: leaning late,932.474,8.703,286.74
+Model A: one slot length,1.35,Staff-informed: early,524.805,3.742,286.74
+Model A: one slot length,1.4,Calibrated: leaning late,1003.362,7.856,297.36
+Model A: one slot length,1.4,Staff-informed: early,594.513,3.013,297.36
+Model A: one slot length,1.45,Calibrated: leaning late,1077.604,7.096,307.98
+Model A: one slot length,1.45,Staff-informed: early,669.123,2.436,307.98
+Model A: one slot length,1.5,Calibrated: leaning late,1155.647,6.447,318.6
+Model A: one slot length,1.5,Staff-informed: early,748.079,1.979,318.6
+Model A: one slot length,1.55,Calibrated: leaning late,1236.76,5.891,329.22
+Model A: one slot length,1.55,Staff-informed: early,830.523,1.618,329.22
+"Model B, K=4: group slots",0.7,Calibrated: leaning late,893.148,40.11,148.499
+"Model B, K=4: group slots",0.7,Staff-informed: early,900.587,45.511,148.499
+"Model B, K=4: group slots",0.75,Calibrated: leaning late,832.569,36.291,159.106
+"Model B, K=4: group slots",0.75,Staff-informed: early,807.49,40.524,159.106
+"Model B, K=4: group slots",0.8,Calibrated: leaning late,775.994,32.602,169.713
+"Model B, K=4: group slots",0.8,Staff-informed: early,714.979,35.576,169.713
+"Model B, K=4: group slots",0.85,Calibrated: leaning late,724.51,29.016,180.32
+"Model B, K=4: group slots",0.85,Staff-informed: early,623.521,30.679,180.32
+"Model B, K=4: group slots",0.9,Calibrated: leaning late,681.723,25.642,190.927
+"Model B, K=4: group slots",0.9,Staff-informed: early,534.438,25.874,190.927
+"Model B, K=4: group slots",0.95,Calibrated: leaning late,649.679,22.454,201.534
+"Model B, K=4: group slots",0.95,Staff-informed: early,450.323,21.246,201.534
+"Model B, K=4: group slots",1.0,Calibrated: leaning late,632.584,19.587,212.141
+"Model B, K=4: group slots",1.0,Staff-informed: early,375.216,16.896,212.141
+"Model B, K=4: group slots",1.05,Calibrated: leaning late,629.603,16.976,222.748
+"Model B, K=4: group slots",1.05,Staff-informed: early,320.593,13.136,222.748
+"Model B, K=4: group slots",1.1,Calibrated: leaning late,643.392,14.729,233.355
+"Model B, K=4: group slots",1.1,Staff-informed: early,292.147,10.068,233.355
+"Model B, K=4: group slots",1.15,Calibrated: leaning late,671.697,12.782,243.962
+"Model B, K=4: group slots",1.15,Staff-informed: early,288.503,7.626,243.962
+"Model B, K=4: group slots",1.2,Calibrated: leaning late,713.002,11.173,254.569
+"Model B, K=4: group slots",1.2,Staff-informed: early,307.88,5.722,254.569
+"Model B, K=4: group slots",1.25,Calibrated: leaning late,764.502,9.792,265.176
+"Model B, K=4: group slots",1.25,Staff-informed: early,344.828,4.249,265.176
+"Model B, K=4: group slots",1.3,Calibrated: leaning late,825.104,8.661,275.783
+"Model B, K=4: group slots",1.3,Staff-informed: early,397.379,3.138,275.783
+"Model B, K=4: group slots",1.35,Calibrated: leaning late,892.681,7.69,286.391
+"Model B, K=4: group slots",1.35,Staff-informed: early,462.724,2.344,286.391
+"Model B, K=4: group slots",1.4,Calibrated: leaning late,966.559,6.907,296.998
+"Model B, K=4: group slots",1.4,Staff-informed: early,537.975,1.826,296.998
+"Model B, K=4: group slots",1.45,Calibrated: leaning late,1044.675,6.238,307.605
+"Model B, K=4: group slots",1.45,Staff-informed: early,619.182,1.467,307.605
+"Model B, K=4: group slots",1.5,Calibrated: leaning late,1125.79,5.643,318.212
+"Model B, K=4: group slots",1.5,Staff-informed: early,704.258,1.216,318.212
+"Model B, K=4: group slots",1.55,Calibrated: leaning late,1210.105,5.149,328.819
+"Model B, K=4: group slots",1.55,Staff-informed: early,792.412,1.035,328.819
+"Model B, K=3: group slots",0.7,Calibrated: leaning late,894.078,40.528,147.348
+"Model B, K=3: group slots",0.7,Staff-informed: early,908.805,46.251,147.348
+"Model B, K=3: group slots",0.75,Calibrated: leaning late,833.474,36.732,157.873
+"Model B, K=3: group slots",0.75,Staff-informed: early,816.271,41.312,157.873
+"Model B, K=3: group slots",0.8,Calibrated: leaning late,776.779,33.039,168.398
+"Model B, K=3: group slots",0.8,Staff-informed: early,724.482,36.41,168.398
+"Model B, K=3: group slots",0.85,Calibrated: leaning late,725.487,29.467,178.923
+"Model B, K=3: group slots",0.85,Staff-informed: early,634.163,31.571,178.923
+"Model B, K=3: group slots",0.9,Calibrated: leaning late,682.488,26.067,189.448
+"Model B, K=3: group slots",0.9,Staff-informed: early,546.188,26.812,189.448
+"Model B, K=3: group slots",0.95,Calibrated: leaning late,651.221,22.921,199.973
+"Model B, K=3: group slots",0.95,Staff-informed: early,462.636,22.185,199.973
+"Model B, K=3: group slots",1.0,Calibrated: leaning late,633.583,20.052,210.498
+"Model B, K=3: group slots",1.0,Staff-informed: early,389.718,17.844,210.498
+"Model B, K=3: group slots",1.05,Calibrated: leaning late,630.646,17.457,221.023
+"Model B, K=3: group slots",1.05,Staff-informed: early,334.012,13.994,221.023
+"Model B, K=3: group slots",1.1,Calibrated: leaning late,642.158,15.162,231.548
+"Model B, K=3: group slots",1.1,Staff-informed: early,302.923,10.792,231.548
+"Model B, K=3: group slots",1.15,Calibrated: leaning late,668.603,13.207,242.072
+"Model B, K=3: group slots",1.15,Staff-informed: early,295.875,8.229,242.072
+"Model B, K=3: group slots",1.2,Calibrated: leaning late,707.998,11.552,252.597
+"Model B, K=3: group slots",1.2,Staff-informed: early,311.7,6.238,252.597
+"Model B, K=3: group slots",1.25,Calibrated: leaning late,759.285,10.187,263.122
+"Model B, K=3: group slots",1.25,Staff-informed: early,347.74,4.725,263.122
+"Model B, K=3: group slots",1.3,Calibrated: leaning late,819.598,9.031,273.647
+"Model B, K=3: group slots",1.3,Staff-informed: early,399.029,3.585,273.647
+"Model B, K=3: group slots",1.35,Calibrated: leaning late,886.651,8.069,284.172
+"Model B, K=3: group slots",1.35,Staff-informed: early,462.496,2.748,284.172
+"Model B, K=3: group slots",1.4,Calibrated: leaning late,958.364,7.231,294.697
+"Model B, K=3: group slots",1.4,Staff-informed: early,534.07,2.124,294.697
+"Model B, K=3: group slots",1.45,Calibrated: leaning late,1034.562,6.518,305.222
+"Model B, K=3: group slots",1.45,Staff-informed: early,612.048,1.69,305.222
+"Model B, K=3: group slots",1.5,Calibrated: leaning late,1114.661,5.922,315.747
+"Model B, K=3: group slots",1.5,Staff-informed: early,694.779,1.396,315.747
+"Model B, K=3: group slots",1.55,Calibrated: leaning late,1197.578,5.411,326.271
+"Model B, K=3: group slots",1.55,Staff-informed: early,780.554,1.168,326.271
+First visit only: group slots,0.7,Calibrated: leaning late,866.407,39.39,150.652
+First visit only: group slots,0.7,Staff-informed: early,873.831,44.985,150.652
+First visit only: group slots,0.75,Calibrated: leaning late,806.276,35.571,161.413
+First visit only: group slots,0.75,Staff-informed: early,778.697,39.948,161.413
+First visit only: group slots,0.8,Calibrated: leaning late,751.81,31.875,172.174
+First visit only: group slots,0.8,Staff-informed: early,684.014,34.934,172.174
+First visit only: group slots,0.85,Calibrated: leaning late,706.147,28.353,182.935
+First visit only: group slots,0.85,Staff-informed: early,591.744,30.003,182.935
+First visit only: group slots,0.9,Calibrated: leaning late,671.52,25.06,193.696
+First visit only: group slots,0.9,Staff-informed: early,506.955,25.277,193.696
+First visit only: group slots,0.95,Calibrated: leaning late,650.075,22.053,204.457
+First visit only: group slots,0.95,Staff-informed: early,433.312,20.83,204.457
+First visit only: group slots,1.0,Calibrated: leaning late,644.174,19.357,215.218
+First visit only: group slots,1.0,Staff-informed: early,375.556,16.835,215.218
+First visit only: group slots,1.05,Calibrated: leaning late,652.358,16.953,225.979
+First visit only: group slots,1.05,Staff-informed: early,340.108,13.414,225.979
+First visit only: group slots,1.1,Calibrated: leaning late,674.594,14.837,236.739
+First visit only: group slots,1.1,Staff-informed: early,328.966,10.608,236.739
+First visit only: group slots,1.15,Calibrated: leaning late,711.039,13.035,247.5
+First visit only: group slots,1.15,Staff-informed: early,338.592,8.322,247.5
+First visit only: group slots,1.2,Calibrated: leaning late,759.684,11.534,258.261
+First visit only: group slots,1.2,Staff-informed: early,369.075,6.557,258.261
+First visit only: group slots,1.25,Calibrated: leaning late,817.022,10.245,269.022
+First visit only: group slots,1.25,Staff-informed: early,416.016,5.193,269.022
+First visit only: group slots,1.3,Calibrated: leaning late,880.789,9.15,279.783
+First visit only: group slots,1.3,Staff-informed: early,475.178,4.145,279.783
+First visit only: group slots,1.35,Calibrated: leaning late,950.439,8.215,290.544
+First visit only: group slots,1.35,Staff-informed: early,542.221,3.284,290.544
+First visit only: group slots,1.4,Calibrated: leaning late,1024.661,7.409,301.305
+First visit only: group slots,1.4,Staff-informed: early,615.684,2.616,301.305
+First visit only: group slots,1.45,Calibrated: leaning late,1102.19,6.7,312.066
+First visit only: group slots,1.45,Staff-informed: early,694.166,2.1,312.066
+First visit only: group slots,1.5,Calibrated: leaning late,1183.153,6.096,322.827
+First visit only: group slots,1.5,Staff-informed: early,776.417,1.697,322.827
+First visit only: group slots,1.55,Calibrated: leaning late,1266.747,5.563,333.587
+First visit only: group slots,1.55,Staff-informed: early,861.443,1.373,333.587
+First visit x cancer: group slots,0.7,Calibrated: leaning late,870.573,39.645,149.813
+First visit x cancer: group slots,0.7,Staff-informed: early,879.362,45.302,149.813
+First visit x cancer: group slots,0.75,Calibrated: leaning late,810.227,35.835,160.514
+First visit x cancer: group slots,0.75,Staff-informed: early,784.628,40.288,160.514
+First visit x cancer: group slots,0.8,Calibrated: leaning late,755.239,32.137,171.215
+First visit x cancer: group slots,0.8,Staff-informed: early,690.14,35.286,171.215
+First visit x cancer: group slots,0.85,Calibrated: leaning late,708.67,28.601,181.916
+First visit x cancer: group slots,0.85,Staff-informed: early,597.515,30.353,181.916
+First visit x cancer: group slots,0.9,Calibrated: leaning late,673.41,25.314,192.617
+First visit x cancer: group slots,0.9,Staff-informed: early,510.816,25.592,192.617
+First visit x cancer: group slots,0.95,Calibrated: leaning late,650.452,22.259,203.318
+First visit x cancer: group slots,0.95,Staff-informed: early,437.039,21.151,203.318
+First visit x cancer: group slots,1.0,Calibrated: leaning late,643.385,19.554,214.019
+First visit x cancer: group slots,1.0,Staff-informed: early,378.688,17.152,214.019
+First visit x cancer: group slots,1.05,Calibrated: leaning late,651.631,17.169,224.719
+First visit x cancer: group slots,1.05,Staff-informed: early,342.969,13.737,224.719
+First visit x cancer: group slots,1.1,Calibrated: leaning late,672.917,15.041,235.42
+First visit x cancer: group slots,1.1,Staff-informed: early,331.029,10.929,235.42
+First visit x cancer: group slots,1.15,Calibrated: leaning late,707.173,13.207,246.121
+First visit x cancer: group slots,1.15,Staff-informed: early,338.672,8.599,246.121
+First visit x cancer: group slots,1.2,Calibrated: leaning late,753.4,11.645,256.822
+First visit x cancer: group slots,1.2,Staff-informed: early,366.207,6.755,256.822
+First visit x cancer: group slots,1.25,Calibrated: leaning late,809.24,10.339,267.523
+First visit x cancer: group slots,1.25,Staff-informed: early,410.131,5.326,267.523
+First visit x cancer: group slots,1.3,Calibrated: leaning late,872.171,9.228,278.224
+First visit x cancer: group slots,1.3,Staff-informed: early,467.232,4.227,278.224
+First visit x cancer: group slots,1.35,Calibrated: leaning late,940.551,8.272,288.925
+First visit x cancer: group slots,1.35,Staff-informed: early,533.862,3.38,288.925
+First visit x cancer: group slots,1.4,Calibrated: leaning late,1013.725,7.45,299.626
+First visit x cancer: group slots,1.4,Staff-informed: early,606.849,2.713,299.626
+First visit x cancer: group slots,1.45,Calibrated: leaning late,1090.88,6.751,310.327
+First visit x cancer: group slots,1.45,Staff-informed: early,684.753,2.199,310.327
+First visit x cancer: group slots,1.5,Calibrated: leaning late,1170.846,6.133,321.028
+First visit x cancer: group slots,1.5,Staff-informed: early,766.242,1.791,321.028
+First visit x cancer: group slots,1.55,Calibrated: leaning late,1253.472,5.591,331.729
+First visit x cancer: group slots,1.55,Staff-informed: early,850.539,1.46,331.729

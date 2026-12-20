@@ -1,0 +1,25 @@
+scenario,lunch,policy,extra_afternoon_wait,wait_ci_low,wait_ci_high,extra_afternoon_overtime,overtime_ci_low,overtime_ci_high
+Calibrated: leaning late,Real timetable: afternoon at 14:30,"Current: equal slots, 190-minute window",0.015,0.0,0.045,0.015,-0.0,0.044
+Calibrated: leaning late,"Afternoon at 13:30, 45-minute lunch","Current: equal slots, 190-minute window",4.542,2.934,6.466,4.041,2.449,5.86
+Calibrated: leaning late,"Afternoon at 13:00, 30-minute lunch","Current: equal slots, 190-minute window",9.344,6.847,12.115,8.164,5.734,10.927
+Staff-informed: early,Real timetable: afternoon at 14:30,"Current: equal slots, 190-minute window",0.006,-0.0,0.017,0.006,-0.0,0.017
+Staff-informed: early,"Afternoon at 13:30, 45-minute lunch","Current: equal slots, 190-minute window",3.914,2.208,5.909,3.401,1.735,5.323
+Staff-informed: early,"Afternoon at 13:00, 30-minute lunch","Current: equal slots, 190-minute window",8.346,5.681,11.272,6.803,4.282,9.598
+Calibrated: leaning late,Real timetable: afternoon at 14:30,Model A: one slot length,0.279,0.071,0.544,0.106,0.012,0.249
+Calibrated: leaning late,"Afternoon at 13:30, 45-minute lunch",Model A: one slot length,11.814,8.451,15.578,8.004,5.267,11.118
+Calibrated: leaning late,"Afternoon at 13:00, 30-minute lunch",Model A: one slot length,19.465,15.182,24.229,13.967,10.274,18.053
+Staff-informed: early,Real timetable: afternoon at 14:30,Model A: one slot length,0.019,0.0,0.045,0.012,0.0,0.032
+Staff-informed: early,"Afternoon at 13:30, 45-minute lunch",Model A: one slot length,6.129,3.683,8.991,4.811,2.507,7.478
+Staff-informed: early,"Afternoon at 13:00, 30-minute lunch",Model A: one slot length,11.769,8.393,15.599,8.989,5.759,12.49
+Calibrated: leaning late,Real timetable: afternoon at 14:30,Model B: group slots,0.096,0.029,0.184,0.032,0.002,0.077
+Calibrated: leaning late,"Afternoon at 13:30, 45-minute lunch",Model B: group slots,11.359,8.652,14.341,6.377,4.278,8.757
+Calibrated: leaning late,"Afternoon at 13:00, 30-minute lunch",Model B: group slots,19.794,16.272,23.495,12.226,9.259,15.519
+Staff-informed: early,Real timetable: afternoon at 14:30,Model B: group slots,0.004,-0.0,0.013,0.001,-0.0,0.003
+Staff-informed: early,"Afternoon at 13:30, 45-minute lunch",Model B: group slots,5.127,3.208,7.354,3.681,2.076,5.658
+Staff-informed: early,"Afternoon at 13:00, 30-minute lunch",Model B: group slots,11.03,8.18,14.173,7.903,5.413,10.771
+Calibrated: leaning late,Real timetable: afternoon at 14:30,Model C: individual slots,0.058,0.018,0.108,0.001,-0.0,0.004
+Calibrated: leaning late,"Afternoon at 13:30, 45-minute lunch",Model C: individual slots,9.336,6.937,12.022,4.601,2.937,6.53
+Calibrated: leaning late,"Afternoon at 13:00, 30-minute lunch",Model C: individual slots,16.927,13.678,20.344,9.301,6.753,12.101
+Staff-informed: early,Real timetable: afternoon at 14:30,Model C: individual slots,0.003,-0.0,0.009,-0.0,-0.0,0.0
+Staff-informed: early,"Afternoon at 13:30, 45-minute lunch",Model C: individual slots,4.339,2.589,6.392,2.978,1.525,4.728
+Staff-informed: early,"Afternoon at 13:00, 30-minute lunch",Model C: individual slots,9.383,6.718,12.339,6.523,4.228,9.189

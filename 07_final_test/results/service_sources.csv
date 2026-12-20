@@ -1,0 +1,9 @@
+source,baseline,distance,idle_gaps,visible_idle,span,span_error_by_session,span_correlation,mean_wait
+Replay: real durations,Calibrated,3.079,0.781,6.822,234.102,14.945,0.752,26.549
+Replay: real durations,Staff-informed,4.103,0.746,5.453,232.559,14.431,0.725,9.861
+Model A: one distribution,Calibrated,3.223,1.022,9.231,239.395,22.682,0.626,26.461
+Model A: one distribution,Staff-informed,3.526,1.079,8.498,239.28,20.31,0.606,10.929
+Model B: group distributions,Calibrated,2.088,1.032,8.879,232.192,18.139,0.673,22.779
+Model B: group distributions,Staff-informed,2.993,1.067,7.766,231.617,17.667,0.657,6.898
+Model C: prediction with noise,Calibrated,2.601,0.899,7.621,238.418,17.569,0.7,25.671
+Model C: prediction with noise,Staff-informed,3.663,0.828,5.845,236.156,16.678,0.681,8.707

@@ -1,0 +1,39 @@
+{
+  "plain_scales": {
+    "Model A: one slot length": 1.05,
+    "Model B, K=4: group slots": 1.1,
+    "Model B, K=3: group slots": 1.1,
+    "First visit only: group slots": 1.05,
+    "First visit x cancer: group slots": 1.05,
+    "Model C: individual slots": 1.05
+  },
+  "shapes": {
+    "Model C: tuned shape (same search)": {
+      "edge": 0.7,
+      "peak": 1.4,
+      "centre": 0.35,
+      "scale": 0.95,
+      "tuning_cost": 400.04369274419315,
+      "flat_cost": 418.5469097894069,
+      "at_search_edge": false
+    },
+    "First visit x cancer: tuned shape": {
+      "edge": 0.9,
+      "peak": 1.6,
+      "centre": 0.35,
+      "scale": 1.0,
+      "tuning_cost": 426.9172656490907,
+      "flat_cost": 449.28527783431656,
+      "at_search_edge": true
+    },
+    "Model A: tuned shape": {
+      "edge": 0.9,
+      "peak": 1.6,
+      "centre": 0.35,
+      "scale": 1.0,
+      "tuning_cost": 436.6770213048764,
+      "flat_cost": 458.4583530471137,
+      "at_search_edge": true
+    }
+  }
+}

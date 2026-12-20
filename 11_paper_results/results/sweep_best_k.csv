@@ -1,0 +1,21 @@
+scenario,policy,k,booked_min,mean_wait,idle_min,overtime_min,cost_Balanced
+Calibrated: leaning late,Model A,1.0,216.35,17.86,29.31,31.29,624.83
+Staff-informed: early,Model A,1.1,237.98,8.34,9.68,18.38,281.93
+On time,Model A,1.05,227.16,13.6,15.37,21.55,424.55
+On time but very variable,Model A,1.0,216.35,13.86,20.4,25.24,476.44
+Calibrated: leaning late,Model C (squared-error),1.0,216.35,17.61,28.47,30.52,611.98
+Staff-informed: early,Model C (squared-error),1.1,237.98,8.49,9.34,18.08,281.32
+On time,Model C (squared-error),1.05,227.16,13.38,14.53,20.88,412.55
+On time but very variable,Model C (squared-error),1.0,216.35,13.78,19.84,24.77,469.6
+Calibrated: leaning late,"Model A, tuned shape",0.95,205.53,16.13,28.38,30.48,584.39
+Staff-informed: early,"Model A, tuned shape",1.05,227.16,8.17,10.12,18.65,283.95
+On time,"Model A, tuned shape",1.0,216.35,12.52,15.49,21.68,407.05
+On time but very variable,"Model A, tuned shape",0.9,194.71,15.46,14.1,20.29,450.1
+Calibrated: leaning late,"Model C, tuned shape",0.9,194.71,17.86,23.23,26.15,569.41
+Staff-informed: early,"Model C, tuned shape",1.05,227.16,8.08,10.8,19.03,288.04
+On time,"Model C, tuned shape",1.0,216.35,12.01,15.91,21.96,401.58
+On time but very variable,"Model C, tuned shape",0.9,194.71,14.85,14.19,20.28,439.1
+Calibrated: leaning late,Perfect information,1.0,216.35,16.04,29.35,31.36,590.86
+Staff-informed: early,Perfect information,1.1,237.98,5.49,8.72,17.7,219.79
+On time,Perfect information,1.05,227.16,10.45,13.99,20.61,353.0
+On time but very variable,Perfect information,0.95,205.53,14.7,15.59,21.51,448.79

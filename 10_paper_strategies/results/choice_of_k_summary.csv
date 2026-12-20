@@ -1,0 +1,4 @@
+method,elbow_K,best_silhouette_K,lowest_tuning_error_K
+K-median on durations,3,2,8
+K-means on durations,3,2,7
+K-means on patient details,9,12,3

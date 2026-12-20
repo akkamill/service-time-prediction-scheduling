@@ -1,0 +1,5 @@
+measure,released_file,full_list
+patients per session,17.05,17.6
+idle gaps per session,1.28,0.97
+idle minutes per session,12.02,11.13
+share of sessions with no idle gap,0.326,0.374

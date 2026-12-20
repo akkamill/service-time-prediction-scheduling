@@ -1,0 +1,4 @@
+group,placed_visits,group_value_min,cut_above_min,kmedian_centre_min,visits_by_real_duration,model
+1,722,8.98335,10.66665,8.3333,1077,"Model B, K=3"
+2,1859,12.7,16.36665,13.0,1030,"Model B, K=3"
+3,78,20.7,,19.7333,552,"Model B, K=3"

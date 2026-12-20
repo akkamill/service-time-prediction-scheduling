@@ -1,0 +1,9 @@
+input_group,mae_rise,sd
+Patient history,0.431,0.044
+Visit number,0.195,0.031
+Session size,0.136,0.024
+Cancer,0.1,0.037
+Address,0.022,0.008
+Weekday and working day,0.006,0.007
+Morning or afternoon,0.003,0.002
+Gender,-0.003,0.003

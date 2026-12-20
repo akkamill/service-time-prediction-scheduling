@@ -1,0 +1,913 @@
+policy,metric,difference,ci_low,ci_high,design,scenario,against
+First visit,cost_Balanced,-6.818,-11.116,-2.526,paper,Calibrated: leaning late,Model A
+First visit × cancer,cost_Balanced,-1.687,-7.689,4.655,paper,Calibrated: leaning late,Model A
+"First visit × cancer, tuned shape",cost_Balanced,-31.004,-39.029,-22.483,paper,Calibrated: leaning late,Model A
+"Model A, tuned shape",cost_Balanced,-33.235,-38.379,-28.042,paper,Calibrated: leaning late,Model A
+Model B (K=3),cost_Balanced,11.394,2.51,20.289,paper,Calibrated: leaning late,Model A
+Model B (K=4),cost_Balanced,10.736,-0.344,22.567,paper,Calibrated: leaning late,Model A
+Model C (absolute-error),cost_Balanced,13.88,2.725,25.034,paper,Calibrated: leaning late,Model A
+Model C (squared-error),cost_Balanced,11.492,-0.35,23.029,paper,Calibrated: leaning late,Model A
+"Model C, tuned shape",cost_Balanced,-42.972,-55.273,-30.06,paper,Calibrated: leaning late,Model A
+Perfect information,cost_Balanced,-67.06,-77.89,-56.416,paper,Calibrated: leaning late,Model A
+First visit,mean_wait,-0.465,-0.705,-0.207,paper,Calibrated: leaning late,Model A
+First visit × cancer,mean_wait,-1.02,-1.393,-0.654,paper,Calibrated: leaning late,Model A
+"First visit × cancer, tuned shape",mean_wait,-2.444,-2.834,-2.033,paper,Calibrated: leaning late,Model A
+"Model A, tuned shape",mean_wait,-1.548,-1.707,-1.393,paper,Calibrated: leaning late,Model A
+Model B (K=3),mean_wait,-3.066,-3.511,-2.629,paper,Calibrated: leaning late,Model A
+Model B (K=4),mean_wait,-3.224,-3.796,-2.644,paper,Calibrated: leaning late,Model A
+Model C (absolute-error),mean_wait,-3.83,-4.431,-3.246,paper,Calibrated: leaning late,Model A
+Model C (squared-error),mean_wait,-3.774,-4.414,-3.159,paper,Calibrated: leaning late,Model A
+"Model C, tuned shape",mean_wait,-3.441,-4.132,-2.8,paper,Calibrated: leaning late,Model A
+Perfect information,mean_wait,-3.901,-4.736,-3.152,paper,Calibrated: leaning late,Model A
+First visit,idle_min,0.16,-0.497,0.811,paper,Calibrated: leaning late,Model A
+First visit × cancer,idle_min,1.73,0.726,2.737,paper,Calibrated: leaning late,Model A
+"First visit × cancer, tuned shape",idle_min,1.346,0.247,2.422,paper,Calibrated: leaning late,Model A
+"Model A, tuned shape",idle_min,-0.552,-0.795,-0.311,paper,Calibrated: leaning late,Model A
+Model B (K=3),idle_min,7.134,5.818,8.415,paper,Calibrated: leaning late,Model A
+Model B (K=4),idle_min,7.151,5.489,8.876,paper,Calibrated: leaning late,Model A
+Model C (absolute-error),idle_min,8.881,7.214,10.594,paper,Calibrated: leaning late,Model A
+Model C (squared-error),idle_min,8.465,6.634,10.342,paper,Calibrated: leaning late,Model A
+"Model C, tuned shape",idle_min,2.089,0.112,4.13,paper,Calibrated: leaning late,Model A
+Perfect information,idle_min,0.013,-1.973,1.994,paper,Calibrated: leaning late,Model A
+First visit,overtime_min,0.212,-0.411,0.84,paper,Calibrated: leaning late,Model A
+First visit × cancer,overtime_min,1.65,0.674,2.632,paper,Calibrated: leaning late,Model A
+"First visit × cancer, tuned shape",overtime_min,1.251,0.188,2.307,paper,Calibrated: leaning late,Model A
+"Model A, tuned shape",overtime_min,-0.537,-0.772,-0.3,paper,Calibrated: leaning late,Model A
+Model B (K=3),overtime_min,5.422,4.181,6.598,paper,Calibrated: leaning late,Model A
+Model B (K=4),overtime_min,5.162,3.58,6.77,paper,Calibrated: leaning late,Model A
+Model C (absolute-error),overtime_min,6.147,4.65,7.641,paper,Calibrated: leaning late,Model A
+Model C (squared-error),overtime_min,5.767,4.118,7.399,paper,Calibrated: leaning late,Model A
+"Model C, tuned shape",overtime_min,-0.069,-1.763,1.665,paper,Calibrated: leaning late,Model A
+Perfect information,overtime_min,-0.987,-2.721,0.807,paper,Calibrated: leaning late,Model A
+First visit,cost_Balanced,-4.186,-10.287,2.291,paper,Staff-informed: early,Model A
+First visit × cancer,cost_Balanced,-7.379,-16.521,1.93,paper,Staff-informed: early,Model A
+"First visit × cancer, tuned shape",cost_Balanced,-8.626,-18.534,1.302,paper,Staff-informed: early,Model A
+"Model A, tuned shape",cost_Balanced,-1.67,-6.26,2.934,paper,Staff-informed: early,Model A
+Model B (K=3),cost_Balanced,-41.067,-53.0,-28.875,paper,Staff-informed: early,Model A
+Model B (K=4),cost_Balanced,-42.985,-57.721,-28.432,paper,Staff-informed: early,Model A
+Model C (absolute-error),cost_Balanced,-53.169,-66.847,-39.632,paper,Staff-informed: early,Model A
+Model C (squared-error),cost_Balanced,-53.741,-67.543,-39.759,paper,Staff-informed: early,Model A
+"Model C, tuned shape",cost_Balanced,-32.332,-45.872,-18.612,paper,Staff-informed: early,Model A
+Perfect information,cost_Balanced,-185.683,-204.434,-168.076,paper,Staff-informed: early,Model A
+First visit,mean_wait,-0.294,-0.641,0.073,paper,Staff-informed: early,Model A
+First visit × cancer,mean_wait,-0.995,-1.538,-0.47,paper,Staff-informed: early,Model A
+"First visit × cancer, tuned shape",mean_wait,-1.273,-1.847,-0.738,paper,Staff-informed: early,Model A
+"Model A, tuned shape",mean_wait,-0.331,-0.471,-0.189,paper,Staff-informed: early,Model A
+Model B (K=3),mean_wait,-4.153,-4.859,-3.464,paper,Staff-informed: early,Model A
+Model B (K=4),mean_wait,-4.272,-5.147,-3.454,paper,Staff-informed: early,Model A
+Model C (absolute-error),mean_wait,-5.145,-6.027,-4.322,paper,Staff-informed: early,Model A
+Model C (squared-error),mean_wait,-5.032,-5.981,-4.19,paper,Staff-informed: early,Model A
+"Model C, tuned shape",mean_wait,-2.664,-3.63,-1.759,paper,Staff-informed: early,Model A
+Perfect information,mean_wait,-8.68,-9.94,-7.511,paper,Staff-informed: early,Model A
+First visit,idle_min,0.077,-0.398,0.554,paper,Staff-informed: early,Model A
+First visit × cancer,idle_min,1.043,0.314,1.81,paper,Staff-informed: early,Model A
+"First visit × cancer, tuned shape",idle_min,1.406,0.63,2.194,paper,Staff-informed: early,Model A
+"Model A, tuned shape",idle_min,0.37,0.116,0.631,paper,Staff-informed: early,Model A
+Model B (K=3),idle_min,3.598,2.584,4.646,paper,Staff-informed: early,Model A
+Model B (K=4),idle_min,3.501,2.22,4.797,paper,Staff-informed: early,Model A
+Model C (absolute-error),idle_min,4.36,3.118,5.618,paper,Staff-informed: early,Model A
+Model C (squared-error),idle_min,4.025,2.66,5.426,paper,Staff-informed: early,Model A
+"Model C, tuned shape",idle_min,0.988,-0.352,2.405,paper,Staff-informed: early,Model A
+Perfect information,idle_min,-4.774,-6.048,-3.509,paper,Staff-informed: early,Model A
+First visit,overtime_min,0.13,-0.253,0.56,paper,Staff-informed: early,Model A
+First visit × cancer,overtime_min,0.943,0.326,1.618,paper,Staff-informed: early,Model A
+"First visit × cancer, tuned shape",overtime_min,1.088,0.457,1.772,paper,Staff-informed: early,Model A
+"Model A, tuned shape",overtime_min,0.257,0.032,0.485,paper,Staff-informed: early,Model A
+Model B (K=3),overtime_min,1.759,0.96,2.587,paper,Staff-informed: early,Model A
+Model B (K=4),overtime_min,1.005,0.05,2.028,paper,Staff-informed: early,Model A
+Model C (absolute-error),overtime_min,1.138,0.24,2.065,paper,Staff-informed: early,Model A
+Model C (squared-error),overtime_min,0.828,-0.112,1.825,paper,Staff-informed: early,Model A
+"Model C, tuned shape",overtime_min,-0.918,-1.854,0.051,paper,Staff-informed: early,Model A
+Perfect information,overtime_min,-2.969,-4.064,-1.931,paper,Staff-informed: early,Model A
+First visit,cost_Balanced,-8.507,-13.704,-3.401,paper,On time,Model A
+First visit × cancer,cost_Balanced,-7.495,-14.824,-0.157,paper,On time,Model A
+"First visit × cancer, tuned shape",cost_Balanced,-19.851,-29.77,-9.771,paper,On time,Model A
+"Model A, tuned shape",cost_Balanced,-17.518,-24.098,-10.82,paper,On time,Model A
+Model B (K=3),cost_Balanced,-16.657,-26.604,-7.034,paper,On time,Model A
+Model B (K=4),cost_Balanced,-17.944,-30.381,-5.154,paper,On time,Model A
+Model C (absolute-error),cost_Balanced,-24.335,-36.264,-12.577,paper,On time,Model A
+Model C (squared-error),cost_Balanced,-26.517,-38.545,-14.266,paper,On time,Model A
+"Model C, tuned shape",cost_Balanced,-38.641,-51.545,-25.011,paper,On time,Model A
+Perfect information,cost_Balanced,-141.715,-154.993,-128.652,paper,On time,Model A
+First visit,mean_wait,-0.482,-0.77,-0.166,paper,On time,Model A
+First visit × cancer,mean_wait,-1.159,-1.643,-0.699,paper,On time,Model A
+"First visit × cancer, tuned shape",mean_wait,-2.06,-2.544,-1.587,paper,On time,Model A
+"Model A, tuned shape",mean_wait,-1.099,-1.3,-0.902,paper,On time,Model A
+Model B (K=3),mean_wait,-3.747,-4.311,-3.181,paper,On time,Model A
+Model B (K=4),mean_wait,-3.896,-4.637,-3.187,paper,On time,Model A
+Model C (absolute-error),mean_wait,-4.724,-5.463,-4.003,paper,On time,Model A
+Model C (squared-error),mean_wait,-4.652,-5.455,-3.901,paper,On time,Model A
+"Model C, tuned shape",mean_wait,-3.243,-4.076,-2.46,paper,On time,Model A
+Perfect information,mean_wait,-6.534,-7.588,-5.54,paper,On time,Model A
+First visit,idle_min,0.019,-0.589,0.613,paper,On time,Model A
+First visit × cancer,idle_min,1.356,0.415,2.293,paper,On time,Model A
+"First visit × cancer, tuned shape",idle_min,1.682,0.668,2.713,paper,On time,Model A
+"Model A, tuned shape",idle_min,0.137,-0.19,0.482,paper,On time,Model A
+Model B (K=3),idle_min,5.763,4.525,6.958,paper,On time,Model A
+Model B (K=4),idle_min,5.748,4.161,7.324,paper,On time,Model A
+Model C (absolute-error),idle_min,7.074,5.51,8.646,paper,On time,Model A
+Model C (squared-error),idle_min,6.645,4.932,8.429,paper,On time,Model A
+"Model C, tuned shape",idle_min,2.123,0.323,3.978,paper,On time,Model A
+Perfect information,idle_min,-3.507,-5.2,-1.771,paper,On time,Model A
+First visit,overtime_min,0.072,-0.455,0.64,paper,On time,Model A
+First visit × cancer,overtime_min,1.298,0.473,2.176,paper,On time,Model A
+"First visit × cancer, tuned shape",overtime_min,1.506,0.623,2.419,paper,On time,Model A
+"Model A, tuned shape",overtime_min,0.143,-0.171,0.461,paper,On time,Model A
+Model B (K=3),overtime_min,3.364,2.324,4.423,paper,On time,Model A
+Model B (K=4),overtime_min,2.817,1.459,4.239,paper,On time,Model A
+Model C (absolute-error),overtime_min,3.091,1.87,4.309,paper,On time,Model A
+Model C (squared-error),overtime_min,2.701,1.333,4.044,paper,On time,Model A
+"Model C, tuned shape",overtime_min,-0.619,-1.967,0.772,paper,On time,Model A
+Perfect information,overtime_min,-3.1,-4.511,-1.659,paper,On time,Model A
+First visit,cost_Balanced,-3.128,-7.636,1.496,paper,On time but very variable,Model A
+First visit × cancer,cost_Balanced,4.297,-1.879,10.814,paper,On time but very variable,Model A
+"First visit × cancer, tuned shape",cost_Balanced,-15.933,-23.592,-8.432,paper,On time but very variable,Model A
+"Model A, tuned shape",cost_Balanced,-22.869,-26.187,-19.591,paper,On time but very variable,Model A
+Model B (K=3),cost_Balanced,24.298,14.734,33.921,paper,On time but very variable,Model A
+Model B (K=4),cost_Balanced,23.857,11.834,36.168,paper,On time but very variable,Model A
+Model C (absolute-error),cost_Balanced,28.952,16.969,40.983,paper,On time but very variable,Model A
+Model C (squared-error),cost_Balanced,26.114,13.254,39.072,paper,On time but very variable,Model A
+"Model C, tuned shape",cost_Balanced,-29.513,-42.534,-16.305,paper,On time but very variable,Model A
+Perfect information,cost_Balanced,-50.996,-63.2,-39.479,paper,On time but very variable,Model A
+First visit,mean_wait,-0.356,-0.564,-0.129,paper,On time but very variable,Model A
+First visit × cancer,mean_wait,-0.808,-1.133,-0.486,paper,On time but very variable,Model A
+"First visit × cancer, tuned shape",mean_wait,-1.586,-1.929,-1.24,paper,On time but very variable,Model A
+"Model A, tuned shape",mean_wait,-0.85,-0.956,-0.745,paper,On time but very variable,Model A
+Model B (K=3),mean_wait,-2.571,-2.984,-2.166,paper,On time but very variable,Model A
+Model B (K=4),mean_wait,-2.695,-3.246,-2.167,paper,On time but very variable,Model A
+Model C (absolute-error),mean_wait,-3.203,-3.756,-2.684,paper,On time but very variable,Model A
+Model C (squared-error),mean_wait,-3.164,-3.757,-2.616,paper,On time but very variable,Model A
+"Model C, tuned shape",mean_wait,-2.474,-3.075,-1.919,paper,On time but very variable,Model A
+Perfect information,mean_wait,-3.515,-4.266,-2.82,paper,On time but very variable,Model A
+First visit,idle_min,0.313,-0.36,1.003,paper,On time but very variable,Model A
+First visit × cancer,idle_min,1.966,0.921,3.009,paper,On time but very variable,Model A
+"First visit × cancer, tuned shape",idle_min,1.342,0.244,2.423,paper,On time but very variable,Model A
+"Model A, tuned shape",idle_min,-0.76,-0.941,-0.572,paper,On time but very variable,Model A
+Model B (K=3),idle_min,7.879,6.493,9.179,paper,On time but very variable,Model A
+Model B (K=4),idle_min,7.962,6.212,9.742,paper,On time but very variable,Model A
+Model C (absolute-error),idle_min,9.835,8.05,11.622,paper,On time but very variable,Model A
+Model C (squared-error),idle_min,9.417,7.493,11.343,paper,On time but very variable,Model A
+"Model C, tuned shape",idle_min,2.071,0.015,4.193,paper,On time but very variable,Model A
+Perfect information,idle_min,1.179,-0.948,3.267,paper,On time but very variable,Model A
+First visit,overtime_min,0.361,-0.261,1.008,paper,On time but very variable,Model A
+First visit × cancer,overtime_min,1.803,0.813,2.81,paper,On time but very variable,Model A
+"First visit × cancer, tuned shape",overtime_min,1.121,0.094,2.158,paper,On time but very variable,Model A
+"Model A, tuned shape",overtime_min,-0.781,-0.955,-0.604,paper,On time but very variable,Model A
+Model B (K=3),overtime_min,5.527,4.3,6.683,paper,On time but very variable,Model A
+Model B (K=4),overtime_min,5.199,3.623,6.829,paper,On time but very variable,Model A
+Model C (absolute-error),overtime_min,6.126,4.671,7.612,paper,On time but very variable,Model A
+Model C (squared-error),overtime_min,5.749,4.136,7.364,paper,On time but very variable,Model A
+"Model C, tuned shape",overtime_min,-0.692,-2.368,1.031,paper,On time but very variable,Model A
+Perfect information,overtime_min,-0.158,-1.954,1.657,paper,On time but very variable,Model A
+First visit,cost_Balanced,-8.023,-10.793,-5.264,equal240,Calibrated: leaning late,Model A
+First visit × cancer,cost_Balanced,-8.837,-12.886,-4.688,equal240,Calibrated: leaning late,Model A
+"First visit × cancer, tuned shape",cost_Balanced,-3.474,-17.364,9.667,equal240,Calibrated: leaning late,Model A
+"Model A, tuned shape",cost_Balanced,4.082,-8.884,16.538,equal240,Calibrated: leaning late,Model A
+Model B (K=3),cost_Balanced,-8.515,-13.185,-4.14,equal240,Calibrated: leaning late,Model A
+Model B (K=4),cost_Balanced,-11.601,-16.464,-6.862,equal240,Calibrated: leaning late,Model A
+Model C (absolute-error),cost_Balanced,-12.189,-16.501,-7.821,equal240,Calibrated: leaning late,Model A
+Model C (squared-error),cost_Balanced,-12.671,-17.468,-7.843,equal240,Calibrated: leaning late,Model A
+"Model C, tuned shape",cost_Balanced,1.16,-14.38,16.269,equal240,Calibrated: leaning late,Model A
+Perfect information,cost_Balanced,-31.064,-38.519,-23.81,equal240,Calibrated: leaning late,Model A
+First visit,mean_wait,-0.044,-0.153,0.067,equal240,Calibrated: leaning late,Model A
+First visit × cancer,mean_wait,-0.049,-0.217,0.113,equal240,Calibrated: leaning late,Model A
+"First visit × cancer, tuned shape",mean_wait,-3.259,-3.637,-2.899,equal240,Calibrated: leaning late,Model A
+"Model A, tuned shape",mean_wait,-3.193,-3.538,-2.857,equal240,Calibrated: leaning late,Model A
+Model B (K=3),mean_wait,-0.167,-0.35,0.001,equal240,Calibrated: leaning late,Model A
+Model B (K=4),mean_wait,-0.198,-0.389,-0.023,equal240,Calibrated: leaning late,Model A
+Model C (absolute-error),mean_wait,-0.223,-0.387,-0.056,equal240,Calibrated: leaning late,Model A
+Model C (squared-error),mean_wait,-0.236,-0.417,-0.05,equal240,Calibrated: leaning late,Model A
+"Model C, tuned shape",mean_wait,-3.719,-4.158,-3.295,equal240,Calibrated: leaning late,Model A
+Perfect information,mean_wait,-1.737,-2.05,-1.454,equal240,Calibrated: leaning late,Model A
+First visit,idle_min,-0.748,-0.953,-0.544,equal240,Calibrated: leaning late,Model A
+First visit × cancer,idle_min,-0.816,-1.185,-0.466,equal240,Calibrated: leaning late,Model A
+"First visit × cancer, tuned shape",idle_min,6.338,5.721,6.927,equal240,Calibrated: leaning late,Model A
+"Model A, tuned shape",idle_min,6.988,6.496,7.44,equal240,Calibrated: leaning late,Model A
+Model B (K=3),idle_min,-0.566,-0.973,-0.181,equal240,Calibrated: leaning late,Model A
+Model B (K=4),idle_min,-0.791,-1.198,-0.4,equal240,Calibrated: leaning late,Model A
+Model C (absolute-error),idle_min,-0.819,-1.174,-0.451,equal240,Calibrated: leaning late,Model A
+Model C (squared-error),idle_min,-0.845,-1.232,-0.442,equal240,Calibrated: leaning late,Model A
+"Model C, tuned shape",idle_min,7.75,7.085,8.378,equal240,Calibrated: leaning late,Model A
+Perfect information,idle_min,0.321,-0.32,0.952,equal240,Calibrated: leaning late,Model A
+First visit,overtime_min,-0.739,-0.936,-0.544,equal240,Calibrated: leaning late,Model A
+First visit × cancer,overtime_min,-0.819,-1.183,-0.479,equal240,Calibrated: leaning late,Model A
+"First visit × cancer, tuned shape",overtime_min,6.207,5.605,6.784,equal240,Calibrated: leaning late,Model A
+"Model A, tuned shape",overtime_min,6.855,6.372,7.289,equal240,Calibrated: leaning late,Model A
+Model B (K=3),overtime_min,-0.515,-0.873,-0.151,equal240,Calibrated: leaning late,Model A
+Model B (K=4),overtime_min,-0.786,-1.189,-0.396,equal240,Calibrated: leaning late,Model A
+Model C (absolute-error),overtime_min,-0.818,-1.163,-0.459,equal240,Calibrated: leaning late,Model A
+Model C (squared-error),overtime_min,-0.845,-1.223,-0.458,equal240,Calibrated: leaning late,Model A
+"Model C, tuned shape",overtime_min,7.606,6.971,8.229,equal240,Calibrated: leaning late,Model A
+Perfect information,overtime_min,0.27,-0.363,0.875,equal240,Calibrated: leaning late,Model A
+First visit,cost_Balanced,4.327,0.981,7.875,equal240,Staff-informed: early,Model A
+First visit × cancer,cost_Balanced,6.939,1.815,11.954,equal240,Staff-informed: early,Model A
+"First visit × cancer, tuned shape",cost_Balanced,-2.525,-15.691,10.18,equal240,Staff-informed: early,Model A
+"Model A, tuned shape",cost_Balanced,-5.167,-19.093,7.933,equal240,Staff-informed: early,Model A
+Model B (K=3),cost_Balanced,1.684,-4.124,7.104,equal240,Staff-informed: early,Model A
+Model B (K=4),cost_Balanced,3.124,-2.908,8.871,equal240,Staff-informed: early,Model A
+Model C (absolute-error),cost_Balanced,1.601,-3.89,7.079,equal240,Staff-informed: early,Model A
+Model C (squared-error),cost_Balanced,2.178,-3.838,8.247,equal240,Staff-informed: early,Model A
+"Model C, tuned shape",cost_Balanced,-1.853,-17.746,12.918,equal240,Staff-informed: early,Model A
+Perfect information,cost_Balanced,-67.49,-79.203,-56.655,equal240,Staff-informed: early,Model A
+First visit,mean_wait,0.32,0.163,0.486,equal240,Staff-informed: early,Model A
+First visit × cancer,mean_wait,0.437,0.18,0.689,equal240,Staff-informed: early,Model A
+"First visit × cancer, tuned shape",mean_wait,-2.107,-2.533,-1.7,equal240,Staff-informed: early,Model A
+"Model A, tuned shape",mean_wait,-2.428,-2.834,-2.031,equal240,Staff-informed: early,Model A
+Model B (K=3),mean_wait,0.167,-0.104,0.422,equal240,Staff-informed: early,Model A
+Model B (K=4),mean_wait,0.251,-0.034,0.526,equal240,Staff-informed: early,Model A
+Model C (absolute-error),mean_wait,0.198,-0.052,0.449,equal240,Staff-informed: early,Model A
+Model C (squared-error),mean_wait,0.237,-0.043,0.519,equal240,Staff-informed: early,Model A
+"Model C, tuned shape",mean_wait,-2.526,-3.028,-2.056,equal240,Staff-informed: early,Model A
+Perfect information,mean_wait,-3.042,-3.606,-2.516,equal240,Staff-informed: early,Model A
+First visit,idle_min,-0.363,-0.522,-0.202,equal240,Staff-informed: early,Model A
+First visit × cancer,idle_min,-0.327,-0.623,-0.066,equal240,Staff-informed: early,Model A
+"First visit × cancer, tuned shape",idle_min,5.672,5.019,6.335,equal240,Staff-informed: early,Model A
+"Model A, tuned shape",idle_min,6.13,5.492,6.732,equal240,Staff-informed: early,Model A
+Model B (K=3),idle_min,-0.282,-0.61,0.012,equal240,Staff-informed: early,Model A
+Model B (K=4),idle_min,-0.34,-0.669,-0.04,equal240,Staff-informed: early,Model A
+Model C (absolute-error),idle_min,-0.42,-0.717,-0.136,equal240,Staff-informed: early,Model A
+Model C (squared-error),idle_min,-0.428,-0.741,-0.12,equal240,Staff-informed: early,Model A
+"Model C, tuned shape",idle_min,6.848,6.113,7.579,equal240,Staff-informed: early,Model A
+Perfect information,idle_min,-0.823,-1.332,-0.355,equal240,Staff-informed: early,Model A
+First visit,overtime_min,-0.158,-0.221,-0.097,equal240,Staff-informed: early,Model A
+First visit × cancer,overtime_min,-0.176,-0.285,-0.071,equal240,Staff-informed: early,Model A
+"First visit × cancer, tuned shape",overtime_min,2.715,2.271,3.159,equal240,Staff-informed: early,Model A
+"Model A, tuned shape",overtime_min,3.131,2.649,3.616,equal240,Staff-informed: early,Model A
+Model B (K=3),overtime_min,-0.14,-0.248,-0.028,equal240,Staff-informed: early,Model A
+Model B (K=4),overtime_min,-0.159,-0.29,-0.037,equal240,Staff-informed: early,Model A
+Model C (absolute-error),overtime_min,-0.216,-0.337,-0.106,equal240,Staff-informed: early,Model A
+Model C (squared-error),overtime_min,-0.222,-0.354,-0.104,equal240,Staff-informed: early,Model A
+"Model C, tuned shape",overtime_min,3.493,2.992,4.009,equal240,Staff-informed: early,Model A
+Perfect information,overtime_min,-0.757,-0.959,-0.579,equal240,Staff-informed: early,Model A
+First visit,cost_Balanced,-4.77,-7.815,-1.572,equal240,On time,Model A
+First visit × cancer,cost_Balanced,-4.969,-9.694,-0.079,equal240,On time,Model A
+"First visit × cancer, tuned shape",cost_Balanced,1.791,-13.303,15.824,equal240,On time,Model A
+"Model A, tuned shape",cost_Balanced,6.204,-8.943,20.552,equal240,On time,Model A
+Model B (K=3),cost_Balanced,-7.675,-13.039,-2.57,equal240,On time,Model A
+Model B (K=4),cost_Balanced,-9.092,-15.102,-3.541,equal240,On time,Model A
+Model C (absolute-error),cost_Balanced,-11.739,-16.844,-6.425,equal240,On time,Model A
+Model C (squared-error),cost_Balanced,-12.051,-17.655,-6.183,equal240,On time,Model A
+"Model C, tuned shape",cost_Balanced,6.201,-11.265,22.716,equal240,On time,Model A
+Perfect information,cost_Balanced,-73.697,-83.0,-64.384,equal240,On time,Model A
+First visit,mean_wait,0.063,-0.069,0.2,equal240,On time,Model A
+First visit × cancer,mean_wait,0.086,-0.132,0.297,equal240,On time,Model A
+"First visit × cancer, tuned shape",mean_wait,-2.817,-3.255,-2.416,equal240,On time,Model A
+"Model A, tuned shape",mean_wait,-2.909,-3.322,-2.51,equal240,On time,Model A
+Model B (K=3),mean_wait,-0.12,-0.352,0.099,equal240,On time,Model A
+Model B (K=4),mean_wait,-0.109,-0.356,0.122,equal240,On time,Model A
+Model C (absolute-error),mean_wait,-0.205,-0.414,0.003,equal240,On time,Model A
+Model C (squared-error),mean_wait,-0.201,-0.431,0.033,equal240,On time,Model A
+"Model C, tuned shape",mean_wait,-3.275,-3.764,-2.798,equal240,On time,Model A
+Perfect information,mean_wait,-3.139,-3.592,-2.735,equal240,On time,Model A
+First visit,idle_min,-0.682,-0.879,-0.486,equal240,On time,Model A
+First visit × cancer,idle_min,-0.754,-1.12,-0.404,equal240,On time,Model A
+"First visit × cancer, tuned shape",idle_min,6.412,5.698,7.081,equal240,On time,Model A
+"Model A, tuned shape",idle_min,7.086,6.459,7.671,equal240,On time,Model A
+Model B (K=3),idle_min,-0.607,-1.022,-0.219,equal240,On time,Model A
+Model B (K=4),idle_min,-0.781,-1.189,-0.379,equal240,On time,Model A
+Model C (absolute-error),idle_min,-0.872,-1.24,-0.516,equal240,On time,Model A
+Model C (squared-error),idle_min,-0.91,-1.307,-0.523,equal240,On time,Model A
+"Model C, tuned shape",idle_min,7.854,7.088,8.619,equal240,On time,Model A
+Perfect information,idle_min,-1.104,-1.729,-0.508,equal240,On time,Model A
+First visit,overtime_min,-0.626,-0.789,-0.466,equal240,On time,Model A
+First visit × cancer,overtime_min,-0.73,-1.052,-0.437,equal240,On time,Model A
+"First visit × cancer, tuned shape",overtime_min,5.572,4.89,6.216,equal240,On time,Model A
+"Model A, tuned shape",overtime_min,6.26,5.646,6.845,equal240,On time,Model A
+Model B (K=3),overtime_min,-0.536,-0.863,-0.228,equal240,On time,Model A
+Model B (K=4),overtime_min,-0.727,-1.083,-0.39,equal240,On time,Model A
+Model C (absolute-error),overtime_min,-0.832,-1.136,-0.536,equal240,On time,Model A
+Model C (squared-error),overtime_min,-0.869,-1.212,-0.546,equal240,On time,Model A
+"Model C, tuned shape",overtime_min,6.944,6.204,7.674,equal240,On time,Model A
+Perfect information,overtime_min,-1.466,-2.008,-0.963,equal240,On time,Model A
+First visit,cost_Balanced,-4.354,-6.56,-1.99,equal240,On time but very variable,Model A
+First visit × cancer,cost_Balanced,-4.851,-8.288,-1.159,equal240,On time but very variable,Model A
+"First visit × cancer, tuned shape",cost_Balanced,14.633,3.528,24.905,equal240,On time but very variable,Model A
+"Model A, tuned shape",cost_Balanced,18.938,8.476,28.847,equal240,On time but very variable,Model A
+Model B (K=3),cost_Balanced,-4.822,-8.805,-0.887,equal240,On time but very variable,Model A
+Model B (K=4),cost_Balanced,-6.683,-10.979,-2.282,equal240,On time but very variable,Model A
+Model C (absolute-error),cost_Balanced,-7.504,-11.51,-3.376,equal240,On time but very variable,Model A
+Model C (squared-error),cost_Balanced,-7.755,-12.08,-3.336,equal240,On time but very variable,Model A
+"Model C, tuned shape",cost_Balanced,20.683,8.027,32.688,equal240,On time but very variable,Model A
+Perfect information,cost_Balanced,-23.033,-29.239,-17.136,equal240,On time but very variable,Model A
+First visit,mean_wait,0.058,-0.039,0.159,equal240,On time but very variable,Model A
+First visit × cancer,mean_wait,0.051,-0.099,0.199,equal240,On time but very variable,Model A
+"First visit × cancer, tuned shape",mean_wait,-2.357,-2.674,-2.07,equal240,On time but very variable,Model A
+"Model A, tuned shape",mean_wait,-2.406,-2.697,-2.129,equal240,On time but very variable,Model A
+Model B (K=3),mean_wait,-0.074,-0.24,0.082,equal240,On time but very variable,Model A
+Model B (K=4),mean_wait,-0.081,-0.249,0.084,equal240,On time but very variable,Model A
+Model C (absolute-error),mean_wait,-0.108,-0.263,0.051,equal240,On time but very variable,Model A
+Model C (squared-error),mean_wait,-0.11,-0.281,0.065,equal240,On time but very variable,Model A
+"Model C, tuned shape",mean_wait,-2.717,-3.083,-2.378,equal240,On time but very variable,Model A
+Perfect information,mean_wait,-1.468,-1.756,-1.206,equal240,On time but very variable,Model A
+First visit,idle_min,-0.604,-0.799,-0.41,equal240,On time but very variable,Model A
+First visit × cancer,idle_min,-0.646,-0.999,-0.312,equal240,On time but very variable,Model A
+"First visit × cancer, tuned shape",idle_min,6.543,6.029,7.044,equal240,On time but very variable,Model A
+"Model A, tuned shape",idle_min,7.098,6.693,7.478,equal240,On time but very variable,Model A
+Model B (K=3),idle_min,-0.402,-0.796,-0.038,equal240,On time but very variable,Model A
+Model B (K=4),idle_min,-0.569,-0.962,-0.206,equal240,On time but very variable,Model A
+Model C (absolute-error),idle_min,-0.609,-0.951,-0.27,equal240,On time but very variable,Model A
+Model C (squared-error),idle_min,-0.631,-1.005,-0.255,equal240,On time but very variable,Model A
+"Model C, tuned shape",idle_min,7.919,7.349,8.481,equal240,On time but very variable,Model A
+Perfect information,idle_min,0.684,0.105,1.25,equal240,On time but very variable,Model A
+First visit,overtime_min,-0.57,-0.748,-0.396,equal240,On time but very variable,Model A
+First visit × cancer,overtime_min,-0.624,-0.942,-0.33,equal240,On time but very variable,Model A
+"First visit × cancer, tuned shape",overtime_min,6.046,5.578,6.492,equal240,On time but very variable,Model A
+"Model A, tuned shape",overtime_min,6.595,6.228,6.941,equal240,On time but very variable,Model A
+Model B (K=3),overtime_min,-0.332,-0.653,-0.017,equal240,On time but very variable,Model A
+Model B (K=4),overtime_min,-0.532,-0.883,-0.195,equal240,On time but very variable,Model A
+Model C (absolute-error),overtime_min,-0.574,-0.882,-0.273,equal240,On time but very variable,Model A
+Model C (squared-error),overtime_min,-0.601,-0.934,-0.276,equal240,On time but very variable,Model A
+"Model C, tuned shape",overtime_min,7.371,6.853,7.87,equal240,On time but very variable,Model A
+Perfect information,overtime_min,0.539,0.012,1.055,equal240,On time but very variable,Model A
+First visit,cost_Balanced,-7.419,-9.672,-5.209,equalA,Calibrated: leaning late,Model A
+First visit × cancer,cost_Balanced,-9.345,-12.585,-6.124,equalA,Calibrated: leaning late,Model A
+"First visit × cancer, tuned shape",cost_Balanced,-9.043,-17.485,-1.04,equalA,Calibrated: leaning late,Model A
+"Model A, tuned shape",cost_Balanced,-1.32,-9.278,6.524,equalA,Calibrated: leaning late,Model A
+Model B (K=3),cost_Balanced,-9.33,-13.015,-5.793,equalA,Calibrated: leaning late,Model A
+Model B (K=4),cost_Balanced,-10.394,-14.209,-6.558,equalA,Calibrated: leaning late,Model A
+Model C (absolute-error),cost_Balanced,-12.174,-15.69,-8.685,equalA,Calibrated: leaning late,Model A
+Model C (squared-error),cost_Balanced,-12.495,-16.248,-8.811,equalA,Calibrated: leaning late,Model A
+"Model C, tuned shape",cost_Balanced,-4.905,-14.853,4.782,equalA,Calibrated: leaning late,Model A
+Perfect information,cost_Balanced,-32.313,-38.479,-26.169,equalA,Calibrated: leaning late,Model A
+First visit,mean_wait,-0.056,-0.159,0.046,equalA,Calibrated: leaning late,Model A
+First visit × cancer,mean_wait,-0.122,-0.284,0.04,equalA,Calibrated: leaning late,Model A
+"First visit × cancer, tuned shape",mean_wait,-3.418,-3.689,-3.145,equalA,Calibrated: leaning late,Model A
+"Model A, tuned shape",mean_wait,-3.32,-3.571,-3.074,equalA,Calibrated: leaning late,Model A
+Model B (K=3),mean_wait,-0.22,-0.387,-0.055,equalA,Calibrated: leaning late,Model A
+Model B (K=4),mean_wait,-0.216,-0.404,-0.037,equalA,Calibrated: leaning late,Model A
+Model C (absolute-error),mean_wait,-0.249,-0.409,-0.09,equalA,Calibrated: leaning late,Model A
+Model C (squared-error),mean_wait,-0.258,-0.437,-0.083,equalA,Calibrated: leaning late,Model A
+"Model C, tuned shape",mean_wait,-3.855,-4.164,-3.548,equalA,Calibrated: leaning late,Model A
+Perfect information,mean_wait,-1.71,-2.022,-1.432,equalA,Calibrated: leaning late,Model A
+First visit,idle_min,-0.661,-0.851,-0.467,equalA,Calibrated: leaning late,Model A
+First visit × cancer,idle_min,-0.723,-1.033,-0.423,equalA,Calibrated: leaning late,Model A
+"First visit × cancer, tuned shape",idle_min,5.661,5.157,6.161,equalA,Calibrated: leaning late,Model A
+"Model A, tuned shape",idle_min,6.249,5.804,6.695,equalA,Calibrated: leaning late,Model A
+Model B (K=3),idle_min,-0.484,-0.816,-0.124,equalA,Calibrated: leaning late,Model A
+Model B (K=4),idle_min,-0.651,-0.998,-0.292,equalA,Calibrated: leaning late,Model A
+Model C (absolute-error),idle_min,-0.767,-1.091,-0.435,equalA,Calibrated: leaning late,Model A
+Model C (squared-error),idle_min,-0.783,-1.139,-0.422,equalA,Calibrated: leaning late,Model A
+"Model C, tuned shape",idle_min,6.923,6.318,7.546,equalA,Calibrated: leaning late,Model A
+Perfect information,idle_min,-0.019,-0.61,0.581,equalA,Calibrated: leaning late,Model A
+First visit,overtime_min,-0.589,-0.767,-0.413,equalA,Calibrated: leaning late,Model A
+First visit × cancer,overtime_min,-0.681,-0.964,-0.401,equalA,Calibrated: leaning late,Model A
+"First visit × cancer, tuned shape",overtime_min,4.963,4.407,5.52,equalA,Calibrated: leaning late,Model A
+"Model A, tuned shape",overtime_min,5.527,5.008,6.055,equalA,Calibrated: leaning late,Model A
+Model B (K=3),overtime_min,-0.498,-0.806,-0.171,equalA,Calibrated: leaning late,Model A
+Model B (K=4),overtime_min,-0.579,-0.894,-0.257,equalA,Calibrated: leaning late,Model A
+Model C (absolute-error),overtime_min,-0.703,-0.998,-0.394,equalA,Calibrated: leaning late,Model A
+Model C (squared-error),overtime_min,-0.722,-1.05,-0.38,equalA,Calibrated: leaning late,Model A
+"Model C, tuned shape",overtime_min,6.1,5.428,6.801,equalA,Calibrated: leaning late,Model A
+Perfect information,overtime_min,0.023,-0.485,0.542,equalA,Calibrated: leaning late,Model A
+First visit,cost_Balanced,3.591,0.607,6.662,equalA,Staff-informed: early,Model A
+First visit × cancer,cost_Balanced,4.108,-0.589,8.515,equalA,Staff-informed: early,Model A
+"First visit × cancer, tuned shape",cost_Balanced,-12.715,-23.541,-2.001,equalA,Staff-informed: early,Model A
+"Model A, tuned shape",cost_Balanced,-12.363,-23.782,-0.948,equalA,Staff-informed: early,Model A
+Model B (K=3),cost_Balanced,-2.017,-6.642,2.639,equalA,Staff-informed: early,Model A
+Model B (K=4),cost_Balanced,2.928,-2.815,8.319,equalA,Staff-informed: early,Model A
+Model C (absolute-error),cost_Balanced,-0.058,-4.609,4.521,equalA,Staff-informed: early,Model A
+Model C (squared-error),cost_Balanced,0.862,-4.304,5.939,equalA,Staff-informed: early,Model A
+"Model C, tuned shape",cost_Balanced,-8.276,-20.917,4.328,equalA,Staff-informed: early,Model A
+Perfect information,cost_Balanced,-67.079,-77.864,-56.974,equalA,Staff-informed: early,Model A
+First visit,mean_wait,0.324,0.166,0.489,equalA,Staff-informed: early,Model A
+First visit × cancer,mean_wait,0.35,0.085,0.604,equalA,Staff-informed: early,Model A
+"First visit × cancer, tuned shape",mean_wait,-2.753,-3.132,-2.389,equalA,Staff-informed: early,Model A
+"Model A, tuned shape",mean_wait,-2.972,-3.306,-2.644,equalA,Staff-informed: early,Model A
+Model B (K=3),mean_wait,0.043,-0.219,0.294,equalA,Staff-informed: early,Model A
+Model B (K=4),mean_wait,0.269,-0.037,0.554,equalA,Staff-informed: early,Model A
+Model C (absolute-error),mean_wait,0.181,-0.064,0.431,equalA,Staff-informed: early,Model A
+Model C (squared-error),mean_wait,0.22,-0.053,0.494,equalA,Staff-informed: early,Model A
+"Model C, tuned shape",mean_wait,-3.061,-3.464,-2.666,equalA,Staff-informed: early,Model A
+Perfect information,mean_wait,-3.107,-3.686,-2.546,equalA,Staff-informed: early,Model A
+First visit,idle_min,-0.265,-0.386,-0.143,equalA,Staff-informed: early,Model A
+First visit × cancer,idle_min,-0.29,-0.472,-0.11,equalA,Staff-informed: early,Model A
+"First visit × cancer, tuned shape",idle_min,4.144,3.541,4.728,equalA,Staff-informed: early,Model A
+"Model A, tuned shape",idle_min,4.605,3.986,5.243,equalA,Staff-informed: early,Model A
+Model B (K=3),idle_min,-0.286,-0.503,-0.06,equalA,Staff-informed: early,Model A
+Model B (K=4),idle_min,-0.216,-0.429,-0.004,equalA,Staff-informed: early,Model A
+Model C (absolute-error),idle_min,-0.35,-0.583,-0.118,equalA,Staff-informed: early,Model A
+Model C (squared-error),idle_min,-0.318,-0.565,-0.069,equalA,Staff-informed: early,Model A
+"Model C, tuned shape",idle_min,5.276,4.572,6.002,equalA,Staff-informed: early,Model A
+Perfect information,idle_min,-0.831,-1.183,-0.498,equalA,Staff-informed: early,Model A
+First visit,overtime_min,-0.223,-0.333,-0.116,equalA,Staff-informed: early,Model A
+First visit × cancer,overtime_min,-0.273,-0.435,-0.118,equalA,Staff-informed: early,Model A
+"First visit × cancer, tuned shape",overtime_min,2.876,2.309,3.445,equalA,Staff-informed: early,Model A
+"Model A, tuned shape",overtime_min,3.338,2.705,3.98,equalA,Staff-informed: early,Model A
+Model B (K=3),overtime_min,-0.267,-0.463,-0.058,equalA,Staff-informed: early,Model A
+Model B (K=4),overtime_min,-0.189,-0.36,-0.016,equalA,Staff-informed: early,Model A
+Model C (absolute-error),overtime_min,-0.292,-0.485,-0.09,equalA,Staff-informed: early,Model A
+Model C (squared-error),overtime_min,-0.275,-0.474,-0.064,equalA,Staff-informed: early,Model A
+"Model C, tuned shape",overtime_min,3.719,3.028,4.424,equalA,Staff-informed: early,Model A
+Perfect information,overtime_min,-0.531,-0.81,-0.273,equalA,Staff-informed: early,Model A
+First visit,cost_Balanced,-5.292,-8.096,-2.556,equalA,On time,Model A
+First visit × cancer,cost_Balanced,-7.397,-11.54,-3.453,equalA,On time,Model A
+"First visit × cancer, tuned shape",cost_Balanced,-9.145,-20.268,1.125,equalA,On time,Model A
+"Model A, tuned shape",cost_Balanced,-2.305,-12.92,8.391,equalA,On time,Model A
+Model B (K=3),cost_Balanced,-9.869,-13.846,-5.741,equalA,On time,Model A
+Model B (K=4),cost_Balanced,-8.107,-13.103,-3.594,equalA,On time,Model A
+Model C (absolute-error),cost_Balanced,-12.278,-16.401,-8.105,equalA,On time,Model A
+Model C (squared-error),cost_Balanced,-11.999,-16.498,-7.564,equalA,On time,Model A
+"Model C, tuned shape",cost_Balanced,-3.324,-16.165,8.707,equalA,On time,Model A
+Perfect information,cost_Balanced,-71.549,-79.928,-63.799,equalA,On time,Model A
+First visit,mean_wait,0.033,-0.097,0.169,equalA,On time,Model A
+First visit × cancer,mean_wait,-0.038,-0.258,0.177,equalA,On time,Model A
+"First visit × cancer, tuned shape",mean_wait,-3.27,-3.625,-2.947,equalA,On time,Model A
+"Model A, tuned shape",mean_wait,-3.257,-3.569,-2.954,equalA,On time,Model A
+Model B (K=3),mean_wait,-0.219,-0.425,-0.011,equalA,On time,Model A
+Model B (K=4),mean_wait,-0.112,-0.369,0.116,equalA,On time,Model A
+Model C (absolute-error),mean_wait,-0.238,-0.444,-0.048,equalA,On time,Model A
+Model C (squared-error),mean_wait,-0.225,-0.443,-0.007,equalA,On time,Model A
+"Model C, tuned shape",mean_wait,-3.655,-4.038,-3.289,equalA,On time,Model A
+Perfect information,mean_wait,-3.156,-3.598,-2.746,equalA,On time,Model A
+First visit,idle_min,-0.622,-0.802,-0.441,equalA,On time,Model A
+First visit × cancer,idle_min,-0.726,-1.024,-0.435,equalA,On time,Model A
+"First visit × cancer, tuned shape",idle_min,5.533,4.908,6.151,equalA,On time,Model A
+"Model A, tuned shape",idle_min,6.231,5.641,6.843,equalA,On time,Model A
+Model B (K=3),idle_min,-0.559,-0.89,-0.213,equalA,On time,Model A
+Model B (K=4),idle_min,-0.658,-0.988,-0.312,equalA,On time,Model A
+Model C (absolute-error),idle_min,-0.847,-1.167,-0.511,equalA,On time,Model A
+Model C (squared-error),idle_min,-0.836,-1.179,-0.479,equalA,On time,Model A
+"Model C, tuned shape",idle_min,6.903,6.13,7.684,equalA,On time,Model A
+Perfect information,idle_min,-1.373,-1.929,-0.823,equalA,On time,Model A
+First visit,overtime_min,-0.517,-0.676,-0.36,equalA,On time,Model A
+First visit × cancer,overtime_min,-0.626,-0.888,-0.368,equalA,On time,Model A
+"First visit × cancer, tuned shape",overtime_min,4.255,3.597,4.902,equalA,On time,Model A
+"Model A, tuned shape",overtime_min,4.896,4.207,5.568,equalA,On time,Model A
+Model B (K=3),overtime_min,-0.524,-0.813,-0.22,equalA,On time,Model A
+Model B (K=4),overtime_min,-0.515,-0.801,-0.238,equalA,On time,Model A
+Model C (absolute-error),overtime_min,-0.668,-0.958,-0.368,equalA,On time,Model A
+Model C (squared-error),overtime_min,-0.668,-0.985,-0.344,equalA,On time,Model A
+"Model C, tuned shape",overtime_min,5.405,4.609,6.221,equalA,On time,Model A
+Perfect information,overtime_min,-0.934,-1.38,-0.491,equalA,On time,Model A
+First visit,cost_Balanced,-4.791,-6.573,-3.053,equalA,On time but very variable,Model A
+First visit × cancer,cost_Balanced,-5.787,-8.263,-3.205,equalA,On time but very variable,Model A
+"First visit × cancer, tuned shape",cost_Balanced,9.24,2.463,15.546,equalA,On time but very variable,Model A
+"Model A, tuned shape",cost_Balanced,13.766,7.379,19.952,equalA,On time but very variable,Model A
+Model B (K=3),cost_Balanced,-5.659,-8.597,-2.725,equalA,On time but very variable,Model A
+Model B (K=4),cost_Balanced,-5.383,-8.171,-2.436,equalA,On time but very variable,Model A
+Model C (absolute-error),cost_Balanced,-7.569,-10.245,-4.822,equalA,On time but very variable,Model A
+Model C (squared-error),cost_Balanced,-7.601,-10.514,-4.658,equalA,On time but very variable,Model A
+"Model C, tuned shape",cost_Balanced,14.574,6.408,22.355,equalA,On time but very variable,Model A
+Perfect information,cost_Balanced,-23.657,-27.953,-19.386,equalA,On time but very variable,Model A
+First visit,mean_wait,0.035,-0.05,0.128,equalA,On time but very variable,Model A
+First visit × cancer,mean_wait,-0.001,-0.144,0.142,equalA,On time but very variable,Model A
+"First visit × cancer, tuned shape",mean_wait,-2.428,-2.671,-2.201,equalA,On time but very variable,Model A
+"Model A, tuned shape",mean_wait,-2.439,-2.636,-2.244,equalA,On time but very variable,Model A
+Model B (K=3),mean_wait,-0.107,-0.256,0.041,equalA,On time but very variable,Model A
+Model B (K=4),mean_wait,-0.056,-0.217,0.102,equalA,On time but very variable,Model A
+Model C (absolute-error),mean_wait,-0.11,-0.246,0.028,equalA,On time but very variable,Model A
+Model C (squared-error),mean_wait,-0.105,-0.259,0.05,equalA,On time but very variable,Model A
+"Model C, tuned shape",mean_wait,-2.764,-3.026,-2.515,equalA,On time but very variable,Model A
+Perfect information,mean_wait,-1.427,-1.696,-1.182,equalA,On time but very variable,Model A
+First visit,idle_min,-0.575,-0.746,-0.401,equalA,On time but very variable,Model A
+First visit × cancer,idle_min,-0.586,-0.871,-0.316,equalA,On time but very variable,Model A
+"First visit × cancer, tuned shape",idle_min,5.866,5.452,6.268,equalA,On time but very variable,Model A
+"Model A, tuned shape",idle_min,6.343,5.98,6.699,equalA,On time but very variable,Model A
+Model B (K=3),idle_min,-0.337,-0.657,-0.008,equalA,On time but very variable,Model A
+Model B (K=4),idle_min,-0.451,-0.774,-0.125,equalA,On time but very variable,Model A
+Model C (absolute-error),idle_min,-0.575,-0.868,-0.265,equalA,On time but very variable,Model A
+Model C (squared-error),idle_min,-0.583,-0.905,-0.245,equalA,On time but very variable,Model A
+"Model C, tuned shape",idle_min,7.071,6.568,7.586,equalA,On time but very variable,Model A
+Perfect information,idle_min,0.341,-0.172,0.876,equalA,On time but very variable,Model A
+First visit,overtime_min,-0.484,-0.64,-0.328,equalA,On time but very variable,Model A
+First visit × cancer,overtime_min,-0.542,-0.797,-0.3,equalA,On time but very variable,Model A
+"First visit × cancer, tuned shape",overtime_min,4.768,4.27,5.251,equalA,On time but very variable,Model A
+"Model A, tuned shape",overtime_min,5.214,4.733,5.694,equalA,On time but very variable,Model A
+Model B (K=3),overtime_min,-0.332,-0.616,-0.038,equalA,On time but very variable,Model A
+Model B (K=4),overtime_min,-0.373,-0.657,-0.084,equalA,On time but very variable,Model A
+Model C (absolute-error),overtime_min,-0.484,-0.748,-0.209,equalA,On time but very variable,Model A
+Model C (squared-error),overtime_min,-0.492,-0.777,-0.188,equalA,On time but very variable,Model A
+"Model C, tuned shape",overtime_min,5.82,5.22,6.442,equalA,On time but very variable,Model A
+Perfect information,overtime_min,0.253,-0.183,0.708,equalA,On time but very variable,Model A
+Model A,cost_Balanced,66.394,47.83,85.343,equal240,Calibrated: leaning late,"same strategy, paper design"
+Model A,cost_Balanced,0.0,-0.0,0.0,equalA,Calibrated: leaning late,"same strategy, paper design"
+Model A,mean_wait,-1.099,-2.323,0.128,equal240,Calibrated: leaning late,"same strategy, paper design"
+Model A,mean_wait,0.0,0.0,0.0,equalA,Calibrated: leaning late,"same strategy, paper design"
+Model A,idle_min,8.731,4.889,12.769,equal240,Calibrated: leaning late,"same strategy, paper design"
+Model A,idle_min,-0.0,-0.0,-0.0,equalA,Calibrated: leaning late,"same strategy, paper design"
+Model A,overtime_min,2.624,0.005,5.172,equal240,Calibrated: leaning late,"same strategy, paper design"
+Model A,overtime_min,-0.0,-0.0,-0.0,equalA,Calibrated: leaning late,"same strategy, paper design"
+Model A,cost_Balanced,39.912,11.933,69.345,equal240,Staff-informed: early,"same strategy, paper design"
+Model A,cost_Balanced,-0.0,-0.0,0.0,equalA,Staff-informed: early,"same strategy, paper design"
+Model A,mean_wait,-1.277,-2.967,0.419,equal240,Staff-informed: early,"same strategy, paper design"
+Model A,mean_wait,0.0,-0.0,0.0,equalA,Staff-informed: early,"same strategy, paper design"
+Model A,idle_min,7.182,4.286,10.522,equal240,Staff-informed: early,"same strategy, paper design"
+Model A,idle_min,-0.0,-0.0,-0.0,equalA,Staff-informed: early,"same strategy, paper design"
+Model A,overtime_min,-2.336,-3.466,-1.298,equal240,Staff-informed: early,"same strategy, paper design"
+Model A,overtime_min,-0.0,-0.0,-0.0,equalA,Staff-informed: early,"same strategy, paper design"
+Model A,cost_Balanced,45.807,24.499,67.379,equal240,On time,"same strategy, paper design"
+Model A,cost_Balanced,-0.0,-0.0,0.0,equalA,On time,"same strategy, paper design"
+Model A,mean_wait,-1.315,-2.81,0.207,equal240,On time,"same strategy, paper design"
+Model A,mean_wait,0.0,-0.0,0.0,equalA,On time,"same strategy, paper design"
+Model A,idle_min,8.498,4.983,12.382,equal240,On time,"same strategy, paper design"
+Model A,idle_min,-0.0,-0.0,-0.0,equalA,On time,"same strategy, paper design"
+Model A,overtime_min,-1.57,-3.351,0.08,equal240,On time,"same strategy, paper design"
+Model A,overtime_min,-0.0,-0.0,-0.0,equalA,On time,"same strategy, paper design"
+Model A,cost_Balanced,61.247,41.465,81.438,equal240,On time but very variable,"same strategy, paper design"
+Model A,cost_Balanced,-0.0,-0.0,-0.0,equalA,On time but very variable,"same strategy, paper design"
+Model A,mean_wait,-0.714,-1.816,0.419,equal240,On time but very variable,"same strategy, paper design"
+Model A,mean_wait,0.0,0.0,0.0,equalA,On time but very variable,"same strategy, paper design"
+Model A,idle_min,8.82,4.776,12.957,equal240,On time but very variable,"same strategy, paper design"
+Model A,idle_min,-0.0,-0.0,-0.0,equalA,On time but very variable,"same strategy, paper design"
+Model A,overtime_min,0.912,-1.714,3.43,equal240,On time but very variable,"same strategy, paper design"
+Model A,overtime_min,-0.0,-0.0,-0.0,equalA,On time but very variable,"same strategy, paper design"
+First visit,cost_Balanced,65.188,46.53,84.67,equal240,Calibrated: leaning late,"same strategy, paper design"
+First visit,cost_Balanced,-0.601,-4.316,3.054,equalA,Calibrated: leaning late,"same strategy, paper design"
+First visit,mean_wait,-0.678,-1.936,0.578,equal240,Calibrated: leaning late,"same strategy, paper design"
+First visit,mean_wait,0.408,0.195,0.607,equalA,Calibrated: leaning late,"same strategy, paper design"
+First visit,idle_min,7.823,3.898,11.995,equal240,Calibrated: leaning late,"same strategy, paper design"
+First visit,idle_min,-0.821,-1.439,-0.195,equalA,Calibrated: leaning late,"same strategy, paper design"
+First visit,overtime_min,1.673,-1.013,4.366,equal240,Calibrated: leaning late,"same strategy, paper design"
+First visit,overtime_min,-0.801,-1.403,-0.205,equalA,Calibrated: leaning late,"same strategy, paper design"
+First visit,cost_Balanced,48.425,19.631,77.933,equal240,Staff-informed: early,"same strategy, paper design"
+First visit,cost_Balanced,7.777,2.123,13.377,equalA,Staff-informed: early,"same strategy, paper design"
+First visit,mean_wait,-0.663,-2.392,1.032,equal240,Staff-informed: early,"same strategy, paper design"
+First visit,mean_wait,0.618,0.294,0.899,equalA,Staff-informed: early,"same strategy, paper design"
+First visit,idle_min,6.742,3.815,10.051,equal240,Staff-informed: early,"same strategy, paper design"
+First visit,idle_min,-0.342,-0.81,0.115,equalA,Staff-informed: early,"same strategy, paper design"
+First visit,overtime_min,-2.624,-3.877,-1.471,equal240,Staff-informed: early,"same strategy, paper design"
+First visit,overtime_min,-0.353,-0.767,0.023,equalA,Staff-informed: early,"same strategy, paper design"
+First visit,cost_Balanced,49.544,27.952,71.16,equal240,On time,"same strategy, paper design"
+First visit,cost_Balanced,3.215,-1.099,7.472,equalA,On time,"same strategy, paper design"
+First visit,mean_wait,-0.77,-2.305,0.765,equal240,On time,"same strategy, paper design"
+First visit,mean_wait,0.515,0.251,0.757,equalA,On time,"same strategy, paper design"
+First visit,idle_min,7.797,4.215,11.705,equal240,On time,"same strategy, paper design"
+First visit,idle_min,-0.641,-1.215,-0.068,equalA,On time,"same strategy, paper design"
+First visit,overtime_min,-2.267,-4.153,-0.514,equal240,On time,"same strategy, paper design"
+First visit,overtime_min,-0.589,-1.11,-0.091,equalA,On time,"same strategy, paper design"
+First visit,cost_Balanced,60.02,40.105,80.587,equal240,On time but very variable,"same strategy, paper design"
+First visit,cost_Balanced,-1.664,-6.079,2.54,equalA,On time but very variable,"same strategy, paper design"
+First visit,mean_wait,-0.3,-1.433,0.837,equal240,On time but very variable,"same strategy, paper design"
+First visit,mean_wait,0.391,0.198,0.573,equalA,On time but very variable,"same strategy, paper design"
+First visit,idle_min,7.903,3.833,12.172,equal240,On time but very variable,"same strategy, paper design"
+First visit,idle_min,-0.888,-1.532,-0.226,equalA,On time but very variable,"same strategy, paper design"
+First visit,overtime_min,-0.018,-2.721,2.565,equal240,On time but very variable,"same strategy, paper design"
+First visit,overtime_min,-0.845,-1.459,-0.24,equalA,On time but very variable,"same strategy, paper design"
+First visit × cancer,cost_Balanced,59.244,39.682,79.407,equal240,Calibrated: leaning late,"same strategy, paper design"
+First visit × cancer,cost_Balanced,-7.659,-13.332,-2.182,equalA,Calibrated: leaning late,"same strategy, paper design"
+First visit × cancer,mean_wait,-0.128,-1.416,1.125,equal240,Calibrated: leaning late,"same strategy, paper design"
+First visit × cancer,mean_wait,0.899,0.6,1.214,equalA,Calibrated: leaning late,"same strategy, paper design"
+First visit × cancer,idle_min,6.185,2.088,10.523,equal240,Calibrated: leaning late,"same strategy, paper design"
+First visit × cancer,idle_min,-2.452,-3.417,-1.501,equalA,Calibrated: leaning late,"same strategy, paper design"
+First visit × cancer,overtime_min,0.156,-2.71,2.94,equal240,Calibrated: leaning late,"same strategy, paper design"
+First visit × cancer,overtime_min,-2.331,-3.272,-1.41,equalA,Calibrated: leaning late,"same strategy, paper design"
+First visit × cancer,cost_Balanced,54.229,25.334,84.52,equal240,Staff-informed: early,"same strategy, paper design"
+First visit × cancer,cost_Balanced,11.487,3.508,19.311,equalA,Staff-informed: early,"same strategy, paper design"
+First visit × cancer,mean_wait,0.155,-1.598,1.88,equal240,Staff-informed: early,"same strategy, paper design"
+First visit × cancer,mean_wait,1.345,0.898,1.824,equalA,Staff-informed: early,"same strategy, paper design"
+First visit × cancer,idle_min,5.812,2.695,9.357,equal240,Staff-informed: early,"same strategy, paper design"
+First visit × cancer,idle_min,-1.333,-2.037,-0.618,equalA,Staff-informed: early,"same strategy, paper design"
+First visit × cancer,overtime_min,-3.454,-4.86,-2.153,equal240,Staff-informed: early,"same strategy, paper design"
+First visit × cancer,overtime_min,-1.216,-1.859,-0.601,equalA,Staff-informed: early,"same strategy, paper design"
+First visit × cancer,cost_Balanced,48.332,25.67,71.065,equal240,On time,"same strategy, paper design"
+First visit × cancer,cost_Balanced,0.098,-6.223,6.437,equalA,On time,"same strategy, paper design"
+First visit × cancer,mean_wait,-0.07,-1.632,1.453,equal240,On time,"same strategy, paper design"
+First visit × cancer,mean_wait,1.121,0.743,1.529,equalA,On time,"same strategy, paper design"
+First visit × cancer,idle_min,6.388,2.651,10.5,equal240,On time,"same strategy, paper design"
+First visit × cancer,idle_min,-2.082,-2.964,-1.189,equalA,On time,"same strategy, paper design"
+First visit × cancer,overtime_min,-3.598,-5.629,-1.684,equal240,On time,"same strategy, paper design"
+First visit × cancer,overtime_min,-1.924,-2.753,-1.125,equalA,On time,"same strategy, paper design"
+First visit × cancer,cost_Balanced,52.099,31.104,73.708,equal240,On time but very variable,"same strategy, paper design"
+First visit × cancer,cost_Balanced,-10.083,-16.485,-3.669,equalA,On time but very variable,"same strategy, paper design"
+First visit × cancer,mean_wait,0.146,-1.005,1.275,equal240,On time but very variable,"same strategy, paper design"
+First visit × cancer,mean_wait,0.808,0.535,1.106,equalA,On time but very variable,"same strategy, paper design"
+First visit × cancer,idle_min,6.208,1.977,10.661,equal240,On time but very variable,"same strategy, paper design"
+First visit × cancer,idle_min,-2.552,-3.542,-1.57,equalA,On time but very variable,"same strategy, paper design"
+First visit × cancer,overtime_min,-1.516,-4.393,1.235,equal240,On time but very variable,"same strategy, paper design"
+First visit × cancer,overtime_min,-2.345,-3.284,-1.417,equalA,On time but very variable,"same strategy, paper design"
+Model B (K=3),cost_Balanced,46.485,26.793,66.685,equal240,Calibrated: leaning late,"same strategy, paper design"
+Model B (K=3),cost_Balanced,-20.724,-28.874,-12.855,equalA,Calibrated: leaning late,"same strategy, paper design"
+Model B (K=3),mean_wait,1.799,0.714,2.905,equal240,Calibrated: leaning late,"same strategy, paper design"
+Model B (K=3),mean_wait,2.846,2.435,3.293,equalA,Calibrated: leaning late,"same strategy, paper design"
+Model B (K=3),idle_min,1.031,-2.56,4.893,equal240,Calibrated: leaning late,"same strategy, paper design"
+Model B (K=3),idle_min,-7.619,-8.775,-6.412,equalA,Calibrated: leaning late,"same strategy, paper design"
+Model B (K=3),overtime_min,-3.312,-5.982,-0.709,equal240,Calibrated: leaning late,"same strategy, paper design"
+Model B (K=3),overtime_min,-5.92,-7.022,-4.795,equalA,Calibrated: leaning late,"same strategy, paper design"
+Model B (K=3),cost_Balanced,82.663,54.646,111.1,equal240,Staff-informed: early,"same strategy, paper design"
+Model B (K=3),cost_Balanced,39.05,27.28,50.797,equalA,Staff-informed: early,"same strategy, paper design"
+Model B (K=3),mean_wait,3.043,1.584,4.529,equal240,Staff-informed: early,"same strategy, paper design"
+Model B (K=3),mean_wait,4.196,3.561,4.854,equalA,Staff-informed: early,"same strategy, paper design"
+Model B (K=3),idle_min,3.302,0.377,6.493,equal240,Staff-informed: early,"same strategy, paper design"
+Model B (K=3),idle_min,-3.884,-4.846,-2.948,equalA,Staff-informed: early,"same strategy, paper design"
+Model B (K=3),overtime_min,-4.235,-5.502,-3.1,equal240,Staff-informed: early,"same strategy, paper design"
+Model B (K=3),overtime_min,-2.026,-2.817,-1.248,equalA,Staff-informed: early,"same strategy, paper design"
+Model B (K=3),cost_Balanced,54.788,31.483,76.949,equal240,On time,"same strategy, paper design"
+Model B (K=3),cost_Balanced,6.788,-2.466,16.228,equalA,On time,"same strategy, paper design"
+Model B (K=3),mean_wait,2.312,0.994,3.636,equal240,On time,"same strategy, paper design"
+Model B (K=3),mean_wait,3.529,2.997,4.078,equalA,On time,"same strategy, paper design"
+Model B (K=3),idle_min,2.127,-1.218,5.786,equal240,On time,"same strategy, paper design"
+Model B (K=3),idle_min,-6.322,-7.448,-5.192,equalA,On time,"same strategy, paper design"
+Model B (K=3),overtime_min,-5.47,-7.403,-3.617,equal240,On time,"same strategy, paper design"
+Model B (K=3),overtime_min,-3.887,-4.862,-2.912,equalA,On time,"same strategy, paper design"
+Model B (K=3),cost_Balanced,32.128,11.378,52.17,equal240,On time but very variable,"same strategy, paper design"
+Model B (K=3),cost_Balanced,-29.956,-39.031,-21.069,equalA,On time but very variable,"same strategy, paper design"
+Model B (K=3),mean_wait,1.784,0.802,2.791,equal240,On time but very variable,"same strategy, paper design"
+Model B (K=3),mean_wait,2.464,2.063,2.889,equalA,On time but very variable,"same strategy, paper design"
+Model B (K=3),idle_min,0.54,-3.192,4.484,equal240,On time but very variable,"same strategy, paper design"
+Model B (K=3),idle_min,-8.216,-9.45,-6.942,equalA,On time but very variable,"same strategy, paper design"
+Model B (K=3),overtime_min,-4.947,-7.675,-2.411,equal240,On time but very variable,"same strategy, paper design"
+Model B (K=3),overtime_min,-5.859,-6.956,-4.739,equalA,On time but very variable,"same strategy, paper design"
+Model B (K=4),cost_Balanced,44.056,24.3,63.908,equal240,Calibrated: leaning late,"same strategy, paper design"
+Model B (K=4),cost_Balanced,-21.13,-32.309,-10.647,equalA,Calibrated: leaning late,"same strategy, paper design"
+Model B (K=4),mean_wait,1.926,0.996,2.855,equal240,Calibrated: leaning late,"same strategy, paper design"
+Model B (K=4),mean_wait,3.008,2.477,3.566,equalA,Calibrated: leaning late,"same strategy, paper design"
+Model B (K=4),idle_min,0.789,-2.51,4.491,equal240,Calibrated: leaning late,"same strategy, paper design"
+Model B (K=4),idle_min,-7.802,-9.372,-6.182,equalA,Calibrated: leaning late,"same strategy, paper design"
+Model B (K=4),overtime_min,-3.324,-5.624,-1.004,equal240,Calibrated: leaning late,"same strategy, paper design"
+Model B (K=4),overtime_min,-5.741,-7.262,-4.251,equalA,Calibrated: leaning late,"same strategy, paper design"
+Model B (K=4),cost_Balanced,86.021,59.703,111.549,equal240,Staff-informed: early,"same strategy, paper design"
+Model B (K=4),cost_Balanced,45.913,31.869,60.078,equalA,Staff-informed: early,"same strategy, paper design"
+Model B (K=4),mean_wait,3.247,1.995,4.5,equal240,Staff-informed: early,"same strategy, paper design"
+Model B (K=4),mean_wait,4.542,3.745,5.367,equalA,Staff-informed: early,"same strategy, paper design"
+Model B (K=4),idle_min,3.34,0.639,6.385,equal240,Staff-informed: early,"same strategy, paper design"
+Model B (K=4),idle_min,-3.717,-4.971,-2.466,equalA,Staff-informed: early,"same strategy, paper design"
+Model B (K=4),overtime_min,-3.5,-4.497,-2.548,equal240,Staff-informed: early,"same strategy, paper design"
+Model B (K=4),overtime_min,-1.194,-2.2,-0.222,equalA,Staff-informed: early,"same strategy, paper design"
+Model B (K=4),cost_Balanced,54.658,32.678,76.207,equal240,On time,"same strategy, paper design"
+Model B (K=4),cost_Balanced,9.837,-2.961,21.897,equalA,On time,"same strategy, paper design"
+Model B (K=4),mean_wait,2.472,1.348,3.609,equal240,On time,"same strategy, paper design"
+Model B (K=4),mean_wait,3.784,3.109,4.471,equalA,On time,"same strategy, paper design"
+Model B (K=4),idle_min,1.968,-1.187,5.449,equal240,On time,"same strategy, paper design"
+Model B (K=4),idle_min,-6.406,-7.898,-4.894,equalA,On time,"same strategy, paper design"
+Model B (K=4),overtime_min,-5.115,-6.712,-3.578,equal240,On time,"same strategy, paper design"
+Model B (K=4),overtime_min,-3.332,-4.661,-2.015,equalA,On time,"same strategy, paper design"
+Model B (K=4),cost_Balanced,30.707,10.561,51.071,equal240,On time but very variable,"same strategy, paper design"
+Model B (K=4),cost_Balanced,-29.239,-41.541,-17.086,equalA,On time but very variable,"same strategy, paper design"
+Model B (K=4),mean_wait,1.901,1.063,2.754,equal240,On time but very variable,"same strategy, paper design"
+Model B (K=4),mean_wait,2.639,2.149,3.166,equalA,On time but very variable,"same strategy, paper design"
+Model B (K=4),idle_min,0.289,-3.127,4.039,equal240,On time but very variable,"same strategy, paper design"
+Model B (K=4),idle_min,-8.412,-10.071,-6.708,equalA,On time but very variable,"same strategy, paper design"
+Model B (K=4),overtime_min,-4.819,-7.039,-2.597,equal240,On time but very variable,"same strategy, paper design"
+Model B (K=4),overtime_min,-5.573,-7.109,-4.041,equalA,On time but very variable,"same strategy, paper design"
+Model C (absolute-error),cost_Balanced,40.325,21.66,59.76,equal240,Calibrated: leaning late,"same strategy, paper design"
+Model C (absolute-error),cost_Balanced,-26.054,-36.449,-16.138,equalA,Calibrated: leaning late,"same strategy, paper design"
+Model C (absolute-error),mean_wait,2.508,1.576,3.477,equal240,Calibrated: leaning late,"same strategy, paper design"
+Model C (absolute-error),mean_wait,3.581,3.022,4.167,equalA,Calibrated: leaning late,"same strategy, paper design"
+Model C (absolute-error),idle_min,-0.97,-4.054,2.57,equal240,Calibrated: leaning late,"same strategy, paper design"
+Model C (absolute-error),idle_min,-9.649,-11.25,-8.01,equalA,Calibrated: leaning late,"same strategy, paper design"
+Model C (absolute-error),overtime_min,-4.34,-6.587,-2.119,equal240,Calibrated: leaning late,"same strategy, paper design"
+Model C (absolute-error),overtime_min,-6.85,-8.272,-5.432,equalA,Calibrated: leaning late,"same strategy, paper design"
+Model C (absolute-error),cost_Balanced,94.682,66.623,122.293,equal240,Staff-informed: early,"same strategy, paper design"
+Model C (absolute-error),cost_Balanced,53.111,39.729,67.065,equalA,Staff-informed: early,"same strategy, paper design"
+Model C (absolute-error),mean_wait,4.066,2.796,5.377,equal240,Staff-informed: early,"same strategy, paper design"
+Model C (absolute-error),mean_wait,5.326,4.479,6.188,equalA,Staff-informed: early,"same strategy, paper design"
+Model C (absolute-error),idle_min,2.401,-0.151,5.342,equal240,Staff-informed: early,"same strategy, paper design"
+Model C (absolute-error),idle_min,-4.711,-5.91,-3.535,equalA,Staff-informed: early,"same strategy, paper design"
+Model C (absolute-error),overtime_min,-3.69,-4.746,-2.704,equal240,Staff-informed: early,"same strategy, paper design"
+Model C (absolute-error),overtime_min,-1.431,-2.307,-0.578,equalA,Staff-informed: early,"same strategy, paper design"
+Model C (absolute-error),cost_Balanced,58.402,36.457,80.665,equal240,On time,"same strategy, paper design"
+Model C (absolute-error),cost_Balanced,12.057,0.379,23.434,equalA,On time,"same strategy, paper design"
+Model C (absolute-error),mean_wait,3.204,2.096,4.351,equal240,On time,"same strategy, paper design"
+Model C (absolute-error),mean_wait,4.486,3.768,5.22,equalA,On time,"same strategy, paper design"
+Model C (absolute-error),idle_min,0.551,-2.39,3.92,equal240,On time,"same strategy, paper design"
+Model C (absolute-error),idle_min,-7.921,-9.386,-6.422,equalA,On time,"same strategy, paper design"
+Model C (absolute-error),overtime_min,-5.493,-7.149,-3.901,equal240,On time,"same strategy, paper design"
+Model C (absolute-error),overtime_min,-3.759,-4.871,-2.608,equalA,On time,"same strategy, paper design"
+Model C (absolute-error),cost_Balanced,24.791,5.348,44.307,equal240,On time but very variable,"same strategy, paper design"
+Model C (absolute-error),cost_Balanced,-36.521,-47.972,-25.25,equalA,On time but very variable,"same strategy, paper design"
+Model C (absolute-error),mean_wait,2.381,1.53,3.262,equal240,On time but very variable,"same strategy, paper design"
+Model C (absolute-error),mean_wait,3.093,2.579,3.646,equalA,On time but very variable,"same strategy, paper design"
+Model C (absolute-error),idle_min,-1.623,-4.815,1.94,equal240,On time but very variable,"same strategy, paper design"
+Model C (absolute-error),idle_min,-10.41,-12.079,-8.681,equalA,On time but very variable,"same strategy, paper design"
+Model C (absolute-error),overtime_min,-5.788,-8.013,-3.558,equal240,On time but very variable,"same strategy, paper design"
+Model C (absolute-error),overtime_min,-6.61,-7.978,-5.233,equalA,On time but very variable,"same strategy, paper design"
+Model C (squared-error),cost_Balanced,42.23,23.466,61.585,equal240,Calibrated: leaning late,"same strategy, paper design"
+Model C (squared-error),cost_Balanced,-23.987,-34.907,-13.244,equalA,Calibrated: leaning late,"same strategy, paper design"
+Model C (squared-error),mean_wait,2.439,1.521,3.413,equal240,Calibrated: leaning late,"same strategy, paper design"
+Model C (squared-error),mean_wait,3.516,2.924,4.154,equalA,Calibrated: leaning late,"same strategy, paper design"
+Model C (squared-error),idle_min,-0.579,-3.599,2.914,equal240,Calibrated: leaning late,"same strategy, paper design"
+Model C (squared-error),idle_min,-9.248,-10.998,-7.464,equalA,Calibrated: leaning late,"same strategy, paper design"
+Model C (squared-error),overtime_min,-3.987,-6.206,-1.705,equal240,Calibrated: leaning late,"same strategy, paper design"
+Model C (squared-error),overtime_min,-6.489,-7.997,-4.893,equalA,Calibrated: leaning late,"same strategy, paper design"
+Model C (squared-error),cost_Balanced,95.831,67.541,123.523,equal240,Staff-informed: early,"same strategy, paper design"
+Model C (squared-error),cost_Balanced,54.603,40.603,68.603,equalA,Staff-informed: early,"same strategy, paper design"
+Model C (squared-error),mean_wait,3.993,2.714,5.286,equal240,Staff-informed: early,"same strategy, paper design"
+Model C (squared-error),mean_wait,5.252,4.363,6.173,equalA,Staff-informed: early,"same strategy, paper design"
+Model C (squared-error),idle_min,2.729,0.158,5.592,equal240,Staff-informed: early,"same strategy, paper design"
+Model C (squared-error),idle_min,-4.342,-5.664,-3.072,equalA,Staff-informed: early,"same strategy, paper design"
+Model C (squared-error),overtime_min,-3.387,-4.408,-2.465,equal240,Staff-informed: early,"same strategy, paper design"
+Model C (squared-error),overtime_min,-1.104,-2.041,-0.193,equalA,Staff-informed: early,"same strategy, paper design"
+Model C (squared-error),cost_Balanced,60.272,37.61,82.614,equal240,On time,"same strategy, paper design"
+Model C (squared-error),cost_Balanced,14.519,2.407,26.27,equalA,On time,"same strategy, paper design"
+Model C (squared-error),mean_wait,3.137,2.028,4.281,equal240,On time,"same strategy, paper design"
+Model C (squared-error),mean_wait,4.427,3.663,5.211,equalA,On time,"same strategy, paper design"
+Model C (squared-error),idle_min,0.942,-1.911,4.213,equal240,On time,"same strategy, paper design"
+Model C (squared-error),idle_min,-7.482,-9.104,-5.835,equalA,On time,"same strategy, paper design"
+Model C (squared-error),overtime_min,-5.139,-6.706,-3.618,equal240,On time,"same strategy, paper design"
+Model C (squared-error),overtime_min,-3.369,-4.659,-2.098,equalA,On time,"same strategy, paper design"
+Model C (squared-error),cost_Balanced,27.378,8.285,46.298,equal240,On time but very variable,"same strategy, paper design"
+Model C (squared-error),cost_Balanced,-33.715,-45.852,-21.432,equalA,On time but very variable,"same strategy, paper design"
+Model C (squared-error),mean_wait,2.341,1.502,3.229,equal240,On time but very variable,"same strategy, paper design"
+Model C (squared-error),mean_wait,3.059,2.507,3.663,equalA,On time but very variable,"same strategy, paper design"
+Model C (squared-error),idle_min,-1.228,-4.329,2.259,equal240,On time but very variable,"same strategy, paper design"
+Model C (squared-error),idle_min,-9.999,-11.817,-8.125,equalA,On time but very variable,"same strategy, paper design"
+Model C (squared-error),overtime_min,-5.438,-7.623,-3.249,equal240,On time but very variable,"same strategy, paper design"
+Model C (squared-error),overtime_min,-6.241,-7.767,-4.685,equalA,On time but very variable,"same strategy, paper design"
+"Model A, tuned shape",cost_Balanced,103.71,81.905,127.044,equal240,Calibrated: leaning late,"same strategy, paper design"
+"Model A, tuned shape",cost_Balanced,31.915,26.7,36.836,equalA,Calibrated: leaning late,"same strategy, paper design"
+"Model A, tuned shape",mean_wait,-2.744,-3.737,-1.78,equal240,Calibrated: leaning late,"same strategy, paper design"
+"Model A, tuned shape",mean_wait,-1.772,-1.876,-1.671,equalA,Calibrated: leaning late,"same strategy, paper design"
+"Model A, tuned shape",idle_min,16.271,12.182,20.582,equal240,Calibrated: leaning late,"same strategy, paper design"
+"Model A, tuned shape",idle_min,6.801,6.4,7.204,equalA,Calibrated: leaning late,"same strategy, paper design"
+"Model A, tuned shape",overtime_min,10.016,7.175,12.81,equal240,Calibrated: leaning late,"same strategy, paper design"
+"Model A, tuned shape",overtime_min,6.064,5.545,6.57,equalA,Calibrated: leaning late,"same strategy, paper design"
+"Model A, tuned shape",cost_Balanced,36.415,12.618,60.117,equal240,Staff-informed: early,"same strategy, paper design"
+"Model A, tuned shape",cost_Balanced,-10.693,-19.273,-2.516,equalA,Staff-informed: early,"same strategy, paper design"
+"Model A, tuned shape",mean_wait,-3.373,-4.797,-1.939,equal240,Staff-informed: early,"same strategy, paper design"
+"Model A, tuned shape",mean_wait,-2.641,-2.86,-2.428,equalA,Staff-informed: early,"same strategy, paper design"
+"Model A, tuned shape",idle_min,12.941,9.685,16.621,equal240,Staff-informed: early,"same strategy, paper design"
+"Model A, tuned shape",idle_min,4.235,3.706,4.786,equalA,Staff-informed: early,"same strategy, paper design"
+"Model A, tuned shape",overtime_min,0.538,-0.792,1.739,equal240,Staff-informed: early,"same strategy, paper design"
+"Model A, tuned shape",overtime_min,3.081,2.52,3.647,equalA,Staff-informed: early,"same strategy, paper design"
+"Model A, tuned shape",cost_Balanced,69.529,49.674,90.534,equal240,On time,"same strategy, paper design"
+"Model A, tuned shape",cost_Balanced,15.214,8.905,21.467,equalA,On time,"same strategy, paper design"
+"Model A, tuned shape",mean_wait,-3.125,-4.379,-1.922,equal240,On time,"same strategy, paper design"
+"Model A, tuned shape",mean_wait,-2.158,-2.308,-2.011,equalA,On time,"same strategy, paper design"
+"Model A, tuned shape",idle_min,15.446,11.644,19.63,equal240,On time,"same strategy, paper design"
+"Model A, tuned shape",idle_min,6.093,5.631,6.551,equalA,On time,"same strategy, paper design"
+"Model A, tuned shape",overtime_min,4.547,2.431,6.546,equal240,On time,"same strategy, paper design"
+"Model A, tuned shape",overtime_min,4.753,4.176,5.302,equalA,On time,"same strategy, paper design"
+"Model A, tuned shape",cost_Balanced,103.053,80.091,126.869,equal240,On time but very variable,"same strategy, paper design"
+"Model A, tuned shape",cost_Balanced,36.635,31.27,41.747,equalA,On time but very variable,"same strategy, paper design"
+"Model A, tuned shape",mean_wait,-2.27,-3.206,-1.374,equal240,On time but very variable,"same strategy, paper design"
+"Model A, tuned shape",mean_wait,-1.589,-1.708,-1.477,equalA,On time but very variable,"same strategy, paper design"
+"Model A, tuned shape",idle_min,16.678,12.481,21.046,equal240,On time but very variable,"same strategy, paper design"
+"Model A, tuned shape",idle_min,7.103,6.698,7.5,equalA,On time but very variable,"same strategy, paper design"
+"Model A, tuned shape",overtime_min,8.287,5.539,10.939,equal240,On time but very variable,"same strategy, paper design"
+"Model A, tuned shape",overtime_min,5.995,5.452,6.514,equalA,On time but very variable,"same strategy, paper design"
+"First visit × cancer, tuned shape",cost_Balanced,93.924,70.946,118.653,equal240,Calibrated: leaning late,"same strategy, paper design"
+"First visit × cancer, tuned shape",cost_Balanced,21.961,14.907,28.944,equalA,Calibrated: leaning late,"same strategy, paper design"
+"First visit × cancer, tuned shape",mean_wait,-1.915,-2.886,-0.927,equal240,Calibrated: leaning late,"same strategy, paper design"
+"First visit × cancer, tuned shape",mean_wait,-0.975,-1.22,-0.733,equalA,Calibrated: leaning late,"same strategy, paper design"
+"First visit × cancer, tuned shape",idle_min,13.722,9.329,18.279,equal240,Calibrated: leaning late,"same strategy, paper design"
+"First visit × cancer, tuned shape",idle_min,4.315,3.286,5.352,equalA,Calibrated: leaning late,"same strategy, paper design"
+"First visit × cancer, tuned shape",overtime_min,7.58,4.431,10.569,equal240,Calibrated: leaning late,"same strategy, paper design"
+"First visit × cancer, tuned shape",overtime_min,3.712,2.709,4.738,equalA,Calibrated: leaning late,"same strategy, paper design"
+"First visit × cancer, tuned shape",cost_Balanced,46.013,21.071,70.94,equal240,Staff-informed: early,"same strategy, paper design"
+"First visit × cancer, tuned shape",cost_Balanced,-4.088,-12.703,4.288,equalA,Staff-informed: early,"same strategy, paper design"
+"First visit × cancer, tuned shape",mean_wait,-2.111,-3.565,-0.659,equal240,Staff-informed: early,"same strategy, paper design"
+"First visit × cancer, tuned shape",mean_wait,-1.48,-1.89,-1.083,equalA,Staff-informed: early,"same strategy, paper design"
+"First visit × cancer, tuned shape",idle_min,11.447,8.031,15.285,equal240,Staff-informed: early,"same strategy, paper design"
+"First visit × cancer, tuned shape",idle_min,2.738,1.898,3.609,equalA,Staff-informed: early,"same strategy, paper design"
+"First visit × cancer, tuned shape",overtime_min,-0.71,-2.194,0.655,equal240,Staff-informed: early,"same strategy, paper design"
+"First visit × cancer, tuned shape",overtime_min,1.788,1.043,2.53,equalA,Staff-informed: early,"same strategy, paper design"
+"First visit × cancer, tuned shape",cost_Balanced,67.449,46.364,89.308,equal240,On time,"same strategy, paper design"
+"First visit × cancer, tuned shape",cost_Balanced,10.705,3.595,17.564,equalA,On time,"same strategy, paper design"
+"First visit × cancer, tuned shape",mean_wait,-2.072,-3.293,-0.874,equal240,On time,"same strategy, paper design"
+"First visit × cancer, tuned shape",mean_wait,-1.21,-1.524,-0.898,equalA,On time,"same strategy, paper design"
+"First visit × cancer, tuned shape",idle_min,13.228,9.162,17.662,equal240,On time,"same strategy, paper design"
+"First visit × cancer, tuned shape",idle_min,3.851,2.878,4.853,equalA,On time,"same strategy, paper design"
+"First visit × cancer, tuned shape",overtime_min,2.496,0.184,4.719,equal240,On time,"same strategy, paper design"
+"First visit × cancer, tuned shape",overtime_min,2.749,1.854,3.676,equalA,On time,"same strategy, paper design"
+"First visit × cancer, tuned shape",cost_Balanced,91.813,67.997,117.204,equal240,On time but very variable,"same strategy, paper design"
+"First visit × cancer, tuned shape",cost_Balanced,25.172,17.269,32.966,equalA,On time but very variable,"same strategy, paper design"
+"First visit × cancer, tuned shape",mean_wait,-1.484,-2.391,-0.589,equal240,On time but very variable,"same strategy, paper design"
+"First visit × cancer, tuned shape",mean_wait,-0.842,-1.066,-0.626,equalA,On time but very variable,"same strategy, paper design"
+"First visit × cancer, tuned shape",idle_min,14.021,9.559,18.631,equal240,On time but very variable,"same strategy, paper design"
+"First visit × cancer, tuned shape",idle_min,4.524,3.476,5.604,equalA,On time but very variable,"same strategy, paper design"
+"First visit × cancer, tuned shape",overtime_min,5.836,2.84,8.802,equal240,On time but very variable,"same strategy, paper design"
+"First visit × cancer, tuned shape",overtime_min,3.646,2.631,4.69,equalA,On time but very variable,"same strategy, paper design"
+"Model C, tuned shape",cost_Balanced,110.525,91.428,130.97,equal240,Calibrated: leaning late,"same strategy, paper design"
+"Model C, tuned shape",cost_Balanced,38.066,24.858,51.274,equalA,Calibrated: leaning late,"same strategy, paper design"
+"Model C, tuned shape",mean_wait,-1.378,-1.996,-0.707,equal240,Calibrated: leaning late,"same strategy, paper design"
+"Model C, tuned shape",mean_wait,-0.414,-0.915,0.107,equalA,Calibrated: leaning late,"same strategy, paper design"
+"Model C, tuned shape",idle_min,14.391,11.179,17.862,equal240,Calibrated: leaning late,"same strategy, paper design"
+"Model C, tuned shape",idle_min,4.834,2.628,7.012,equalA,Calibrated: leaning late,"same strategy, paper design"
+"Model C, tuned shape",overtime_min,10.299,8.058,12.51,equal240,Calibrated: leaning late,"same strategy, paper design"
+"Model C, tuned shape",overtime_min,6.169,4.232,8.047,equalA,Calibrated: leaning late,"same strategy, paper design"
+"Model C, tuned shape",cost_Balanced,70.39,49.049,91.17,equal240,Staff-informed: early,"same strategy, paper design"
+"Model C, tuned shape",cost_Balanced,24.055,10.55,37.124,equalA,Staff-informed: early,"same strategy, paper design"
+"Model C, tuned shape",mean_wait,-1.139,-2.087,-0.135,equal240,Staff-informed: early,"same strategy, paper design"
+"Model C, tuned shape",mean_wait,-0.396,-1.133,0.374,equalA,Staff-informed: early,"same strategy, paper design"
+"Model C, tuned shape",idle_min,13.041,10.243,16.158,equal240,Staff-informed: early,"same strategy, paper design"
+"Model C, tuned shape",idle_min,4.287,2.619,5.919,equalA,Staff-informed: early,"same strategy, paper design"
+"Model C, tuned shape",overtime_min,2.074,1.135,2.899,equal240,Staff-informed: early,"same strategy, paper design"
+"Model C, tuned shape",overtime_min,4.637,3.276,5.996,equalA,Staff-informed: early,"same strategy, paper design"
+"Model C, tuned shape",cost_Balanced,90.649,72.3,108.852,equal240,On time,"same strategy, paper design"
+"Model C, tuned shape",cost_Balanced,35.317,22.659,47.502,equalA,On time,"same strategy, paper design"
+"Model C, tuned shape",mean_wait,-1.347,-2.133,-0.521,equal240,On time,"same strategy, paper design"
+"Model C, tuned shape",mean_wait,-0.413,-1.011,0.233,equalA,On time,"same strategy, paper design"
+"Model C, tuned shape",idle_min,14.228,11.117,17.67,equal240,On time,"same strategy, paper design"
+"Model C, tuned shape",idle_min,4.779,2.717,6.809,equalA,On time,"same strategy, paper design"
+"Model C, tuned shape",overtime_min,5.993,4.389,7.566,equal240,On time,"same strategy, paper design"
+"Model C, tuned shape",overtime_min,6.024,4.301,7.656,equalA,On time,"same strategy, paper design"
+"Model C, tuned shape",cost_Balanced,111.442,91.84,131.782,equal240,On time but very variable,"same strategy, paper design"
+"Model C, tuned shape",cost_Balanced,44.086,29.507,58.373,equalA,On time but very variable,"same strategy, paper design"
+"Model C, tuned shape",mean_wait,-0.957,-1.543,-0.313,equal240,On time but very variable,"same strategy, paper design"
+"Model C, tuned shape",mean_wait,-0.29,-0.734,0.187,equalA,On time but very variable,"same strategy, paper design"
+"Model C, tuned shape",idle_min,14.669,11.444,18.14,equal240,On time but very variable,"same strategy, paper design"
+"Model C, tuned shape",idle_min,5.0,2.722,7.277,equalA,On time but very variable,"same strategy, paper design"
+"Model C, tuned shape",overtime_min,8.974,6.838,11.03,equal240,On time but very variable,"same strategy, paper design"
+"Model C, tuned shape",overtime_min,6.512,4.583,8.387,equalA,On time but very variable,"same strategy, paper design"
+Perfect information,cost_Balanced,102.39,86.298,119.607,equal240,Calibrated: leaning late,"same strategy, paper design"
+Perfect information,cost_Balanced,34.748,26.035,43.766,equalA,Calibrated: leaning late,"same strategy, paper design"
+Perfect information,mean_wait,1.064,0.19,1.975,equal240,Calibrated: leaning late,"same strategy, paper design"
+Perfect information,mean_wait,2.19,1.501,2.923,equalA,Calibrated: leaning late,"same strategy, paper design"
+Perfect information,idle_min,9.039,5.834,12.532,equal240,Calibrated: leaning late,"same strategy, paper design"
+Perfect information,idle_min,-0.032,-1.933,1.829,equalA,Calibrated: leaning late,"same strategy, paper design"
+Perfect information,overtime_min,3.881,2.04,5.728,equal240,Calibrated: leaning late,"same strategy, paper design"
+Perfect information,overtime_min,1.01,-0.592,2.764,equalA,Calibrated: leaning late,"same strategy, paper design"
+Perfect information,cost_Balanced,158.105,131.151,185.774,equal240,Staff-informed: early,"same strategy, paper design"
+Perfect information,cost_Balanced,118.604,104.087,133.221,equalA,Staff-informed: early,"same strategy, paper design"
+Perfect information,mean_wait,4.361,3.148,5.632,equal240,Staff-informed: early,"same strategy, paper design"
+Perfect information,mean_wait,5.574,4.518,6.676,equalA,Staff-informed: early,"same strategy, paper design"
+Perfect information,idle_min,11.133,8.524,14.106,equal240,Staff-informed: early,"same strategy, paper design"
+Perfect information,idle_min,3.943,2.797,5.115,equalA,Staff-informed: early,"same strategy, paper design"
+Perfect information,overtime_min,-0.125,-0.192,-0.063,equal240,Staff-informed: early,"same strategy, paper design"
+Perfect information,overtime_min,2.438,1.51,3.428,equalA,Staff-informed: early,"same strategy, paper design"
+Perfect information,cost_Balanced,113.825,94.733,133.529,equal240,On time,"same strategy, paper design"
+Perfect information,cost_Balanced,70.166,60.301,80.048,equalA,On time,"same strategy, paper design"
+Perfect information,mean_wait,2.08,1.048,3.178,equal240,On time,"same strategy, paper design"
+Perfect information,mean_wait,3.378,2.499,4.296,equalA,On time,"same strategy, paper design"
+Perfect information,idle_min,10.901,7.892,14.334,equal240,On time,"same strategy, paper design"
+Perfect information,idle_min,2.134,0.528,3.755,equalA,On time,"same strategy, paper design"
+Perfect information,overtime_min,0.064,-0.706,0.819,equal240,On time,"same strategy, paper design"
+Perfect information,overtime_min,2.166,0.896,3.525,equalA,On time,"same strategy, paper design"
+Perfect information,cost_Balanced,89.21,72.868,106.558,equal240,On time but very variable,"same strategy, paper design"
+Perfect information,cost_Balanced,27.339,16.887,38.458,equalA,On time but very variable,"same strategy, paper design"
+Perfect information,mean_wait,1.334,0.594,2.131,equal240,On time but very variable,"same strategy, paper design"
+Perfect information,mean_wait,2.089,1.479,2.728,equalA,On time but very variable,"same strategy, paper design"
+Perfect information,idle_min,8.324,4.986,11.853,equal240,On time but very variable,"same strategy, paper design"
+Perfect information,idle_min,-0.839,-2.876,1.163,equalA,On time but very variable,"same strategy, paper design"
+Perfect information,overtime_min,1.609,-0.227,3.406,equal240,On time but very variable,"same strategy, paper design"
+Perfect information,overtime_min,0.411,-1.273,2.16,equalA,On time but very variable,"same strategy, paper design"
+First visit,cost_Balanced,-6.805,-11.594,-2.046,"paper, first 10 runs",Calibrated: leaning late,Model A
+First visit × cancer,cost_Balanced,-1.015,-7.565,5.818,"paper, first 10 runs",Calibrated: leaning late,Model A
+"First visit × cancer, tuned shape",cost_Balanced,-28.853,-38.184,-19.977,"paper, first 10 runs",Calibrated: leaning late,Model A
+"Model A, tuned shape",cost_Balanced,-31.871,-37.871,-25.892,"paper, first 10 runs",Calibrated: leaning late,Model A
+Model B (K=3),cost_Balanced,9.599,-0.129,18.929,"paper, first 10 runs",Calibrated: leaning late,Model A
+Model B (K=4),cost_Balanced,9.154,-2.691,21.632,"paper, first 10 runs",Calibrated: leaning late,Model A
+Model C (absolute-error),cost_Balanced,11.082,-0.28,22.68,"paper, first 10 runs",Calibrated: leaning late,Model A
+Model C (squared-error),cost_Balanced,8.229,-3.886,20.591,"paper, first 10 runs",Calibrated: leaning late,Model A
+"Model C, tuned shape",cost_Balanced,-44.29,-57.286,-30.727,"paper, first 10 runs",Calibrated: leaning late,Model A
+Perfect information,cost_Balanced,-72.171,-84.719,-60.103,"paper, first 10 runs",Calibrated: leaning late,Model A
+First visit,cost_Balanced,-2.705,-8.879,3.662,"paper, first 10 runs",Staff-informed: early,Model A
+First visit × cancer,cost_Balanced,-4.634,-14.055,4.769,"paper, first 10 runs",Staff-informed: early,Model A
+"First visit × cancer, tuned shape",cost_Balanced,-5.173,-15.204,5.115,"paper, first 10 runs",Staff-informed: early,Model A
+"Model A, tuned shape",cost_Balanced,-0.498,-5.575,4.564,"paper, first 10 runs",Staff-informed: early,Model A
+Model B (K=3),cost_Balanced,-38.417,-50.801,-25.966,"paper, first 10 runs",Staff-informed: early,Model A
+Model B (K=4),cost_Balanced,-40.764,-55.953,-25.833,"paper, first 10 runs",Staff-informed: early,Model A
+Model C (absolute-error),cost_Balanced,-50.477,-64.72,-36.364,"paper, first 10 runs",Staff-informed: early,Model A
+Model C (squared-error),cost_Balanced,-51.066,-65.285,-36.645,"paper, first 10 runs",Staff-informed: early,Model A
+"Model C, tuned shape",cost_Balanced,-29.966,-44.545,-15.608,"paper, first 10 runs",Staff-informed: early,Model A
+Perfect information,cost_Balanced,-183.383,-201.92,-165.84,"paper, first 10 runs",Staff-informed: early,Model A
+First visit,cost_Balanced,-6.523,-11.959,-1.063,"paper, first 10 runs",On time,Model A
+First visit × cancer,cost_Balanced,-4.844,-12.322,3.315,"paper, first 10 runs",On time,Model A
+"First visit × cancer, tuned shape",cost_Balanced,-15.799,-26.409,-5.465,"paper, first 10 runs",On time,Model A
+"Model A, tuned shape",cost_Balanced,-15.807,-22.882,-8.563,"paper, first 10 runs",On time,Model A
+Model B (K=3),cost_Balanced,-15.096,-25.673,-4.876,"paper, first 10 runs",On time,Model A
+Model B (K=4),cost_Balanced,-16.901,-29.662,-3.634,"paper, first 10 runs",On time,Model A
+Model C (absolute-error),cost_Balanced,-22.673,-35.105,-10.235,"paper, first 10 runs",On time,Model A
+Model C (squared-error),cost_Balanced,-24.727,-37.52,-11.944,"paper, first 10 runs",On time,Model A
+"Model C, tuned shape",cost_Balanced,-36.608,-50.387,-22.193,"paper, first 10 runs",On time,Model A
+Perfect information,cost_Balanced,-141.835,-155.605,-128.511,"paper, first 10 runs",On time,Model A
+First visit,cost_Balanced,-4.557,-9.295,0.486,"paper, first 10 runs",On time but very variable,Model A
+First visit × cancer,cost_Balanced,4.157,-2.872,11.385,"paper, first 10 runs",On time but very variable,Model A
+"First visit × cancer, tuned shape",cost_Balanced,-13.628,-22.135,-5.024,"paper, first 10 runs",On time but very variable,Model A
+"Model A, tuned shape",cost_Balanced,-20.621,-24.775,-16.614,"paper, first 10 runs",On time but very variable,Model A
+Model B (K=3),cost_Balanced,24.529,14.4,34.464,"paper, first 10 runs",On time but very variable,Model A
+Model B (K=4),cost_Balanced,23.964,11.605,36.875,"paper, first 10 runs",On time but very variable,Model A
+Model C (absolute-error),cost_Balanced,29.321,17.227,41.774,"paper, first 10 runs",On time but very variable,Model A
+Model C (squared-error),cost_Balanced,26.684,13.692,39.721,"paper, first 10 runs",On time but very variable,Model A
+"Model C, tuned shape",cost_Balanced,-27.924,-42.007,-13.675,"paper, first 10 runs",On time but very variable,Model A
+Perfect information,cost_Balanced,-52.274,-65.105,-40.694,"paper, first 10 runs",On time but very variable,Model A
+First visit,cost_Balanced,-6.939,-11.486,-2.497,"paper, first 20 runs",Calibrated: leaning late,Model A
+First visit × cancer,cost_Balanced,-1.281,-7.346,5.081,"paper, first 20 runs",Calibrated: leaning late,Model A
+"First visit × cancer, tuned shape",cost_Balanced,-30.281,-38.683,-21.713,"paper, first 20 runs",Calibrated: leaning late,Model A
+"Model A, tuned shape",cost_Balanced,-32.235,-37.696,-26.595,"paper, first 20 runs",Calibrated: leaning late,Model A
+Model B (K=3),cost_Balanced,9.357,0.394,18.18,"paper, first 20 runs",Calibrated: leaning late,Model A
+Model B (K=4),cost_Balanced,9.073,-2.12,20.6,"paper, first 20 runs",Calibrated: leaning late,Model A
+Model C (absolute-error),cost_Balanced,11.53,0.521,22.518,"paper, first 20 runs",Calibrated: leaning late,Model A
+Model C (squared-error),cost_Balanced,9.003,-2.644,20.507,"paper, first 20 runs",Calibrated: leaning late,Model A
+"Model C, tuned shape",cost_Balanced,-43.818,-56.121,-31.43,"paper, first 20 runs",Calibrated: leaning late,Model A
+Perfect information,cost_Balanced,-69.08,-80.459,-58.595,"paper, first 20 runs",Calibrated: leaning late,Model A
+First visit,cost_Balanced,-3.57,-9.613,2.747,"paper, first 20 runs",Staff-informed: early,Model A
+First visit × cancer,cost_Balanced,-6.312,-15.692,3.047,"paper, first 20 runs",Staff-informed: early,Model A
+"First visit × cancer, tuned shape",cost_Balanced,-7.53,-17.348,2.495,"paper, first 20 runs",Staff-informed: early,Model A
+"Model A, tuned shape",cost_Balanced,-1.342,-6.103,3.383,"paper, first 20 runs",Staff-informed: early,Model A
+Model B (K=3),cost_Balanced,-40.53,-52.541,-28.354,"paper, first 20 runs",Staff-informed: early,Model A
+Model B (K=4),cost_Balanced,-42.348,-56.995,-27.693,"paper, first 20 runs",Staff-informed: early,Model A
+Model C (absolute-error),cost_Balanced,-52.569,-66.567,-38.7,"paper, first 20 runs",Staff-informed: early,Model A
+Model C (squared-error),cost_Balanced,-53.129,-67.193,-39.076,"paper, first 20 runs",Staff-informed: early,Model A
+"Model C, tuned shape",cost_Balanced,-31.902,-46.06,-18.065,"paper, first 20 runs",Staff-informed: early,Model A
+Perfect information,cost_Balanced,-184.298,-203.055,-166.668,"paper, first 20 runs",Staff-informed: early,Model A
+First visit,cost_Balanced,-7.982,-13.21,-2.739,"paper, first 20 runs",On time,Model A
+First visit × cancer,cost_Balanced,-6.757,-14.081,0.919,"paper, first 20 runs",On time,Model A
+"First visit × cancer, tuned shape",cost_Balanced,-19.288,-29.452,-9.205,"paper, first 20 runs",On time,Model A
+"Model A, tuned shape",cost_Balanced,-17.476,-24.233,-10.631,"paper, first 20 runs",On time,Model A
+Model B (K=3),cost_Balanced,-17.05,-27.151,-7.075,"paper, first 20 runs",On time,Model A
+Model B (K=4),cost_Balanced,-17.703,-30.152,-4.796,"paper, first 20 runs",On time,Model A
+Model C (absolute-error),cost_Balanced,-24.236,-36.37,-12.088,"paper, first 20 runs",On time,Model A
+Model C (squared-error),cost_Balanced,-26.28,-38.499,-14.132,"paper, first 20 runs",On time,Model A
+"Model C, tuned shape",cost_Balanced,-38.939,-52.163,-25.5,"paper, first 20 runs",On time,Model A
+Perfect information,cost_Balanced,-141.716,-155.084,-128.812,"paper, first 20 runs",On time,Model A
+First visit,cost_Balanced,-3.756,-8.46,0.961,"paper, first 20 runs",On time but very variable,Model A
+First visit × cancer,cost_Balanced,3.96,-2.418,10.551,"paper, first 20 runs",On time but very variable,Model A
+"First visit × cancer, tuned shape",cost_Balanced,-15.303,-23.1,-7.409,"paper, first 20 runs",On time but very variable,Model A
+"Model A, tuned shape",cost_Balanced,-22.017,-25.671,-18.552,"paper, first 20 runs",On time but very variable,Model A
+Model B (K=3),cost_Balanced,22.64,12.694,32.343,"paper, first 20 runs",On time but very variable,Model A
+Model B (K=4),cost_Balanced,22.85,10.769,35.006,"paper, first 20 runs",On time but very variable,Model A
+Model C (absolute-error),cost_Balanced,27.424,15.565,39.529,"paper, first 20 runs",On time but very variable,Model A
+Model C (squared-error),cost_Balanced,24.678,12.027,37.017,"paper, first 20 runs",On time but very variable,Model A
+"Model C, tuned shape",cost_Balanced,-30.228,-43.238,-16.869,"paper, first 20 runs",On time but very variable,Model A
+Perfect information,cost_Balanced,-52.248,-64.316,-41.027,"paper, first 20 runs",On time but very variable,Model A

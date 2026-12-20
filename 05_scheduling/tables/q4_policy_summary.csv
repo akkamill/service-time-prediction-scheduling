@@ -1,0 +1,37 @@
+scenario,policy,booked_min,mean_wait,p90_wait,idle_min,overtime_min,average_queue,utilisation_pct,cost_Balanced
+Calibrated: leaning late,"Current: equal slots, 190-minute window",190.0,27.92,53.46,22.87,20.55,2.12,88.66,756.27
+Staff-informed: early,"Current: equal slots, 190-minute window",190.0,28.64,46.19,3.06,11.51,3.21,91.92,636.93
+On time,"Current: equal slots, 190-minute window",190.0,28.73,48.08,8.17,12.94,2.42,91.38,666.87
+On time but very variable,"Current: equal slots, 190-minute window",190.0,24.11,47.5,13.18,14.26,2.41,90.91,606.61
+Calibrated: leaning late,"Equal slots, tuned window",247.0,14.14,30.4,48.83,41.25,1.04,82.11,724.28
+Staff-informed: early,"Equal slots, tuned window",247.0,9.7,17.5,16.77,13.03,1.51,91.35,346.8
+On time,"Equal slots, tuned window",247.0,11.87,22.43,28.33,21.26,1.05,88.4,483.44
+On time but very variable,"Equal slots, tuned window",247.0,10.91,24.3,40.97,33.91,1.19,84.48,586.24
+Calibrated: leaning late,Model A: one slot length,223.02,17.8,36.76,34.86,35.31,1.25,84.05,659.75
+Staff-informed: early,Model A: one slot length,223.02,14.46,24.56,6.79,15.66,1.88,90.47,355.98
+On time,Model A: one slot length,223.02,16.36,29.2,15.87,21.41,1.34,88.49,466.67
+On time but very variable,Model A: one slot length,223.02,14.05,29.75,26.38,29.49,1.43,86.0,521.07
+Calibrated: leaning late,Model B: group slots,233.36,14.73,31.67,38.68,37.0,1.06,83.4,643.39
+Staff-informed: early,Model B: group slots,233.36,10.07,18.14,7.45,14.99,1.56,90.64,292.15
+On time,Model B: group slots,233.36,12.38,23.28,18.24,21.55,1.07,88.34,421.6
+On time but very variable,Model B: group slots,233.36,11.19,24.88,30.75,31.19,1.22,85.32,510.28
+Calibrated: leaning late,Model C: individual slots,236.99,13.84,30.16,40.31,37.83,1.0,83.11,642.67
+Staff-informed: early,Model C: individual slots,236.99,8.53,16.02,7.7,14.64,1.45,90.76,268.48
+On time,Model C: individual slots,236.99,11.14,21.49,19.24,21.7,0.98,88.26,408.96
+On time but very variable,Model C: individual slots,236.99,10.34,23.45,32.51,31.99,1.15,85.03,510.53
+Calibrated: leaning late,Model C: 60th percentile slots,230.1,15.36,32.67,36.07,34.29,1.11,84.2,629.9
+Staff-informed: early,Model C: 60th percentile slots,230.1,10.82,19.2,5.4,13.49,1.67,91.18,290.8
+On time,Model C: 60th percentile slots,230.1,13.1,24.15,15.61,19.16,1.13,89.15,411.63
+On time but very variable,Model C: 60th percentile slots,230.1,11.7,25.71,28.1,28.49,1.28,86.14,494.43
+Calibrated: leaning late,Model B: short visits first,222.75,14.42,32.61,34.58,33.29,1.04,84.48,598.61
+Staff-informed: early,Model B: short visits first,222.75,10.0,19.41,4.48,13.32,1.61,91.23,270.85
+On time,Model B: short visits first,222.75,12.39,24.81,14.89,18.99,1.08,89.18,393.13
+On time but very variable,Model B: short visits first,222.75,11.07,26.04,25.62,26.87,1.22,86.64,461.29
+Calibrated: leaning late,Model C: short visits first,225.7,12.54,29.08,37.13,35.12,0.92,83.89,590.07
+Staff-informed: early,Model C: short visits first,225.7,7.66,15.57,5.9,13.67,1.4,91.1,240.12
+On time,Model C: short visits first,225.7,10.37,21.54,17.12,20.22,0.93,88.74,376.53
+On time but very variable,Model C: short visits first,225.7,9.55,23.19,28.17,28.51,1.09,86.08,457.43
+Calibrated: leaning late,Perfect knowledge,230.28,11.61,26.09,35.04,34.56,0.89,84.07,559.37
+Staff-informed: early,Perfect knowledge,230.28,2.48,2.91,0.7,11.88,1.25,91.78,107.52
+On time,Perfect knowledge,230.28,7.07,12.71,11.8,18.02,0.76,89.54,278.0
+On time but very variable,Perfect knowledge,230.28,8.35,19.19,28.1,29.76,1.06,85.68,440.69

@@ -1,0 +1,16 @@
+group,visits,mae_model_a,mae_model_c,gain,bias_model_c
+All,742,4.276,3.716,0.56,-0.869
+First visit,291,5.174,4.385,0.789,-1.638
+Follow-up,451,3.697,3.284,0.413,-0.373
+Cancer recorded,62,5.226,4.412,0.814,-0.553
+Female,448,4.29,3.764,0.526,-0.855
+Male,294,4.256,3.642,0.613,-0.89
+Address in the city,266,4.038,3.564,0.475,-0.613
+Address out of city,155,4.569,3.975,0.594,-1.399
+Address out of province,48,6.389,5.548,0.84,-3.983
+Address unknown,273,3.971,3.395,0.576,-0.271
+With earlier patient history,472,3.579,3.243,0.336,-0.144
+No earlier patient history,270,5.495,4.542,0.953,-2.137
+Sessions of up to 15 patients,134,5.709,4.677,1.033,-1.698
+Sessions of 16 to 21 patients,418,3.943,3.46,0.482,-0.542
+Sessions of 22 or more,190,3.999,3.6,0.399,-1.004

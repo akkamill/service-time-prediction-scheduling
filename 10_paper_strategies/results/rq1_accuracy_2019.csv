@@ -1,0 +1,8 @@
+model,uses_ml,MAE,ci_low,ci_high,RMSE,bias,R2,within_5_min_pct
+Model A: one median,False,4.245,4.099,4.397,5.78,-0.839,-0.022,70.386
+First visit only (2 groups),False,4.141,3.996,4.299,5.633,-0.773,0.03,70.105
+First visit x cancer (4 groups),False,4.092,3.954,4.243,5.567,-0.631,0.052,71.123
+"Patient-feature clusters (K-means, K=3)",False,4.209,4.06,4.359,5.732,-0.871,-0.005,70.456
+"Model B: duration clusters, K=3",True,3.919,3.78,4.065,5.423,-0.706,0.101,73.193
+"Model B: duration clusters, K=4",True,3.902,3.773,4.035,5.365,-0.685,0.12,73.825
+Model C: XGBoost,True,3.79,3.659,3.938,5.193,-0.54,0.175,74.421

@@ -1,0 +1,17 @@
+scenario,policy,mean_wait,idle_min,overtime_min
+Calibrated: leaning late,"Current: equal slots, 190-minute window",27.211,24.331,23.457
+Staff-informed: early,"Current: equal slots, 190-minute window",27.115,3.187,14.492
+On time,"Current: equal slots, 190-minute window",27.792,9.243,15.926
+On time but very variable,"Current: equal slots, 190-minute window",23.516,14.558,17.38
+Calibrated: leaning late,Model A: one slot length,17.253,31.411,34.287
+Staff-informed: early,Model A: one slot length,13.611,4.015,16.561
+On time,Model A: one slot length,15.706,12.567,21.477
+On time but very variable,Model A: one slot length,13.366,22.632,28.629
+Calibrated: leaning late,Model B: group slots,13.342,39.982,39.928
+Staff-informed: early,Model B: group slots,8.244,8.087,18.157
+On time,Model B: group slots,10.958,19.416,24.825
+On time but very variable,Model B: group slots,10.064,32.172,34.404
+Calibrated: leaning late,Model C: individual slots,11.943,44.496,43.348
+Staff-informed: early,Model C: individual slots,6.377,10.844,19.279
+On time,Model C: individual slots,9.203,23.204,26.787
+On time but very variable,Model C: individual slots,8.915,37.001,37.724

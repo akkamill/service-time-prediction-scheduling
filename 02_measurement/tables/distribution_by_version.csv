@@ -1,0 +1,4 @@
+version,rows,mean,median,sd,p10,p25,p75,p90,p95,over_30_min_pct,first_visit_extra_min,first_ci_low,first_ci_high,pct_per_extra_patient,size_ci_low,size_ci_high,lognormal_median,lognormal_sigma
+V1 original,3189,13.449,12.233,6.075,7.2,9.15,16.3,21.033,24.667,2.07,2.947,2.459,3.436,-2.471,-2.776,-2.164,12.272,0.427
+V2 final excluded,3025,13.181,12.0,5.856,7.117,9.0,16.0,20.743,24.3,1.851,3.018,2.526,3.51,-2.442,-2.758,-2.125,12.052,0.423
+V3 measurement-aware,2659,12.785,11.783,5.533,7.017,8.858,15.467,19.823,23.303,1.542,2.977,2.473,3.481,-2.303,-2.672,-1.934,11.737,0.413

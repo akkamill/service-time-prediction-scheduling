@@ -1,0 +1,4 @@
+comparison,metric,settings,clearly_better,not_clear,clearly_worse,lowest,median,highest
+"Model C tuned shape, one at a time against Model A: one slot length",cost_Balanced,103,59,44,0,-25.93,-14.83,-7.43
+"Model C dome, one at a time against Model A: one slot length",cost_Balanced,103,30,70,3,-25.49,-5.15,14.67
+"Model C 60th percentile, one at a time against Model A: one slot length",cost_Balanced,103,4,34,65,-30.07,16.83,36.21

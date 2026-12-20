@@ -1,0 +1,6 @@
+end_class,all_rows,kept_rows,train_mean_min,train_median_min
+next_start,5743,5600,12.85,11.85
+payment_nonfinal,443,423,17.09,15.99
+payment_final,353,335,18.4,17.09
+next_start_no_pay,286,279,14.48,12.45
+no_end_observed,28,0,,

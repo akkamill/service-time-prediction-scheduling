@@ -1,0 +1,4 @@
+prediction,MAE
+Model A,4.245
+"Model C, size known",3.79
+"Model C, size forecast",3.865

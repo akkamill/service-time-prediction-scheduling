@@ -1,0 +1,133 @@
+design,scenario,policy,booked_min,mean_wait,idle_min,overtime_min,cost_Balanced,mean_wait_from_arrival,cost_from_arrival,p90_wait,over_30_pct,end_min,utilisation_pct
+paper,Calibrated: leaning late,Model A,227.163,15.484,34.927,36.195,633.027,17.402,668.265,33.523,18.919,269.88,84.805
+paper,Staff-informed: early,Model A,227.163,11.138,5.52,15.314,296.314,24.599,539.862,20.451,9.225,240.472,91.689
+paper,On time,Model A,227.163,13.604,15.366,21.548,424.548,17.015,486.698,25.719,12.311,250.319,89.521
+paper,On time but very variable,Model A,227.163,11.775,26.566,30.274,493.842,20.49,652.412,26.479,12.349,261.519,86.776
+paper,Calibrated: leaning late,First visit,228.883,15.019,35.087,36.407,626.209,16.934,661.372,32.65,17.977,270.04,84.762
+paper,Staff-informed: early,First visit,228.883,10.844,5.596,15.444,292.128,24.369,536.91,19.799,8.349,240.549,91.665
+paper,On time,First visit,228.883,13.122,15.385,21.619,416.04,16.531,478.143,24.779,11.083,250.338,89.521
+paper,On time but very variable,First visit,228.883,11.419,26.879,30.635,490.714,20.146,649.501,25.773,11.536,261.832,86.687
+paper,Calibrated: leaning late,First visit × cancer,231.488,14.463,36.657,37.844,631.34,16.369,666.318,31.635,16.929,271.61,84.355
+paper,Staff-informed: early,First visit × cancer,231.488,10.143,6.563,16.257,288.935,23.482,530.045,18.696,7.851,241.516,91.388
+paper,On time,First visit × cancer,231.488,12.446,16.722,22.846,417.053,15.826,478.588,23.729,10.328,251.675,89.127
+paper,On time but very variable,First visit × cancer,231.488,10.967,28.532,32.077,498.139,19.589,654.896,24.916,10.872,263.484,86.262
+paper,Calibrated: leaning late,Model B (K=3),241.282,12.418,42.062,41.616,644.42,14.272,678.577,27.976,12.941,277.014,83.135
+paper,Staff-informed: early,Model B (K=3),241.282,6.985,9.117,17.073,255.247,19.409,481.257,13.862,4.037,244.07,91.044
+paper,On time,Model B (K=3),241.282,9.857,21.13,24.911,407.891,13.1,467.187,19.862,6.006,256.082,88.356
+paper,On time but very variable,Model B (K=3),241.282,9.204,34.445,35.801,518.14,17.381,667.819,21.705,7.786,269.398,85.017
+paper,Calibrated: leaning late,Model B (K=4),241.976,12.26,42.078,41.357,643.763,14.115,678.03,27.706,12.666,277.031,83.151
+paper,Staff-informed: early,Model B (K=4),241.976,6.866,9.021,16.319,253.329,19.341,481.885,13.686,3.582,243.974,91.279
+paper,On time,Model B (K=4),241.976,9.708,21.115,24.365,406.604,12.96,466.329,19.574,5.651,256.068,88.486
+paper,On time but very variable,Model B (K=4),241.976,9.08,34.528,35.473,517.699,17.257,668.177,21.453,7.494,269.481,85.058
+paper,Calibrated: leaning late,Model C (absolute-error),245.19,11.653,43.809,42.342,646.907,13.49,680.873,26.601,11.406,278.762,82.851
+paper,Staff-informed: early,Model C (absolute-error),245.19,5.993,9.88,16.452,243.146,18.164,466.948,12.28,2.381,244.833,91.235
+paper,On time,Model C (absolute-error),245.19,8.88,22.44,24.639,400.213,12.085,459.194,18.298,4.131,257.393,88.398
+paper,On time but very variable,Model C (absolute-error),245.19,8.572,36.4,36.4,522.794,16.608,670.984,20.538,6.483,271.353,84.775
+paper,Calibrated: leaning late,Model C (squared-error),244.717,11.71,43.392,41.961,644.519,13.554,678.646,26.715,11.483,278.345,82.959
+paper,Staff-informed: early,Model C (squared-error),244.717,6.106,9.544,16.142,242.573,18.349,468.139,12.446,2.437,244.497,91.348
+paper,On time,Model C (squared-error),244.717,8.952,22.012,24.249,398.031,12.167,457.248,18.392,4.178,256.965,88.527
+paper,On time but very variable,Model C (squared-error),244.717,8.611,35.982,36.023,519.956,16.682,668.957,20.605,6.473,270.935,84.886
+paper,Calibrated: leaning late,"Model A, tuned shape",216.384,13.936,34.375,35.657,599.792,15.816,634.187,31.169,15.695,269.328,84.96
+paper,Staff-informed: early,"Model A, tuned shape",216.384,10.807,5.89,15.571,294.644,24.233,537.702,20.695,8.611,240.843,91.597
+paper,On time,"Model A, tuned shape",216.384,12.506,15.504,21.69,407.029,15.871,468.293,24.801,10.515,250.457,89.482
+paper,On time but very variable,"Model A, tuned shape",216.384,10.925,25.806,29.493,470.973,19.572,628.036,25.194,10.595,260.759,86.99
+paper,Calibrated: leaning late,"First visit × cancer, tuned shape",220.644,13.04,36.274,37.446,602.023,14.899,636.042,29.51,13.968,271.227,84.448
+paper,Staff-informed: early,"First visit × cancer, tuned shape",220.644,9.865,6.926,16.402,287.688,23.047,526.04,19.287,7.043,241.878,91.321
+paper,On time,"First visit × cancer, tuned shape",220.644,11.544,17.048,23.054,404.697,14.868,465.169,23.166,8.679,252.001,89.045
+paper,On time but very variable,"First visit × cancer, tuned shape",220.644,10.189,27.908,31.395,477.91,18.708,632.608,23.76,9.196,262.86,86.428
+paper,Calibrated: leaning late,"Model C, tuned shape",221.68,12.043,37.017,36.126,590.055,13.884,624.097,27.684,12.0,271.97,84.687
+paper,Staff-informed: early,"Model C, tuned shape",221.68,8.474,6.508,14.396,263.983,21.44,503.19,16.956,4.134,241.461,91.968
+paper,On time,"Model C, tuned shape",221.68,10.362,17.49,20.929,385.907,13.645,446.459,21.262,6.102,252.443,89.648
+paper,On time but very variable,"Model C, tuned shape",221.68,9.301,28.636,29.582,464.329,17.684,619.176,22.107,7.461,263.589,86.845
+paper,Calibrated: leaning late,Perfect information,232.953,11.583,34.94,35.208,565.966,13.51,601.616,26.229,9.843,269.893,84.942
+paper,Staff-informed: early,Perfect information,232.953,2.458,0.745,12.345,110.631,17.387,384.711,2.87,0.038,235.698,92.71
+paper,On time,Perfect information,232.953,7.07,11.859,18.448,282.832,10.569,347.166,12.714,0.201,246.812,90.482
+paper,On time but very variable,Perfect information,232.953,8.26,27.745,30.116,442.846,16.758,599.291,19.309,4.852,262.698,86.656
+equal240,Calibrated: leaning late,Model A,240.0,14.384,43.658,38.819,699.421,16.234,734.27,31.063,17.243,278.611,83.846
+equal240,Staff-informed: early,Model A,240.0,9.861,12.701,12.978,336.226,21.916,566.749,17.732,10.142,247.654,92.466
+equal240,On time,Model A,240.0,12.289,23.864,19.978,470.354,15.476,530.584,23.183,12.297,258.817,89.924
+equal240,On time but very variable,Model A,240.0,11.061,35.386,31.186,555.089,19.227,710.171,24.77,11.811,270.339,86.366
+equal240,Calibrated: leaning late,First visit,240.0,14.341,42.91,38.08,691.397,16.196,726.337,30.889,17.108,277.863,84.076
+equal240,Staff-informed: early,First visit,240.0,10.181,12.338,12.82,340.553,22.351,573.091,17.939,10.535,247.291,92.526
+equal240,On time,First visit,240.0,12.352,23.182,19.352,465.585,15.557,526.128,23.05,12.286,258.135,90.147
+equal240,On time but very variable,First visit,240.0,11.12,34.782,30.616,550.735,19.363,707.269,24.752,11.798,269.735,86.553
+equal240,Calibrated: leaning late,First visit × cancer,240.0,14.335,42.842,38.001,690.584,16.19,725.528,30.771,17.083,277.795,84.105
+equal240,Staff-informed: early,First visit × cancer,240.0,10.298,12.374,12.802,343.165,22.483,576.115,17.948,10.715,247.327,92.534
+equal240,On time,First visit × cancer,240.0,12.375,23.11,19.248,465.385,15.583,526.019,22.912,12.335,258.063,90.186
+equal240,On time but very variable,First visit × cancer,240.0,11.112,34.74,30.562,550.238,19.382,707.344,24.621,11.814,269.693,86.575
+equal240,Calibrated: leaning late,Model B (K=3),240.0,14.217,43.092,38.305,690.905,16.077,725.928,30.562,16.841,278.045,84.013
+equal240,Staff-informed: early,Model B (K=3),240.0,10.028,12.419,12.838,337.91,22.178,570.297,17.569,9.992,247.372,92.521
+equal240,On time,Model B (K=3),240.0,12.169,23.256,19.442,462.679,15.373,523.249,22.631,11.709,258.209,90.12
+equal240,On time but very variable,Model B (K=3),240.0,10.987,34.984,30.854,550.267,19.217,706.626,24.43,11.539,269.937,86.482
+equal240,Calibrated: leaning late,Model B (K=4),240.0,14.186,42.867,38.033,687.819,16.05,722.913,30.501,16.828,277.82,84.097
+equal240,Staff-informed: early,Model B (K=4),240.0,10.113,12.361,12.819,339.35,22.331,572.9,17.649,9.829,247.314,92.527
+equal240,On time,Model B (K=4),240.0,12.18,23.083,19.251,461.262,15.392,521.98,22.585,11.646,258.035,90.186
+equal240,On time but very variable,Model B (K=4),240.0,10.981,34.817,30.655,548.406,19.248,705.394,24.357,11.461,269.77,86.547
+equal240,Calibrated: leaning late,Model C (absolute-error),240.0,14.161,42.839,38.001,687.232,16.023,722.284,30.465,16.7,277.792,84.109
+equal240,Staff-informed: early,Model C (absolute-error),240.0,10.059,12.281,12.762,337.827,22.275,571.357,17.498,9.77,247.234,92.55
+equal240,On time,Model C (absolute-error),240.0,12.084,22.991,19.146,458.615,15.295,519.321,22.397,11.407,257.944,90.223
+equal240,On time but very variable,Model C (absolute-error),240.0,10.953,34.777,30.612,547.585,19.225,704.678,24.344,11.38,269.73,86.563
+equal240,Calibrated: leaning late,Model C (squared-error),240.0,14.148,42.813,37.974,686.75,16.012,721.838,30.43,16.667,277.766,84.118
+equal240,Staff-informed: early,Model C (squared-error),240.0,10.099,12.273,12.755,338.404,22.319,572.011,17.536,9.624,247.226,92.552
+equal240,On time,Model C (squared-error),240.0,12.088,22.954,19.109,458.303,15.3,519.018,22.38,11.352,257.907,90.237
+equal240,On time but very variable,Model C (squared-error),240.0,10.952,34.755,30.585,547.335,19.228,704.487,24.312,11.295,269.707,86.574
+equal240,Calibrated: leaning late,"Model A, tuned shape",240.0,11.191,50.646,45.674,703.503,12.919,736.145,25.95,11.268,285.599,81.837
+equal240,Staff-informed: early,"Model A, tuned shape",240.0,7.434,18.831,16.109,331.059,18.6,545.26,15.114,5.623,253.784,91.31
+equal240,On time,"Model A, tuned shape",240.0,9.38,30.95,26.238,476.559,12.362,533.116,19.733,6.966,265.903,87.799
+equal240,On time but very variable,"Model A, tuned shape",240.0,8.655,42.484,37.781,574.027,16.288,719.277,20.821,7.539,277.437,84.312
+equal240,Calibrated: leaning late,"First visit × cancer, tuned shape",240.0,11.125,49.996,45.026,695.947,12.864,728.799,25.682,11.091,284.949,82.032
+equal240,Staff-informed: early,"First visit × cancer, tuned shape",240.0,7.754,18.373,15.693,333.701,18.997,549.363,15.422,6.156,253.326,91.464
+equal240,On time,"First visit × cancer, tuned shape",240.0,9.472,30.276,25.55,472.146,12.471,529.056,19.57,6.962,265.229,88.031
+equal240,On time but very variable,"First visit × cancer, tuned shape",240.0,8.705,41.929,37.232,569.722,16.415,716.499,20.737,7.516,276.882,84.488
+equal240,Calibrated: leaning late,"Model C, tuned shape",240.0,10.665,51.407,46.425,700.581,12.385,733.056,24.957,10.149,286.36,81.632
+equal240,Staff-informed: early,"Model C, tuned shape",240.0,7.335,19.549,16.471,334.373,18.464,547.818,15.085,5.136,254.502,91.182
+equal240,On time,"Model C, tuned shape",240.0,9.014,31.718,26.922,476.555,11.979,532.827,19.043,6.121,266.671,87.576
+equal240,On time but very variable,"Model C, tuned shape",240.0,8.344,43.305,38.557,575.772,15.949,720.462,20.15,6.865,278.258,84.087
+equal240,Calibrated: leaning late,Perfect information,240.0,12.647,43.979,39.089,668.357,14.509,703.394,27.659,13.418,278.932,83.735
+equal240,Staff-informed: early,Perfect information,240.0,6.819,11.878,12.221,268.736,18.657,496.449,11.718,5.573,246.831,92.755
+equal240,On time,Perfect information,240.0,9.15,22.76,18.512,396.657,12.353,457.345,17.172,6.48,257.713,90.422
+equal240,On time but very variable,Perfect information,240.0,9.594,36.069,31.725,532.057,17.655,685.076,21.888,8.902,271.022,86.176
+equalA,Calibrated: leaning late,Model A,227.163,15.484,34.927,36.195,633.027,17.402,668.265,33.523,18.919,269.88,84.805
+equalA,Staff-informed: early,Model A,227.163,11.138,5.52,15.314,296.314,24.599,539.862,20.451,9.225,240.472,91.689
+equalA,On time,Model A,227.163,13.604,15.366,21.548,424.548,17.015,486.698,25.719,12.311,250.319,89.521
+equalA,On time but very variable,Model A,227.163,11.775,26.566,30.274,493.842,20.49,652.412,26.479,12.349,261.519,86.776
+equalA,Calibrated: leaning late,First visit,227.163,15.427,34.266,35.606,625.608,17.354,661.02,33.333,18.776,269.219,84.986
+equalA,Staff-informed: early,First visit,227.163,11.462,5.254,15.091,299.905,25.06,546.25,20.703,9.524,240.207,91.768
+equalA,On time,First visit,227.163,13.637,14.744,21.03,419.255,17.064,481.718,25.543,12.243,249.697,89.699
+equalA,On time but very variable,First visit,227.163,11.81,25.991,29.79,489.051,20.596,649.052,26.459,12.285,260.944,86.933
+equalA,Calibrated: leaning late,First visit × cancer,227.163,15.362,34.205,35.514,623.682,17.29,659.131,33.154,18.661,269.158,85.014
+equalA,Staff-informed: early,First visit × cancer,227.163,11.488,5.23,15.041,300.423,25.11,547.355,20.613,9.311,240.183,91.784
+equalA,On time,First visit × cancer,227.163,13.566,14.64,20.921,417.151,16.998,479.716,25.367,11.997,249.593,89.735
+equalA,On time but very variable,First visit × cancer,227.163,11.775,25.98,29.732,488.055,20.583,648.493,26.332,12.129,260.932,86.95
+equalA,Calibrated: leaning late,Model B (K=3),227.163,15.263,34.443,35.696,623.697,17.192,659.133,32.988,18.439,269.396,84.956
+equalA,Staff-informed: early,Model B (K=3),227.163,11.181,5.234,15.047,294.297,24.744,540.176,20.131,8.963,240.187,91.783
+equalA,On time,Model B (K=3),227.163,13.386,14.808,21.024,414.679,16.81,477.078,25.04,11.765,249.761,89.698
+equalA,On time but very variable,Model B (K=3),227.163,11.668,26.228,29.942,488.184,20.439,647.893,26.11,11.982,261.181,86.882
+equalA,Calibrated: leaning late,Model B (K=4),227.163,15.268,34.276,35.615,622.632,17.204,658.188,32.97,18.443,269.229,84.99
+equalA,Staff-informed: early,Model B (K=4),227.163,11.407,5.304,15.125,299.242,25.006,545.728,20.4,8.907,240.257,91.759
+equalA,On time,Model B (K=4),227.163,13.492,14.709,21.033,416.441,16.929,479.083,25.163,11.726,249.662,89.703
+equalA,On time but very variable,Model B (K=4),227.163,11.719,26.115,29.901,488.459,20.53,648.88,26.158,11.924,261.068,86.904
+equalA,Calibrated: leaning late,Model C (absolute-error),227.163,15.235,34.16,35.492,620.853,17.172,656.452,32.861,18.305,269.113,85.023
+equalA,Staff-informed: early,Model C (absolute-error),227.163,11.319,5.17,15.022,296.256,24.956,543.486,20.177,8.955,240.122,91.794
+equalA,On time,Model C (absolute-error),227.163,13.366,14.519,20.88,412.27,16.809,475.02,24.888,11.54,249.472,89.752
+equalA,On time but very variable,Model C (absolute-error),227.163,11.665,25.991,29.791,486.273,20.478,646.763,26.043,11.857,260.944,86.935
+equalA,Calibrated: leaning late,Model C (squared-error),227.163,15.226,34.144,35.473,620.532,17.163,656.119,32.839,18.313,269.097,85.031
+equalA,Staff-informed: early,Model C (squared-error),227.163,11.358,5.202,15.039,297.176,24.983,544.196,20.172,9.074,240.155,91.79
+equalA,On time,Model C (squared-error),227.163,13.379,14.53,20.88,412.549,16.821,475.264,24.874,11.542,249.483,89.754
+equalA,On time but very variable,Model C (squared-error),227.163,11.67,25.983,29.783,486.241,20.484,646.765,26.03,11.847,260.936,86.939
+equalA,Calibrated: leaning late,"Model A, tuned shape",227.163,12.163,41.177,41.722,631.707,13.955,664.384,28.047,12.438,276.129,83.185
+equalA,Staff-informed: early,"Model A, tuned shape",227.163,8.166,10.124,18.652,283.951,20.657,508.728,17.007,5.53,245.077,90.55
+equalA,On time,"Model A, tuned shape",227.163,10.347,21.597,26.443,422.243,13.551,480.394,21.697,7.276,256.55,87.936
+equalA,On time but very variable,"Model A, tuned shape",227.163,9.336,32.909,35.488,507.608,17.456,654.663,22.338,8.069,267.862,85.168
+equalA,Calibrated: leaning late,"First visit × cancer, tuned shape",227.163,12.065,40.589,41.158,623.984,13.869,656.932,27.744,12.183,275.542,83.344
+equalA,Staff-informed: early,"First visit × cancer, tuned shape",227.163,8.385,9.664,18.19,283.599,20.98,510.468,17.205,5.636,244.617,90.701
+equalA,On time,"First visit × cancer, tuned shape",227.163,10.334,20.899,25.803,415.402,13.554,473.876,21.47,7.209,255.852,88.137
+equalA,On time but very variable,"First visit × cancer, tuned shape",227.163,9.347,32.432,35.042,503.082,17.536,651.505,22.228,7.986,267.385,85.301
+equalA,Calibrated: leaning late,"Model C, tuned shape",227.163,11.629,41.85,42.295,628.122,13.409,660.602,27.008,11.415,276.803,83.021
+equalA,Staff-informed: early,"Model C, tuned shape",227.163,8.078,10.795,19.033,288.038,20.457,510.796,16.864,5.038,245.748,90.419
+equalA,On time,"Model C, tuned shape",227.163,9.949,22.269,26.953,421.224,13.133,479.012,20.958,6.605,257.222,87.771
+equalA,On time but very variable,"Model C, tuned shape",227.163,9.011,33.637,36.094,508.416,17.093,654.738,21.614,7.385,268.59,84.985
+equalA,Calibrated: leaning late,Perfect information,227.163,13.773,34.908,36.218,600.714,15.694,635.934,29.89,15.092,269.861,84.783
+equalA,Staff-informed: early,Perfect information,227.163,8.032,4.688,14.783,229.235,21.443,470.473,13.647,5.439,239.641,91.871
+equalA,On time,Perfect information,227.163,10.448,13.994,20.614,352.999,13.904,415.82,19.225,6.479,248.947,89.835
+equalA,On time but very variable,Perfect information,227.163,10.348,26.907,30.527,470.186,18.95,626.065,23.326,9.476,261.859,86.687

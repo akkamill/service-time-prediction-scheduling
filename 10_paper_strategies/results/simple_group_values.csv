@@ -1,0 +1,7 @@
+first_visit,median_min,model,any_cancer,visits_2018
+False,10.858,First visit only,,1662
+True,13.55,First visit only,,997
+False,10.617,First visit x cancer,False,1463
+False,12.65,First visit x cancer,True,199
+True,13.233,First visit x cancer,False,945
+True,22.108,First visit x cancer,True,52

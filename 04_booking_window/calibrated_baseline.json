@@ -1,0 +1,31 @@
+{
+  "best_overall": {
+    "family": "fixed window",
+    "value": "190",
+    "mu": 15.0,
+    "sd": 20.0,
+    "distance": 1.3192821883948995
+  },
+  "best_fixed_window": {
+    "window": 190.0,
+    "mu": 15.0,
+    "sd": 20.0,
+    "distance": 1.3192821883948995
+  },
+  "staff_informed": {
+    "window": 240.0,
+    "mu": -15.0,
+    "sd": 10.0,
+    "distance": 2.0917336472612487,
+    "late_pct": 6.680720126885807
+  },
+  "best_workload_window": {
+    "a": 160.0,
+    "b": 2.0,
+    "mu": 10.0,
+    "sd": 25.0,
+    "distance": 1.3209610233448719
+  },
+  "median_first_start_after_opening_min": 1.67,
+  "session_minutes": 240.0
+}

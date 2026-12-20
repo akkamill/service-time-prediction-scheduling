@@ -1,0 +1,121 @@
+design,policy,metric,settings,clearly_better,no_clear_difference,clearly_worse,median_difference,lowest,highest
+paper,First visit,cost_Balanced,103,58,45,0,-5.02,-8.04,-1.19
+paper,First visit × cancer,cost_Balanced,103,0,87,16,0.21,-6.35,8.1
+paper,"First visit × cancer, tuned shape",cost_Balanced,103,94,9,0,-17.46,-29.4,-7.67
+paper,"Model A, tuned shape",cost_Balanced,103,103,0,0,-24.06,-31.87,-5.76
+paper,Model B (K=3),cost_Balanced,103,8,41,54,13.06,-46.59,39.33
+paper,Model B (K=4),cost_Balanced,103,8,46,49,11.67,-48.12,42.25
+paper,Model C (absolute-error),cost_Balanced,103,9,41,53,14.07,-59.52,50.02
+paper,Model C (squared-error),cost_Balanced,103,10,44,49,11.5,-58.9,46.92
+paper,"Model C, tuned shape",cost_Balanced,103,103,0,0,-35.68,-46.55,-20.68
+paper,Perfect information,cost_Balanced,103,103,0,0,-68.61,-163.73,-21.85
+paper,First visit,mean_wait,103,94,9,0,-0.45,-0.5,-0.22
+paper,First visit × cancer,mean_wait,103,103,0,0,-0.92,-1.09,-0.71
+paper,"First visit × cancer, tuned shape",mean_wait,103,103,0,0,-1.76,-2.53,-1.15
+paper,"Model A, tuned shape",mean_wait,103,103,0,0,-1.03,-1.6,-0.38
+paper,Model B (K=3),mean_wait,103,103,0,0,-2.84,-4.05,-2.28
+paper,Model B (K=4),mean_wait,103,103,0,0,-3.0,-4.16,-2.34
+paper,Model C (absolute-error),mean_wait,103,103,0,0,-3.59,-5.0,-2.82
+paper,Model C (squared-error),mean_wait,103,103,0,0,-3.53,-4.88,-2.79
+paper,"Model C, tuned shape",mean_wait,103,103,0,0,-2.74,-3.71,-2.14
+paper,Perfect information,mean_wait,103,103,0,0,-3.98,-8.27,-2.48
+paper,First visit,idle_min,103,0,103,0,0.2,0.09,0.39
+paper,First visit × cancer,idle_min,103,0,0,103,1.79,1.0,2.25
+paper,"First visit × cancer, tuned shape",idle_min,103,0,1,102,1.45,0.6,1.77
+paper,"Model A, tuned shape",idle_min,103,89,14,0,-0.53,-0.73,0.07
+paper,Model B (K=3),idle_min,103,0,0,103,7.21,2.49,8.63
+paper,Model B (K=4),idle_min,103,0,0,103,7.26,2.37,8.86
+paper,Model C (absolute-error),idle_min,103,0,0,103,9.04,2.93,10.8
+paper,Model C (squared-error),idle_min,103,0,0,103,8.6,2.7,10.38
+paper,"Model C, tuned shape",idle_min,103,0,49,54,1.99,-0.15,2.79
+paper,Perfect information,idle_min,103,10,89,4,0.12,-4.21,2.23
+paper,First visit,overtime_min,103,0,103,0,0.28,0.13,0.46
+paper,First visit × cancer,overtime_min,103,0,0,103,1.7,0.88,2.13
+paper,"First visit × cancer, tuned shape",overtime_min,103,0,0,103,1.33,0.51,1.59
+paper,"Model A, tuned shape",overtime_min,103,92,11,0,-0.52,-0.79,0.02
+paper,Model B (K=3),overtime_min,103,0,0,103,5.06,1.3,7.01
+paper,Model B (K=4),overtime_min,103,0,1,102,4.75,0.63,7.01
+paper,Model C (absolute-error),overtime_min,103,0,0,103,5.57,0.74,8.31
+paper,Model C (squared-error),overtime_min,103,0,1,102,5.16,0.55,7.91
+paper,"Model C, tuned shape",overtime_min,103,13,90,0,-0.57,-1.55,0.7
+paper,Perfect information,overtime_min,103,29,74,0,-1.0,-2.83,1.01
+equal240,First visit,cost_Balanced,103,77,22,4,-5.62,-8.08,6.51
+equal240,First visit × cancer,cost_Balanced,103,73,24,6,-6.78,-9.61,9.58
+equal240,"First visit × cancer, tuned shape",cost_Balanced,103,2,65,36,6.34,-20.06,25.06
+equal240,"Model A, tuned shape",cost_Balanced,103,2,50,51,10.75,-26.35,28.98
+equal240,Model B (K=3),cost_Balanced,103,73,30,0,-6.95,-9.11,4.89
+equal240,Model B (K=4),cost_Balanced,103,83,20,0,-8.75,-12.16,6.1
+equal240,Model C (absolute-error),cost_Balanced,103,84,18,1,-9.28,-13.44,5.62
+equal240,Model C (squared-error),cost_Balanced,103,84,17,2,-9.47,-14.0,6.39
+equal240,"Model C, tuned shape",cost_Balanced,103,2,54,47,12.39,-23.02,31.8
+equal240,Perfect information,cost_Balanced,103,103,0,0,-28.43,-61.17,-7.67
+equal240,First visit,mean_wait,103,0,80,23,0.01,-0.05,0.37
+equal240,First visit × cancer,mean_wait,103,0,86,17,0.02,-0.12,0.5
+equal240,"First visit × cancer, tuned shape",mean_wait,103,103,0,0,-2.53,-3.37,-1.89
+equal240,"Model A, tuned shape",mean_wait,103,103,0,0,-2.58,-3.36,-2.07
+equal240,Model B (K=3),mean_wait,103,26,77,0,-0.14,-0.21,0.24
+equal240,Model B (K=4),mean_wait,103,8,93,2,-0.14,-0.21,0.33
+equal240,Model C (absolute-error),mean_wait,103,52,49,2,-0.16,-0.24,0.3
+equal240,Model C (squared-error),mean_wait,103,37,64,2,-0.17,-0.25,0.34
+equal240,"Model C, tuned shape",mean_wait,103,103,0,0,-2.92,-3.85,-2.23
+equal240,Perfect information,mean_wait,103,103,0,0,-1.66,-2.79,-0.95
+equal240,First visit,idle_min,103,103,0,0,-0.64,-0.75,-0.21
+equal240,First visit × cancer,idle_min,103,101,2,0,-0.7,-0.86,-0.14
+equal240,"First visit × cancer, tuned shape",idle_min,103,0,0,103,6.47,4.0,7.08
+equal240,"Model A, tuned shape",idle_min,103,0,0,103,7.02,4.18,7.65
+equal240,Model B (K=3),idle_min,103,58,45,0,-0.42,-0.61,-0.05
+equal240,Model B (K=4),idle_min,103,97,6,0,-0.66,-0.88,-0.15
+equal240,Model C (absolute-error),idle_min,103,99,4,0,-0.65,-0.91,-0.15
+equal240,Model C (squared-error),idle_min,103,98,5,0,-0.68,-0.95,-0.14
+equal240,"Model C, tuned shape",idle_min,103,0,0,103,7.83,4.88,8.56
+equal240,Perfect information,idle_min,103,1,56,46,0.53,-0.52,1.07
+equal240,First visit,overtime_min,103,103,0,0,-0.63,-0.74,-0.04
+equal240,First visit × cancer,overtime_min,103,101,2,0,-0.7,-0.85,-0.04
+equal240,"First visit × cancer, tuned shape",overtime_min,103,0,0,103,6.17,1.02,6.96
+equal240,"Model A, tuned shape",overtime_min,103,0,0,103,6.78,1.14,7.54
+equal240,Model B (K=3),overtime_min,103,56,47,0,-0.36,-0.54,-0.01
+equal240,Model B (K=4),overtime_min,103,98,5,0,-0.62,-0.88,-0.04
+equal240,Model C (absolute-error),overtime_min,103,101,2,0,-0.63,-0.91,-0.03
+equal240,Model C (squared-error),overtime_min,103,101,2,0,-0.65,-0.95,-0.03
+equal240,"Model C, tuned shape",overtime_min,103,0,0,103,7.58,1.34,8.43
+equal240,Perfect information,overtime_min,103,9,51,43,0.39,-0.87,1.05
+equalA,First visit,cost_Balanced,103,89,12,2,-7.0,-8.35,5.82
+equalA,First visit × cancer,cost_Balanced,103,84,17,2,-7.77,-10.26,6.83
+equalA,"First visit × cancer, tuned shape",cost_Balanced,103,9,65,29,0.75,-27.14,19.45
+equalA,"Model A, tuned shape",cost_Balanced,103,3,55,45,6.7,-29.51,24.31
+equalA,Model B (K=3),cost_Balanced,103,92,11,0,-8.14,-10.87,1.33
+equalA,Model B (K=4),cost_Balanced,103,84,18,1,-7.93,-11.04,6.26
+equalA,Model C (absolute-error),cost_Balanced,103,90,13,0,-10.18,-14.03,4.19
+equalA,Model C (squared-error),cost_Balanced,103,89,14,0,-10.26,-14.46,4.9
+equalA,"Model C, tuned shape",cost_Balanced,103,2,63,38,4.99,-27.71,25.11
+equalA,Perfect information,cost_Balanced,103,103,0,0,-29.49,-60.09,-10.58
+equalA,First visit,mean_wait,103,4,83,16,-0.04,-0.1,0.37
+equalA,First visit × cancer,mean_wait,103,4,89,10,-0.08,-0.17,0.41
+equalA,"First visit × cancer, tuned shape",mean_wait,103,103,0,0,-2.74,-3.62,-2.04
+equalA,"Model A, tuned shape",mean_wait,103,103,0,0,-2.75,-3.53,-2.07
+equalA,Model B (K=3),mean_wait,103,64,39,0,-0.2,-0.28,0.1
+equalA,Model B (K=4),mean_wait,103,48,53,2,-0.14,-0.24,0.34
+equalA,Model C (absolute-error),mean_wait,103,70,31,2,-0.21,-0.3,0.27
+equalA,Model C (squared-error),mean_wait,103,64,37,2,-0.21,-0.31,0.3
+equalA,"Model C, tuned shape",mean_wait,103,103,0,0,-3.09,-4.09,-2.35
+equalA,Perfect information,mean_wait,103,103,0,0,-1.67,-2.84,-0.9
+equalA,First visit,idle_min,103,103,0,0,-0.63,-0.68,-0.12
+equalA,First visit × cancer,idle_min,103,102,1,0,-0.64,-0.74,-0.12
+equalA,"First visit × cancer, tuned shape",idle_min,103,0,0,103,5.76,2.52,6.48
+equalA,"Model A, tuned shape",idle_min,103,0,0,103,6.26,2.78,6.96
+equalA,Model B (K=3),idle_min,103,77,26,0,-0.4,-0.56,-0.07
+equalA,Model B (K=4),idle_min,103,93,10,0,-0.56,-0.74,0.0
+equalA,Model C (absolute-error),idle_min,103,101,2,0,-0.66,-0.87,-0.08
+equalA,Model C (squared-error),idle_min,103,100,3,0,-0.69,-0.9,-0.07
+equalA,"Model C, tuned shape",idle_min,103,0,0,103,6.97,3.17,7.73
+equalA,Perfect information,idle_min,103,12,78,13,0.25,-0.78,0.66
+equalA,First visit,overtime_min,103,103,0,0,-0.55,-0.6,-0.1
+equalA,First visit × cancer,overtime_min,103,103,0,0,-0.62,-0.69,-0.13
+equalA,"First visit × cancer, tuned shape",overtime_min,103,0,0,103,4.9,1.63,5.76
+equalA,"Model A, tuned shape",overtime_min,103,0,0,103,5.39,1.89,6.23
+equalA,Model B (K=3),overtime_min,103,89,14,0,-0.42,-0.57,-0.08
+equalA,Model B (K=4),overtime_min,103,94,9,0,-0.48,-0.65,-0.02
+equalA,Model C (absolute-error),overtime_min,103,101,2,0,-0.58,-0.78,-0.08
+equalA,Model C (squared-error),overtime_min,103,101,2,0,-0.6,-0.81,-0.07
+equalA,"Model C, tuned shape",overtime_min,103,0,0,103,5.97,2.08,6.91
+equalA,Perfect information,overtime_min,103,8,85,10,0.14,-0.54,0.59

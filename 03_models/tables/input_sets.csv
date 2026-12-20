@@ -1,0 +1,6 @@
+inputs,tuning_mae,MAE,R2
+Visit details only,3.692,3.86,0.174
+Visit + history,3.519,3.745,0.213
+Visit + session size,3.62,3.821,0.19
+Visit + history + session size (main),3.467,3.716,0.23
+Main + queue position (not usable),3.382,3.595,0.277

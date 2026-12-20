@@ -1,0 +1,3 @@
+baseline,distance,mean_wait,idle_min,overtime_min,average_queue
+"Calibrated: 190-minute window, leaning late",3.079,26.549,22.261,21.448,2.063
+"Staff-informed: 240-minute window, early",4.103,9.861,12.701,12.978,1.593

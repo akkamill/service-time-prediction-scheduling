@@ -1,0 +1,8 @@
+{
+  "Model A: two at start": 1.1,
+  "Model C: two at start": 1.05,
+  "Model A: dome": 1.05,
+  "Model C: dome": 1.0,
+  "Model C: short first, first visits stay": 1.05,
+  "Model C: half short first": 1.05
+}

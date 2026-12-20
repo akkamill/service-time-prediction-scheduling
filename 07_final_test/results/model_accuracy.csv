@@ -1,0 +1,6 @@
+model,visits,MAE,RMSE,bias,R2,within_5_min_pct,session_total_MAE,mae_ci_low,mae_ci_high
+Model C: XGBoost,2850,3.79,5.193,-0.54,0.175,74.421,14.72,3.659,3.938
+"Model B: duration clusters, K=4",2850,3.902,5.365,-0.685,0.12,73.825,16.359,3.773,4.035
+First visit x cancer rule,2850,4.092,5.567,-0.631,0.052,71.228,19.625,3.954,4.243
+"Patient-feature clusters, K=3",2850,4.209,5.732,-0.871,-0.005,70.456,21.107,4.06,4.359
+Model A: one median,2850,4.245,5.78,-0.839,-0.022,70.281,20.956,4.099,4.397

@@ -1,0 +1,97 @@
+variant,design,scenario,policy,booked_min,mean_wait,idle_min,overtime_min,cost_Balanced,started_early_pct
+no early start,paper,Calibrated: leaning late,Model A,227.163,16.767,36.127,37.056,666.48,0.0
+no early start,paper,Staff-informed: early,Model A,227.163,12.824,10.574,18.533,369.843,0.0
+no early start,paper,On time,Model A,227.163,14.758,16.995,22.558,459.005,0.0
+no early start,paper,On time but very variable,Model A,227.163,16.048,31.469,33.615,613.011,0.0
+no early start,paper,Calibrated: leaning late,Model C (squared-error),244.717,12.775,44.256,42.688,672.265,0.0
+no early start,paper,Staff-informed: early,Model C (squared-error),244.717,7.577,16.571,20.342,326.143,0.0
+no early start,paper,On time,Model C (squared-error),244.717,9.907,23.563,25.369,429.42,0.0
+no early start,paper,On time but very variable,Model C (squared-error),244.717,12.157,40.024,39.186,622.165,0.0
+no early start,paper,Calibrated: leaning late,"Model A, tuned shape",216.384,15.101,35.726,36.688,632.871,0.0
+no early start,paper,Staff-informed: early,"Model A, tuned shape",216.384,12.165,10.944,18.813,362.366,0.0
+no early start,paper,On time,"Model A, tuned shape",216.384,13.526,17.261,22.839,440.487,0.0
+no early start,paper,On time but very variable,"Model A, tuned shape",216.384,14.55,31.126,33.265,582.606,0.0
+no early start,paper,Calibrated: leaning late,"Model C, tuned shape",221.68,13.113,38.302,37.219,621.904,0.0
+no early start,paper,Staff-informed: early,"Model C, tuned shape",221.68,9.98,12.857,17.904,341.328,0.0
+no early start,paper,On time,"Model C, tuned shape",221.68,11.33,19.394,22.251,420.277,0.0
+no early start,paper,On time but very variable,"Model C, tuned shape",221.68,12.625,33.904,33.66,572.966,0.0
+no early start,equal240,Calibrated: leaning late,Model A,240.0,15.567,44.766,39.887,733.522,0.0
+no early start,equal240,Staff-informed: early,Model A,240.0,11.373,19.306,15.757,411.04,0.0
+no early start,equal240,On time,Model A,240.0,13.283,25.574,21.282,504.862,0.0
+no early start,equal240,On time but very variable,Model A,240.0,14.899,40.135,35.426,674.922,0.0
+no early start,equal240,Calibrated: leaning late,Model C (squared-error),240.0,15.31,43.889,39.005,720.031,0.0
+no early start,equal240,Staff-informed: early,Model C (squared-error),240.0,11.195,18.343,14.909,399.727,0.0
+no early start,equal240,On time,Model C (squared-error),240.0,13.018,24.582,20.312,490.724,0.0
+no early start,equal240,On time but very variable,Model C (squared-error),240.0,14.624,39.308,34.597,661.702,0.0
+no early start,equal240,Calibrated: leaning late,"Model A, tuned shape",240.0,12.164,51.802,46.808,733.938,0.0
+no early start,equal240,Staff-informed: early,"Model A, tuned shape",240.0,8.746,26.383,21.711,421.141,0.0
+no early start,equal240,On time,"Model A, tuned shape",240.0,10.2,32.817,27.96,510.672,0.0
+no early start,equal240,On time but very variable,"Model A, tuned shape",240.0,11.674,47.389,42.452,680.499,0.0
+no early start,equal240,Calibrated: leaning late,"Model C, tuned shape",240.0,11.607,52.584,47.579,730.577,0.0
+no early start,equal240,Staff-informed: early,"Model C, tuned shape",240.0,8.514,27.133,22.351,423.484,0.0
+no early start,equal240,On time,"Model C, tuned shape",240.0,9.806,33.633,28.72,510.707,0.0
+no early start,equal240,On time but very variable,"Model C, tuned shape",240.0,11.16,48.218,43.257,678.446,0.0
+recorded durations,paper,Calibrated: leaning late,Model A,227.163,17.617,32.129,47.306,710.95,6.168
+recorded durations,paper,Staff-informed: early,Model A,227.163,13.455,4.256,24.88,376.709,20.675
+recorded durations,paper,On time,Model A,227.163,15.792,13.351,31.696,502.051,8.206
+recorded durations,paper,On time but very variable,Model A,227.163,13.856,22.892,39.86,558.72,17.724
+recorded durations,paper,Calibrated: leaning late,Model C (squared-error),244.717,13.378,39.212,52.78,706.382,6.868
+recorded durations,paper,Staff-informed: early,Model C (squared-error),244.717,7.649,6.723,25.498,301.42,31.751
+recorded durations,paper,On time,Model C (squared-error),244.717,10.536,18.446,34.557,458.628,10.758
+recorded durations,paper,On time but very variable,Model C (squared-error),244.717,10.145,30.98,45.676,569.535,20.962
+recorded durations,paper,Calibrated: leaning late,"Model A, tuned shape",216.384,15.872,31.536,46.732,673.515,6.709
+recorded durations,paper,Staff-informed: early,"Model A, tuned shape",216.384,13.031,4.654,25.204,373.673,18.916
+recorded durations,paper,On time,"Model A, tuned shape",216.384,14.488,13.357,31.731,479.466,8.652
+recorded durations,paper,On time but very variable,"Model A, tuned shape",216.384,12.881,22.103,39.055,533.254,18.262
+recorded durations,paper,Calibrated: leaning late,"Model C, tuned shape",221.68,13.591,33.315,47.255,653.432,7.144
+recorded durations,paper,Staff-informed: early,"Model C, tuned shape",221.68,10.2,4.537,23.978,331.512,22.515
+recorded durations,paper,On time,"Model C, tuned shape",221.68,11.93,14.533,31.32,449.541,9.646
+recorded durations,paper,On time but very variable,"Model C, tuned shape",221.68,10.876,24.072,39.355,517.323,19.695
+recorded durations,equal240,Calibrated: leaning late,Model A,240.0,16.152,39.839,50.807,773.249,6.821
+recorded durations,equal240,Staff-informed: early,Model A,240.0,11.519,10.106,23.803,409.84,30.869
+recorded durations,equal240,On time,Model A,240.0,14.003,20.695,32.113,548.084,11.229
+recorded durations,equal240,On time but very variable,Model A,240.0,12.705,30.716,42.047,616.928,19.954
+recorded durations,equal240,Calibrated: leaning late,Model C (squared-error),240.0,15.858,38.906,49.863,758.454,6.716
+recorded durations,equal240,Staff-informed: early,Model C (squared-error),240.0,11.749,9.671,23.373,410.797,28.914
+recorded durations,equal240,On time,Model C (squared-error),240.0,13.742,19.633,31.003,532.879,10.669
+recorded durations,equal240,On time but very variable,Model C (squared-error),240.0,12.549,30.036,41.358,607.583,19.5
+recorded durations,equal240,Calibrated: leaning late,"Model A, tuned shape",240.0,12.594,46.433,57.329,766.814,8.17
+recorded durations,equal240,Staff-informed: early,"Model A, tuned shape",240.0,8.695,15.717,27.761,398.431,35.769
+recorded durations,equal240,On time,"Model A, tuned shape",240.0,10.641,27.259,38.254,542.302,13.996
+recorded durations,equal240,On time but very variable,"Model A, tuned shape",240.0,10.044,37.316,48.366,627.023,22.999
+recorded durations,equal240,Calibrated: leaning late,"Model C, tuned shape",240.0,11.985,47.08,57.97,761.131,8.334
+recorded durations,equal240,Staff-informed: early,"Model C, tuned shape",240.0,8.503,16.309,28.074,399.095,35.624
+recorded durations,equal240,On time,"Model C, tuned shape",240.0,10.189,27.954,38.912,540.07,14.363
+recorded durations,equal240,On time but very variable,"Model C, tuned shape",240.0,9.663,38.019,49.024,626.388,23.301
+released file only,paper,Calibrated: leaning late,Model A,219.893,15.155,34.565,30.438,587.762,6.669
+released file only,paper,Staff-informed: early,Model A,219.893,10.954,5.3,11.54,266.405,24.417
+released file only,paper,On time,Model A,219.893,13.338,15.085,16.985,387.557,9.458
+released file only,paper,On time but very variable,Model A,219.893,11.504,26.191,25.033,454.08,19.618
+released file only,paper,Calibrated: leaning late,Model C (squared-error),236.799,11.51,42.692,35.26,596.635,7.504
+released file only,paper,Staff-informed: early,Model C (squared-error),236.799,6.062,9.107,12.266,215.66,37.946
+released file only,paper,On time,Model C (squared-error),236.799,8.838,21.41,19.174,361.662,12.669
+released file only,paper,On time but very variable,Model C (squared-error),236.799,8.456,35.221,29.841,476.891,23.151
+released file only,paper,Calibrated: leaning late,"Model A, tuned shape",209.463,13.627,34.045,29.922,555.799,7.305
+released file only,paper,Staff-informed: early,"Model A, tuned shape",209.463,10.6,5.638,11.712,263.77,22.654
+released file only,paper,On time,"Model A, tuned shape",209.463,12.253,15.198,17.109,370.622,9.913
+released file only,paper,On time but very variable,"Model A, tuned shape",209.463,10.653,25.516,24.325,432.382,20.172
+released file only,paper,Calibrated: leaning late,"Model C, tuned shape",214.525,11.78,36.511,29.853,543.901,7.783
+released file only,paper,Staff-informed: early,"Model C, tuned shape",214.525,8.321,6.156,10.665,234.882,27.54
+released file only,paper,On time,"Model C, tuned shape",214.525,10.133,16.994,16.238,349.111,11.324
+released file only,paper,On time but very variable,"Model C, tuned shape",214.525,9.067,28.159,24.001,423.851,21.643
+released file only,equal240,Calibrated: leaning late,Model A,240.0,12.834,47.661,35.363,663.488,7.855
+released file only,equal240,Staff-informed: early,Model A,240.0,8.149,15.781,9.711,294.357,39.756
+released file only,equal240,On time,Model A,240.0,10.596,27.544,16.488,430.354,14.361
+released file only,equal240,On time but very variable,Model A,240.0,9.684,39.541,28.079,526.467,23.402
+released file only,equal240,Calibrated: leaning late,Model C (squared-error),240.0,12.583,46.887,34.57,651.032,7.81
+released file only,equal240,Staff-informed: early,Model C (squared-error),240.0,8.324,15.369,9.454,294.896,37.87
+released file only,equal240,On time,Model C (squared-error),240.0,10.353,26.683,15.588,417.36,13.963
+released file only,equal240,On time but very variable,Model C (squared-error),240.0,9.556,38.978,27.51,518.53,22.938
+released file only,equal240,Calibrated: leaning late,"Model A, tuned shape",240.0,9.986,55.094,42.602,680.228,9.217
+released file only,equal240,Staff-informed: early,"Model A, tuned shape",240.0,6.065,22.361,12.763,299.037,43.965
+released file only,equal240,On time,"Model A, tuned shape",240.0,8.048,35.048,22.918,448.162,17.227
+released file only,equal240,On time but very variable,"Model A, tuned shape",240.0,7.597,47.031,34.908,556.106,26.024
+released file only,equal240,Calibrated: leaning late,"Model C, tuned shape",240.0,9.512,55.949,43.432,679.28,9.435
+released file only,equal240,Staff-informed: early,"Model C, tuned shape",240.0,5.978,23.151,13.044,302.419,43.644
+released file only,equal240,On time,"Model C, tuned shape",240.0,7.703,35.886,23.621,448.978,17.537
+released file only,equal240,On time but very variable,"Model C, tuned shape",240.0,7.321,47.953,35.756,559.405,26.303

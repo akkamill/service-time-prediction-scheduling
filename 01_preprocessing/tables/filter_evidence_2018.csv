@@ -1,0 +1,27 @@
+measure,value
+visits under 3 min (2018),77
+under 3 min: share with a payment record,0.961
+kept visits: share with a payment record,0.953
+under 3 min: share that are first visits,0.377
+kept visits: share that are first visits,0.381
+under 3 min: share in the last fifth of the session,0.208
+under 3 min: median minutes from start to payment,26.7
+kept visits: median minutes from start to payment,18.5
+next_start visits after a short visit: rows,41
+next_start visits after a short visit: mean min,17.3
+next_start visits after a short visit: median min,16.12
+other next_start visits: mean min,12.79
+other next_start visits: median min,11.78
+extra minutes after a short visit,4.52
+"extra minutes, 95% CI low",2.17
+"extra minutes, 95% CI high",6.86
+next_start visits before a short visit: rows,59
+extra minutes before a short visit,0.09
+"extra minutes before, 95% CI low",-1.34
+"extra minutes before, 95% CI high",1.52
+visits over 60 min (2018),10
+"over 60 min, true last, morning",6
+over 60 min: true last patients,8
+over 60 min: median minutes,75.4
+over 60 min: longest minutes,390.4
+next_start visits: longest minutes,46.9

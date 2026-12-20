@@ -1,0 +1,81 @@
+{
+  "frozen_on": "2026-11-02",
+  "training_data": "V3, all of 2018",
+  "sensitivity_data": "V2",
+  "model_a": "training median",
+  "model_b": "B duration clusters, K=4",
+  "model_b_independent": "B feature clusters, K=3",
+  "model_c": "XGBoost",
+  "xgboost_settings": {
+    "subsample": 1.0,
+    "reg_lambda": 10,
+    "n_estimators": 300,
+    "min_child_weight": 5,
+    "max_depth": 2,
+    "learning_rate": 0.05,
+    "colsample_bytree": 0.8,
+    "objective": "reg:absoluteerror"
+  },
+  "random_forest_settings": {
+    "min_samples_leaf": 5,
+    "max_features": 0.33
+  },
+  "blend_weights": {
+    "Ridge": 0.0534,
+    "Random forest": 0.1219,
+    "XGBoost": 0.8966
+  },
+  "inputs": [
+    "log_visit_no",
+    "first_visit",
+    "episode_index",
+    "male",
+    "main_cancer",
+    "secondary_cancer",
+    "afternoon",
+    "working_day",
+    "addr_In_the_city",
+    "addr_Out_of_city",
+    "addr_Out_of_province",
+    "addr_Unknown",
+    "day_Tuesday",
+    "day_Wednesday",
+    "day_Friday",
+    "day_Saturday",
+    "hist_visits",
+    "hist_mean",
+    "hist_last",
+    "hist_sessions_since",
+    "session_size"
+  ],
+  "cluster_inputs": [
+    "log_visit_no",
+    "first_visit",
+    "episode_index",
+    "male",
+    "main_cancer",
+    "secondary_cancer",
+    "afternoon",
+    "working_day",
+    "addr_In_the_city",
+    "addr_Out_of_city",
+    "addr_Out_of_province",
+    "addr_Unknown",
+    "day_Tuesday",
+    "day_Wednesday",
+    "day_Friday",
+    "day_Saturday",
+    "hist_visits",
+    "hist_mean"
+  ],
+  "planning_percentiles": [
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9
+  ],
+  "excluded_inputs": {
+    "position": "decided by the schedule"
+  }
+}

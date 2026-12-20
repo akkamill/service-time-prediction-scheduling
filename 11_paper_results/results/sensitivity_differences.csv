@@ -1,0 +1,169 @@
+policy,metric,difference,ci_low,ci_high,design,scenario,assumption
+"Model A, tuned shape",cost_Balanced,-33.609,-39.184,-28.007,paper,Calibrated: leaning late,no early start
+Model C (squared-error),cost_Balanced,5.784,-5.493,17.252,paper,Calibrated: leaning late,no early start
+"Model C, tuned shape",cost_Balanced,-44.577,-56.831,-31.766,paper,Calibrated: leaning late,no early start
+"Model A, tuned shape",cost_Balanced,-7.477,-15.687,0.563,paper,Staff-informed: early,no early start
+Model C (squared-error),cost_Balanced,-43.7,-56.822,-30.265,paper,Staff-informed: early,no early start
+"Model C, tuned shape",cost_Balanced,-28.515,-43.291,-13.653,paper,Staff-informed: early,no early start
+"Model A, tuned shape",cost_Balanced,-18.517,-25.578,-11.261,paper,On time,no early start
+Model C (squared-error),cost_Balanced,-29.585,-41.359,-17.315,paper,On time,no early start
+"Model C, tuned shape",cost_Balanced,-38.728,-52.305,-25.147,paper,On time,no early start
+"Model A, tuned shape",cost_Balanced,-30.405,-35.337,-25.352,paper,On time but very variable,no early start
+Model C (squared-error),cost_Balanced,9.154,-2.085,20.307,paper,On time but very variable,no early start
+"Model C, tuned shape",cost_Balanced,-40.045,-51.896,-27.8,paper,On time but very variable,no early start
+"Model A, tuned shape",cost_Balanced,0.416,-13.172,13.676,equal240,Calibrated: leaning late,no early start
+Model C (squared-error),cost_Balanced,-13.491,-18.248,-8.555,equal240,Calibrated: leaning late,no early start
+"Model C, tuned shape",cost_Balanced,-2.945,-19.407,13.222,equal240,Calibrated: leaning late,no early start
+"Model A, tuned shape",cost_Balanced,10.101,-5.689,24.837,equal240,Staff-informed: early,no early start
+Model C (squared-error),cost_Balanced,-11.313,-18.44,-4.105,equal240,Staff-informed: early,no early start
+"Model C, tuned shape",cost_Balanced,12.443,-5.039,29.345,equal240,Staff-informed: early,no early start
+"Model A, tuned shape",cost_Balanced,5.81,-9.736,20.516,equal240,On time,no early start
+Model C (squared-error),cost_Balanced,-14.139,-19.932,-8.386,equal240,On time,no early start
+"Model C, tuned shape",cost_Balanced,5.844,-12.298,22.854,equal240,On time,no early start
+"Model A, tuned shape",cost_Balanced,5.577,-7.542,18.2,equal240,On time but very variable,no early start
+Model C (squared-error),cost_Balanced,-13.22,-17.566,-8.677,equal240,On time but very variable,no early start
+"Model C, tuned shape",cost_Balanced,3.524,-11.769,18.935,equal240,On time but very variable,no early start
+"Model A, tuned shape",cost_Balanced,-37.436,-43.291,-31.591,paper,Calibrated: leaning late,recorded durations
+Model C (squared-error),cost_Balanced,-4.569,-16.122,6.761,paper,Calibrated: leaning late,recorded durations
+"Model C, tuned shape",cost_Balanced,-57.519,-70.295,-44.7,paper,Calibrated: leaning late,recorded durations
+"Model A, tuned shape",cost_Balanced,-3.036,-8.125,2.396,paper,Staff-informed: early,recorded durations
+Model C (squared-error),cost_Balanced,-75.289,-91.242,-58.982,paper,Staff-informed: early,recorded durations
+"Model C, tuned shape",cost_Balanced,-45.197,-61.475,-29.255,paper,Staff-informed: early,recorded durations
+"Model A, tuned shape",cost_Balanced,-22.585,-30.172,-14.968,paper,On time,recorded durations
+Model C (squared-error),cost_Balanced,-43.423,-56.765,-30.108,paper,On time,recorded durations
+"Model C, tuned shape",cost_Balanced,-52.511,-66.391,-38.042,paper,On time,recorded durations
+"Model A, tuned shape",cost_Balanced,-25.465,-29.624,-21.462,paper,On time but very variable,recorded durations
+Model C (squared-error),cost_Balanced,10.816,-1.241,22.598,paper,On time but very variable,recorded durations
+"Model C, tuned shape",cost_Balanced,-41.396,-53.755,-28.776,paper,On time but very variable,recorded durations
+"Model A, tuned shape",cost_Balanced,-6.435,-20.354,6.68,equal240,Calibrated: leaning late,recorded durations
+Model C (squared-error),cost_Balanced,-14.794,-19.625,-10.08,equal240,Calibrated: leaning late,recorded durations
+"Model C, tuned shape",cost_Balanced,-12.118,-28.501,3.568,equal240,Calibrated: leaning late,recorded durations
+"Model A, tuned shape",cost_Balanced,-11.409,-26.815,3.249,equal240,Staff-informed: early,recorded durations
+Model C (squared-error),cost_Balanced,0.956,-5.923,7.523,equal240,Staff-informed: early,recorded durations
+"Model C, tuned shape",cost_Balanced,-10.746,-28.409,5.983,equal240,Staff-informed: early,recorded durations
+"Model A, tuned shape",cost_Balanced,-5.782,-22.685,9.827,equal240,On time,recorded durations
+Model C (squared-error),cost_Balanced,-15.204,-21.387,-9.19,equal240,On time,recorded durations
+"Model C, tuned shape",cost_Balanced,-8.013,-27.206,10.599,equal240,On time,recorded durations
+"Model A, tuned shape",cost_Balanced,10.095,-1.439,21.062,equal240,On time but very variable,recorded durations
+Model C (squared-error),cost_Balanced,-9.344,-13.698,-4.833,equal240,On time but very variable,recorded durations
+"Model C, tuned shape",cost_Balanced,9.46,-3.935,22.281,equal240,On time but very variable,recorded durations
+"Model A, tuned shape",cost_Balanced,-31.964,-36.987,-27.017,paper,Calibrated: leaning late,released file only
+Model C (squared-error),cost_Balanced,8.873,-2.297,20.005,paper,Calibrated: leaning late,released file only
+"Model C, tuned shape",cost_Balanced,-43.861,-55.892,-31.303,paper,Calibrated: leaning late,released file only
+"Model A, tuned shape",cost_Balanced,-2.635,-6.98,1.876,paper,Staff-informed: early,released file only
+Model C (squared-error),cost_Balanced,-50.745,-63.734,-37.427,paper,Staff-informed: early,released file only
+"Model C, tuned shape",cost_Balanced,-31.523,-44.764,-18.698,paper,Staff-informed: early,released file only
+"Model A, tuned shape",cost_Balanced,-16.935,-23.258,-10.408,paper,On time,released file only
+Model C (squared-error),cost_Balanced,-25.895,-37.598,-14.243,paper,On time,released file only
+"Model C, tuned shape",cost_Balanced,-38.446,-51.138,-25.212,paper,On time,released file only
+"Model A, tuned shape",cost_Balanced,-21.699,-24.891,-18.64,paper,On time but very variable,released file only
+Model C (squared-error),cost_Balanced,22.811,10.764,35.009,paper,On time but very variable,released file only
+"Model C, tuned shape",cost_Balanced,-30.229,-42.534,-17.525,paper,On time but very variable,released file only
+"Model A, tuned shape",cost_Balanced,16.741,4.83,27.751,equal240,Calibrated: leaning late,released file only
+Model C (squared-error),cost_Balanced,-12.455,-16.838,-7.86,equal240,Calibrated: leaning late,released file only
+"Model C, tuned shape",cost_Balanced,15.792,1.499,29.456,equal240,Calibrated: leaning late,released file only
+"Model A, tuned shape",cost_Balanced,4.68,-8.585,17.194,equal240,Staff-informed: early,released file only
+Model C (squared-error),cost_Balanced,0.539,-4.889,6.26,equal240,Staff-informed: early,released file only
+"Model C, tuned shape",cost_Balanced,8.062,-7.173,22.212,equal240,Staff-informed: early,released file only
+"Model A, tuned shape",cost_Balanced,17.808,3.424,31.032,equal240,On time,released file only
+Model C (squared-error),cost_Balanced,-12.994,-18.326,-7.688,equal240,On time,released file only
+"Model C, tuned shape",cost_Balanced,18.625,1.777,34.192,equal240,On time,released file only
+"Model A, tuned shape",cost_Balanced,29.639,19.861,38.588,equal240,On time but very variable,released file only
+Model C (squared-error),cost_Balanced,-7.937,-11.854,-4.041,equal240,On time but very variable,released file only
+"Model C, tuned shape",cost_Balanced,32.938,21.371,43.555,equal240,On time but very variable,released file only
+"Model A, tuned shape",cost_Balanced,-33.235,-38.379,-28.042,paper,Calibrated: leaning late,main assumptions
+Model C (squared-error),cost_Balanced,11.492,-0.35,23.029,paper,Calibrated: leaning late,main assumptions
+"Model C, tuned shape",cost_Balanced,-42.972,-55.273,-30.06,paper,Calibrated: leaning late,main assumptions
+"Model A, tuned shape",cost_Balanced,-1.67,-6.26,2.933,paper,Staff-informed: early,main assumptions
+Model C (squared-error),cost_Balanced,-53.741,-67.543,-39.759,paper,Staff-informed: early,main assumptions
+"Model C, tuned shape",cost_Balanced,-32.332,-45.872,-18.612,paper,Staff-informed: early,main assumptions
+"Model A, tuned shape",cost_Balanced,-17.518,-24.098,-10.82,paper,On time,main assumptions
+Model C (squared-error),cost_Balanced,-26.517,-38.545,-14.266,paper,On time,main assumptions
+"Model C, tuned shape",cost_Balanced,-38.641,-51.545,-25.011,paper,On time,main assumptions
+"Model A, tuned shape",cost_Balanced,-22.869,-26.187,-19.591,paper,On time but very variable,main assumptions
+Model C (squared-error),cost_Balanced,26.114,13.254,39.072,paper,On time but very variable,main assumptions
+"Model C, tuned shape",cost_Balanced,-29.513,-42.534,-16.305,paper,On time but very variable,main assumptions
+"Model A, tuned shape",cost_Balanced,4.082,-8.884,16.538,equal240,Calibrated: leaning late,main assumptions
+Model C (squared-error),cost_Balanced,-12.671,-17.468,-7.843,equal240,Calibrated: leaning late,main assumptions
+"Model C, tuned shape",cost_Balanced,1.16,-14.38,16.269,equal240,Calibrated: leaning late,main assumptions
+"Model A, tuned shape",cost_Balanced,-5.167,-19.093,7.933,equal240,Staff-informed: early,main assumptions
+Model C (squared-error),cost_Balanced,2.178,-3.838,8.247,equal240,Staff-informed: early,main assumptions
+"Model C, tuned shape",cost_Balanced,-1.853,-17.746,12.918,equal240,Staff-informed: early,main assumptions
+"Model A, tuned shape",cost_Balanced,6.204,-8.943,20.552,equal240,On time,main assumptions
+Model C (squared-error),cost_Balanced,-12.051,-17.655,-6.183,equal240,On time,main assumptions
+"Model C, tuned shape",cost_Balanced,6.201,-11.265,22.716,equal240,On time,main assumptions
+"Model A, tuned shape",cost_Balanced,18.938,8.476,28.847,equal240,On time but very variable,main assumptions
+Model C (squared-error),cost_Balanced,-7.755,-12.08,-3.336,equal240,On time but very variable,main assumptions
+"Model C, tuned shape",cost_Balanced,20.683,8.027,32.688,equal240,On time but very variable,main assumptions
+"Model A, tuned shape",cost_from_arrival,-34.078,-39.127,-28.961,paper,Calibrated: leaning late,waiting counted from arrival
+Model C (squared-error),cost_from_arrival,10.38,-1.228,21.649,paper,Calibrated: leaning late,waiting counted from arrival
+"Model C, tuned shape",cost_from_arrival,-44.168,-56.194,-31.639,paper,Calibrated: leaning late,waiting counted from arrival
+"Model A, tuned shape",cost_from_arrival,-2.16,-6.976,2.47,paper,Staff-informed: early,waiting counted from arrival
+Model C (squared-error),cost_from_arrival,-71.723,-86.937,-57.545,paper,Staff-informed: early,waiting counted from arrival
+"Model C, tuned shape",cost_from_arrival,-36.672,-52.303,-21.139,paper,Staff-informed: early,waiting counted from arrival
+"Model A, tuned shape",cost_from_arrival,-18.405,-24.914,-11.767,paper,On time,waiting counted from arrival
+Model C (squared-error),cost_from_arrival,-29.45,-41.256,-17.58,paper,On time,waiting counted from arrival
+"Model C, tuned shape",cost_from_arrival,-40.239,-52.962,-26.953,paper,On time,waiting counted from arrival
+"Model A, tuned shape",cost_from_arrival,-24.376,-27.967,-20.983,paper,On time but very variable,waiting counted from arrival
+Model C (squared-error),cost_from_arrival,16.545,5.642,27.429,paper,On time but very variable,waiting counted from arrival
+"Model C, tuned shape",cost_from_arrival,-33.236,-44.224,-22.079,paper,On time but very variable,waiting counted from arrival
+"Model A, tuned shape",cost_from_arrival,1.874,-10.977,14.182,equal240,Calibrated: leaning late,waiting counted from arrival
+Model C (squared-error),cost_from_arrival,-12.432,-17.173,-7.673,equal240,Calibrated: leaning late,waiting counted from arrival
+"Model C, tuned shape",cost_from_arrival,-1.214,-16.812,13.81,equal240,Calibrated: leaning late,waiting counted from arrival
+"Model A, tuned shape",cost_from_arrival,-21.488,-34.624,-9.264,equal240,Staff-informed: early,waiting counted from arrival
+Model C (squared-error),cost_from_arrival,5.262,-0.961,11.59,equal240,Staff-informed: early,waiting counted from arrival
+"Model C, tuned shape",cost_from_arrival,-18.931,-34.293,-4.354,equal240,Staff-informed: early,waiting counted from arrival
+"Model A, tuned shape",cost_from_arrival,2.532,-12.362,16.734,equal240,On time,waiting counted from arrival
+Model C (squared-error),cost_from_arrival,-11.566,-17.171,-5.855,equal240,On time,waiting counted from arrival
+"Model C, tuned shape",cost_from_arrival,2.243,-14.932,18.638,equal240,On time,waiting counted from arrival
+"Model A, tuned shape",cost_from_arrival,9.106,-1.138,19.011,equal240,On time but very variable,waiting counted from arrival
+Model C (squared-error),cost_from_arrival,-5.684,-9.755,-1.423,equal240,On time but very variable,waiting counted from arrival
+"Model C, tuned shape",cost_from_arrival,10.292,-2.1,22.223,equal240,On time but very variable,waiting counted from arrival
+"Model A, tuned shape",cost_patient_first,-30.474,-34.595,-26.413,paper,Calibrated: leaning late,weights 1 : 0 : 5 (patient-first)
+Model C (squared-error),cost_patient_first,-30.83,-38.082,-23.393,paper,Calibrated: leaning late,weights 1 : 0 : 5 (patient-first)
+"Model C, tuned shape",cost_patient_first,-53.418,-61.357,-45.579,paper,Calibrated: leaning late,weights 1 : 0 : 5 (patient-first)
+"Model A, tuned shape",cost_patient_first,-3.522,-7.134,0.028,paper,Staff-informed: early,weights 1 : 0 : 5 (patient-first)
+Model C (squared-error),cost_patient_first,-73.864,-87.844,-60.731,paper,Staff-informed: early,weights 1 : 0 : 5 (patient-first)
+"Model C, tuned shape",cost_patient_first,-37.274,-51.948,-23.339,paper,Staff-informed: early,weights 1 : 0 : 5 (patient-first)
+"Model A, tuned shape",cost_patient_first,-18.206,-23.351,-13.152,paper,On time,weights 1 : 0 : 5 (patient-first)
+Model C (squared-error),cost_patient_first,-59.744,-70.457,-49.1,paper,On time,weights 1 : 0 : 5 (patient-first)
+"Model C, tuned shape",cost_patient_first,-49.258,-60.835,-37.886,paper,On time,weights 1 : 0 : 5 (patient-first)
+"Model A, tuned shape",cost_patient_first,-19.07,-21.662,-16.545,paper,On time but very variable,weights 1 : 0 : 5 (patient-first)
+Model C (squared-error),cost_patient_first,-20.969,-27.979,-13.743,paper,On time but very variable,weights 1 : 0 : 5 (patient-first)
+"Model C, tuned shape",cost_patient_first,-39.865,-46.747,-33.13,paper,On time but very variable,weights 1 : 0 : 5 (patient-first)
+"Model A, tuned shape",cost_patient_first,-30.859,-41.441,-20.708,equal240,Calibrated: leaning late,weights 1 : 0 : 5 (patient-first)
+Model C (squared-error),cost_patient_first,-8.447,-12.345,-4.521,equal240,Calibrated: leaning late,weights 1 : 0 : 5 (patient-first)
+"Model C, tuned shape",cost_patient_first,-37.588,-50.59,-25.39,equal240,Calibrated: leaning late,weights 1 : 0 : 5 (patient-first)
+"Model A, tuned shape",cost_patient_first,-35.815,-46.554,-25.437,equal240,Staff-informed: early,weights 1 : 0 : 5 (patient-first)
+Model C (squared-error),cost_patient_first,4.318,-1.551,10.336,equal240,Staff-informed: early,weights 1 : 0 : 5 (patient-first)
+"Model C, tuned shape",cost_patient_first,-36.091,-48.674,-24.576,equal240,Staff-informed: early,weights 1 : 0 : 5 (patient-first)
+"Model A, tuned shape",cost_patient_first,-29.226,-41.227,-17.689,equal240,On time,weights 1 : 0 : 5 (patient-first)
+Model C (squared-error),cost_patient_first,-7.502,-12.488,-2.527,equal240,On time,weights 1 : 0 : 5 (patient-first)
+"Model C, tuned shape",cost_patient_first,-33.069,-47.186,-19.86,equal240,On time,weights 1 : 0 : 5 (patient-first)
+"Model A, tuned shape",cost_patient_first,-16.553,-25.018,-8.359,equal240,On time but very variable,weights 1 : 0 : 5 (patient-first)
+Model C (squared-error),cost_patient_first,-4.598,-8.027,-0.757,equal240,On time but very variable,weights 1 : 0 : 5 (patient-first)
+"Model C, tuned shape",cost_patient_first,-18.914,-29.243,-9.469,equal240,On time but very variable,weights 1 : 0 : 5 (patient-first)
+"Model A, tuned shape",cost_physician_first,-38.682,-45.915,-31.287,paper,Calibrated: leaning late,weights 1 : 10 : 10 (physician-first)
+Model C (squared-error),cost_physician_first,82.648,55.822,109.684,paper,Calibrated: leaning late,weights 1 : 10 : 10 (physician-first)
+"Model C, tuned shape",cost_physician_first,-32.867,-61.401,-2.988,paper,Calibrated: leaning late,weights 1 : 10 : 10 (physician-first)
+"Model A, tuned shape",cost_physician_first,1.467,-5.313,8.219,paper,Staff-informed: early,weights 1 : 10 : 10 (physician-first)
+Model C (squared-error),cost_physician_first,-29.478,-49.981,-9.045,paper,Staff-informed: early,weights 1 : 10 : 10 (physician-first)
+"Model C, tuned shape",cost_physician_first,-31.977,-50.453,-12.278,paper,Staff-informed: early,weights 1 : 10 : 10 (physician-first)
+"Model A, tuned shape",cost_physician_first,-16.118,-25.642,-6.121,paper,On time,weights 1 : 10 : 10 (physician-first)
+Model C (squared-error),cost_physician_first,20.214,-4.102,44.778,paper,On time,weights 1 : 10 : 10 (physician-first)
+"Model C, tuned shape",cost_physician_first,-31.118,-55.508,-5.331,paper,On time,weights 1 : 10 : 10 (physician-first)
+"Model A, tuned shape",cost_physician_first,-30.572,-35.542,-25.766,paper,On time but very variable,weights 1 : 10 : 10 (physician-first)
+Model C (squared-error),cost_physician_first,101.942,72.603,130.73,paper,On time but very variable,weights 1 : 10 : 10 (physician-first)
+"Model C, tuned shape",cost_physician_first,-22.619,-52.664,8.544,paper,On time but very variable,weights 1 : 10 : 10 (physician-first)
+"Model A, tuned shape",cost_physician_first,73.297,55.783,90.126,equal240,Calibrated: leaning late,weights 1 : 10 : 10 (physician-first)
+Model C (squared-error),cost_physician_first,-21.121,-28.636,-13.622,equal240,Calibrated: leaning late,weights 1 : 10 : 10 (physician-first)
+"Model C, tuned shape",cost_physician_first,77.937,56.737,98.711,equal240,Calibrated: leaning late,weights 1 : 10 : 10 (physician-first)
+"Model A, tuned shape",cost_physician_first,41.138,22.626,58.749,equal240,Staff-informed: early,weights 1 : 10 : 10 (physician-first)
+Model C (squared-error),cost_physician_first,-1.074,-7.898,5.455,equal240,Staff-informed: early,weights 1 : 10 : 10 (physician-first)
+"Model C, tuned shape",cost_physician_first,49.849,28.443,70.476,equal240,Staff-informed: early,weights 1 : 10 : 10 (physician-first)
+"Model A, tuned shape",cost_physician_first,72.932,51.845,92.845,equal240,On time,weights 1 : 10 : 10 (physician-first)
+Model C (squared-error),cost_physician_first,-20.944,-28.832,-12.932,equal240,On time,weights 1 : 10 : 10 (physician-first)
+"Model C, tuned shape",cost_physician_first,80.188,55.861,103.744,equal240,On time,weights 1 : 10 : 10 (physician-first)
+"Model A, tuned shape",cost_physician_first,87.401,73.361,100.812,equal240,On time but very variable,weights 1 : 10 : 10 (physician-first)
+Model C (squared-error),cost_physician_first,-13.918,-20.719,-7.14,equal240,On time but very variable,weights 1 : 10 : 10 (physician-first)
+"Model C, tuned shape",cost_physician_first,97.134,79.634,113.582,equal240,On time but very variable,weights 1 : 10 : 10 (physician-first)
